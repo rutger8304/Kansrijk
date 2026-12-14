@@ -94,7 +94,7 @@ def score_match(a, cfg):
     implied = model.market_implied(a["odds"])
     hv = (a["home"].get("kaart") or {}).get("venue")
     av = (a["away"].get("kaart") or {}).get("venue")
-    stats = model.stat_probs(hv, av)
+    stats = model.stat_probs(hv, av, a["h2h"], cfg["eisen"]["gewenst_h2h"])
     p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"], stats, cfg["model"].get("gewicht_statistiek", 0))
     a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
              timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
@@ -215,8 +215,9 @@ def match_card(a, tz, leagues, picks_by_match, league_avg):
             } for g in h2h],
         }
 
-    opties = [m for m in markten if m["odd"] and m["odd"] >= 1.30 and m["kans"] >= 0.50]
-    beste = max(opties, key=lambda m: m["kans"] + min(m["value"], 0.20)) if opties else None
+    # beste optie: vooral kans, value telt beperkt mee; niet tegen de bookmaker in gokken
+    opties = [m for m in markten if m["odd"] and m["odd"] >= 1.30 and m["kans"] >= 0.60 and m["value"] >= -0.05]
+    beste = max(opties, key=lambda m: m["kans"] + 0.5 * min(m["value"], 0.10)) if opties else None
 
     tm = a["timing"]
     badges = []

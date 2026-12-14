@@ -312,7 +312,7 @@ function wCard(w) {
   const m = k => w.markten.find(x => x.key === k)?.kans;
   const inPick = w.picks?.length ? `<span class="pill p-gold">In ${w.picks.map(p => LNAAM[p.lijst] || p.lijst).join(" + ")}</span>` : "";
   const b = w.beste;
-  const best = b ? `<div class="pickrow"><div class="m"><small style="margin:0 0 2px">Beste optie</small>${esc(b.naam)}<small>Kans ${pct(b.kans, 1)} · fair ${b.fair?.toFixed(2)} · value <span class="${b.value >= 0 ? "pos" : "neg"}">${sgn(b.value)}</span></small></div><div class="odd">${b.odd.toFixed(2)}</div></div>` : "";
+  const best = b ? `<div class="pickrow"><div class="m"><small style="margin:0 0 2px">Beste optie · geen pick</small>${esc(b.naam)}<small>Kans ${pct(b.kans, 1)} · fair ${b.fair?.toFixed(2)} · value <span class="${b.value >= 0 ? "pos" : "neg"}">${sgn(b.value)}</span></small></div><div class="odd">${b.odd.toFixed(2)}</div></div>` : `<div class="pickrow"><div class="m" style="font-weight:600;color:var(--muted)">Geen duidelijke optie<small>Geen markt met 60%+ kans tegen een redelijke odd</small></div></div>`;
   return `<div class="card">
     <div class="meta"><span>${isLive(w.aftrap) ? `<b class="lv">● LIVE</b> · ` : ""}${dag(w.aftrap)} · ${tijd(w.aftrap)}</span><span>${esc(w.competitie)}</span></div>
     <div class="vs">${esc(w.thuis.naam)}<i>v</i>${esc(w.uit.naam)}</div>

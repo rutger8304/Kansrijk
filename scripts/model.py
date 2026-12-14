@@ -175,20 +175,32 @@ def market_implied(odds):
 UITSLAG = {"1", "X", "2", "1X", "X2", "12"}
 
 
-def stat_probs(hv, av):
-    """Kansen uit de echte frequenties: thuisploeg in thuiswedstrijden, uitploeg in uitwedstrijden (laatste 10)."""
+def stat_probs(hv, av, h2h=None, min_h2h=5):
+    """Kansen uit de echte frequenties: thuisploeg in thuiswedstrijden, uitploeg in uitwedstrijden (laatste 10),
+    aangevuld met de onderlinge duels als dat er minstens min_h2h zijn (telt dan voor een derde mee)."""
     if not hv or not av:
         return {}
 
     def avg(a, b):
         return None if a is None or b is None else (a + b) / 200
 
+    hh = None
+    if h2h and len(h2h) >= min_h2h:
+        n = len(h2h)
+        hh = {"o" + k: sum(g[0] + g[1] > lim for g in h2h) / n for k, lim in (("05", 0), ("15", 1), ("25", 2), ("35", 3))}
+        hh["btts"] = sum(g[0] > 0 and g[1] > 0 for g in h2h) / n
+
+    def mix(v, key):
+        if v is None or hh is None:
+            return v
+        return (2 * v + hh[key]) / 3
+
     out = {}
     for n in ("05", "15", "25", "35"):
-        v = avg(hv.get("o" + n), av.get("o" + n))
+        v = mix(avg(hv.get("o" + n), av.get("o" + n)), "o" + n)
         if v is not None:
             out["over" + n], out["under" + n] = v, 1 - v
-    v = avg(hv.get("btts"), av.get("btts"))
+    v = mix(avg(hv.get("btts"), av.get("btts")), "btts")
     if v is not None:
         out["btts"], out["btts_nee"] = v, 1 - v
     # teamgoals: wat het team zelf maakt en wat de tegenstander weggeeft
