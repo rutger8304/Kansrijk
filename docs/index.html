@@ -93,6 +93,10 @@ main{max-width:720px;margin:0 auto;padding:16px 14px calc(env(safe-area-inset-bo
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 14px;padding:0 14px}
 .chips button{flex:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;font-size:14px;min-height:44px}
 .chips button.on{background:var(--dark);color:var(--gold);border-color:var(--gold)}
+.live{display:block;text-align:center;margin-top:8px;padding:12px;border-radius:12px;border:1px solid var(--line);color:var(--gold-d);font-weight:700;font-size:14px;text-decoration:none;min-height:44px}
+.live.on{background:#a8423a;border-color:#a8423a;color:#fff}
+.mh .live{border-color:#4a4031;color:var(--gold);margin-top:12px}.mh .live.on{color:#fff}
+.lv{color:#c0392b!important;font-weight:800}
 .empty{text-align:center;color:var(--muted);padding:40px 12px}
 </style>
 <main id="main"><div class="empty">Laden…</div></main>
@@ -202,6 +206,9 @@ const sgn = (x, d = 1) => { if (x == null) return "—"; const r = +(x * 100).to
 const tijd = iso => iso ? new Date(iso).toLocaleTimeString("nl-NL", {hour:"2-digit", minute:"2-digit"}) : "";
 const dag = iso => iso ? new Date(iso).toLocaleDateString("nl-NL", {day:"numeric", month:"short"}) : "";
 const lang = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", {weekday:"long", day:"numeric", month:"long"});
+const isLive = iso => { if (!iso) return false; const t = Date.parse(iso), n = Date.now(); return n >= t && n <= t + 115 * 60000; };
+const isDone = iso => iso && Date.now() > Date.parse(iso) + 115 * 60000;
+const liveBtn = (url, iso) => url ? `<a class="live ${isLive(iso) ? "on" : ""}" href="${esc(url)}" target="_blank" rel="noopener">${isLive(iso) ? "● Nu live · volg op FootyStats ↗" : isDone(iso) ? "Uitslag & stats op FootyStats ↗" : "Wedstrijd op FootyStats ↗"}</a>` : "";
 const LNAAM = {veilig: "Top 10", value: "Top 5", interessant: "Interessant"};
 const LAANTAL = {veilig: 10, value: 5, interessant: 10};
 const MARKET_PILL = k => k === "1" || k === "2" || k === "X" ? "p-blue" : "p-green";
@@ -250,7 +257,7 @@ function dots(seq, mini) {
 
 function pickCard(p, i) {
   return `<div class="card">
-    <div class="meta"><span><b>#${i + 1}</b> · ${esc(p.competitie)}</span><span>${dag(p.aftrap)} · ${tijd(p.aftrap)}</span></div>
+    <div class="meta"><span><b>#${i + 1}</b> · ${esc(p.competitie)}</span><span>${isLive(p.aftrap) ? `<b class="lv">● LIVE</b> · ` : ""}${dag(p.aftrap)} · ${tijd(p.aftrap)}</span></div>
     <div class="vs">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
     <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
     <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans ${pct(p.kans, 1)} · fair ${(1 / p.kans).toFixed(2)} · value <span class="${p.value >= 0 ? "pos" : "neg"}">${sgn(p.value)}</span></small></div><div class="odd">${p.odd.toFixed(2)}</div></div>
@@ -259,6 +266,7 @@ function pickCard(p, i) {
       p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
     ${p.vorm ? `<div class="meta" style="margin:6px 0 12px;align-items:center"><span>${dots(p.vorm[0], 1)}</span><span>vorm laatste 5</span><span>${dots(p.vorm[1], 1)}</span></div>` : ""}
     <button class="cta dark" data-w="${esc(p.match_id)}">Bekijk wedstrijdprofiel</button>
+    ${liveBtn(p.url, p.aftrap)}
   </div>`;
 }
 
@@ -277,14 +285,14 @@ function wCard(w) {
   const b = w.beste;
   const best = b ? `<div class="pickrow"><div class="m"><small style="margin:0 0 2px">Beste optie</small>${esc(b.naam)}<small>Kans ${pct(b.kans, 1)} · fair ${b.fair?.toFixed(2)} · value <span class="${b.value >= 0 ? "pos" : "neg"}">${sgn(b.value)}</span></small></div><div class="odd">${b.odd.toFixed(2)}</div></div>` : "";
   return `<div class="card">
-    <div class="meta"><span>${dag(w.aftrap)} · ${tijd(w.aftrap)}</span><span>${esc(w.competitie)}</span></div>
+    <div class="meta"><span>${isLive(w.aftrap) ? `<b class="lv">● LIVE</b> · ` : ""}${dag(w.aftrap)} · ${tijd(w.aftrap)}</span><span>${esc(w.competitie)}</span></div>
     <div class="vs">${esc(w.thuis.naam)}<i>v</i>${esc(w.uit.naam)}</div>
     <div class="proj"><b>${w.verwacht[0]}</b> verwachte goals <b>${w.verwacht[1]}</b></div>
     <div>${inPick}<span class="pill ${w.badges[0].startsWith("Beide") ? "p-gold" : "p-grey"}">${esc(w.badges[0])}</span></div>
     ${best}
     <div class="tiles"><div><span>1e helft</span><b>${pct(w.timing.fhg, 1)}</b></div><div><span>O2.5</span><b>${pct(m("over25"), 1)}</b></div>
       <div><span>BTTS</span><b>${pct(m("btts"), 1)}</b></div><div><span>2e helft</span><b>${pct(w.timing.shg, 1)}</b></div></div>
-    <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button></div>`;
+    <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button>${liveBtn(w.url, w.aftrap)}</div>`;
 }
 
 function viewAll() {
@@ -460,6 +468,7 @@ function viewMatch(w) {
     ${w.stadion ? `<div class="ms">Stadion: ${esc(w.stadion)}</div>` : ""}
     <div class="mb">${w.badges.map(b => `<span>${esc(b)}</span>`).join("")}</div>
     ${picks}
+    ${liveBtn(w.url, w.aftrap)}
   </section>
   <div class="dt">${tabs.map(([k, l]) => `<button data-dt="${k}" class="${k === DTAB ? "on" : ""}">${l}</button>`).join("")}</div>
   ${body}`;

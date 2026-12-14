@@ -108,6 +108,14 @@ def score_match(a, cfg):
     a["picks"] = picks
 
 
+def match_url(m):
+    u = first(m, "match_url")
+    if not u:
+        return None
+    u = str(u)
+    return u if u.startswith("http") else "https://footystats.org" + ("" if u.startswith("/") else "/") + u
+
+
 def naam(k, a):
     return model.MARKT_NAMEN[k].format(thuis=a["home"]["naam"], uit=a["away"]["naam"])
 
@@ -237,6 +245,7 @@ def match_card(a, tz, leagues, picks_by_match, league_avg):
     return {
         "id": m["id"],
         "stadion": first(m, "stadium_name"),
+        "url": match_url(m),
         "samenvatting": samenvatting,
         "competitie_gem": league_avg.get(a["sid"]),
         "scoort": {"thuis": round(1 - math.exp(-lam_h), 4), "uit": round(1 - math.exp(-lam_a), 4)},
@@ -342,7 +351,7 @@ def main():
                 p, match_id=m["id"], thuis=a["home"]["naam"], uit=a["away"]["naam"],
                 competitie=leagues.get(a["sid"], "Competitie"),
                 aftrap=dt.datetime.fromtimestamp(ko, tz).isoformat() if ko else None,
-                verwacht=a["lam"], h2h_aantal=len(a["h2h"]), blessures=a["injuries"],
+                verwacht=a["lam"], h2h_aantal=len(a["h2h"]), blessures=a["injuries"], url=match_url(m),
                 vorm=[(a["home"].get("kaart") or {}).get("vorm", [])[-5:], (a["away"].get("kaart") or {}).get("vorm", [])[-5:]],
             ))
     lijsten = select(candidates, cfg)
@@ -363,7 +372,7 @@ def main():
                        "blessuredata": af is not None},
         "lijsten": lijsten,
         # lichte lijst voor het overzicht; het volledige profiel staat per wedstrijd in data/w/<id>.json
-        "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks", "beste")}
+        "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks", "beste", "url")}
                         | {"thuis": {"naam": w["thuis"]["naam"]}, "uit": {"naam": w["uit"]["naam"]},
                            "markten": [m for m in w["markten"] if m["key"] in ("over25", "btts")]}
                         for w in wedstrijden],

@@ -79,6 +79,7 @@ class FakeFootyStats:
         m = {"id": mid, "homeID": h, "awayID": a, "status": "incomplete", "date_unix": ko,
              "home_name": self.teams[h]["name"], "away_name": self.teams[a]["name"], "competition_id": sid,
              "stadium_name": self.teams[h]["name"] + " Stadion",
+             "match_url": "/demo/" + self.teams[h]["name"].lower().replace(" ", "-") + "-vs-" + self.teams[a]["name"].lower().replace(" ", "-") + "-h2h-stats",
              "odds_ft_1": o(p["1"]), "odds_ft_x": o(p["X"]), "odds_ft_2": o(p["2"]),
              "odds_btts_yes": o(p["btts"]), "odds_btts_no": o(p["btts_nee"])}
         for n in ("05", "15", "25", "35"):
