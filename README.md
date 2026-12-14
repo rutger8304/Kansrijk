@@ -4,6 +4,7 @@ Een webapp voor je telefoon. Elke ochtend krijg je:
 
 - **Top 10**: de 10 meest waarschijnlijke picks met een odd van 1.50 of hoger
 - **Top 5**: de 5 picks met de meeste value bij een odd van 1.90 of hoger
+- **Interessant vandaag**: tot 10 wedstrijden met minimaal 50% kans en odd 1.30+ die net niet aan de strengere eisen voldoen
 - **Wedstrijden**: alle geanalyseerde wedstrijden per competitie, met kans op een goal per helft, O2.5 en BTTS
 - **Wedstrijdpagina** (tik op een wedstrijd), met vijf tabbladen:
   - *Overzicht*: samenvatting tegenover het competitiegemiddelde (over 2.5/1.5, BTTS, goals, kaarten, corners), "wie gaat winnen" (thuisvorm tegen uitvorm, met uitslagen), team trends, teamkaarten met vorm en stats voor algemeen/thuis/uit (inclusief xG), blessures en de redenering van het model

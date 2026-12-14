@@ -112,13 +112,19 @@ def naam(k, a):
     return model.MARKT_NAMEN[k].format(thuis=a["home"]["naam"], uit=a["away"]["naam"])
 
 
+def score_mix(c):
+    """Balans tussen kans en value, voor 'Interessant vandaag' en 'beste optie'."""
+    return c["kans"] + min(c["value"], 0.20) - (0 if c.get("h2h_ok", True) else 0.02)
+
+
 def select(candidates, cfg):
+    """Vult de lijsten in de volgorde van config.json; een wedstrijd komt maar in één lijst."""
     eisen = cfg["eisen"]
     used = set()
     out = {}
-    order = sorted(cfg["lijsten"].items(), key=lambda kv: kv[1]["sorteer_op"] != "kans")
-    for lnaam, L in order:
-        min_kans = eisen["min_kans_veilig"] if L["sorteer_op"] == "kans" else eisen["min_kans_value"]
+    for lnaam, L in cfg["lijsten"].items():
+        min_kans = L.get("min_kans", eisen.get("min_kans_veilig", 0.6))
+        base_value = L.get("min_value", eisen.get("min_value", 0))
 
         def ok(c, min_value):
             if c["match_id"] in used:
@@ -131,21 +137,24 @@ def select(candidates, cfg):
             pen = 0 if c["h2h_ok"] else 0.02
             if L["sorteer_op"] == "kans":
                 return (c["kans"] - pen, c["value"])
-            return (min(c["value"], 0.25) + 0.3 * c["kans"] - pen, c["kans"])
+            if L["sorteer_op"] == "value":
+                return (min(c["value"], 0.25) + 0.3 * c["kans"] - pen, c["kans"])
+            return (score_mix(c), c["kans"])
 
         lijst = []
-        for min_value, label in ((eisen["min_value"], None), (-0.03, "geen value")):
+        passes = [(base_value, None)] + ([(-0.03, "geen value")] if L.get("opvullen") and base_value > -0.03 else [])
+        for min_value, label in passes:
             for c in sorted((c for c in candidates if ok(c, min_value)), key=key, reverse=True):
                 if len(lijst) >= L["aantal"]:
                     break
                 if c["match_id"] in used:
                     continue
                 c = dict(c)
-                if label and c["value"] < eisen["min_value"]:
+                if label and c["value"] < base_value:
                     c["label"] = label
                 lijst.append(c)
                 used.add(c["match_id"])
-            if len(lijst) >= L["aantal"] or L["sorteer_op"] != "kans":
+            if len(lijst) >= L["aantal"]:
                 break
         out[lnaam] = {"titel": L["titel"], "picks": lijst}
     return out
@@ -193,6 +202,9 @@ def match_card(a, tz, leagues, picks_by_match, league_avg):
             } for g in h2h],
         }
 
+    opties = [m for m in markten if m["odd"] and m["odd"] >= 1.30 and m["kans"] >= 0.50]
+    beste = max(opties, key=lambda m: m["kans"] + min(m["value"], 0.20)) if opties else None
+
     tm = a["timing"]
     badges = []
     ph, pa = a["home"].get("ppg10") or 0, a["away"].get("ppg10") or 0
@@ -235,6 +247,7 @@ def match_card(a, tz, leagues, picks_by_match, league_avg):
         "timing": {"fhg": round(tm["fhg"], 4), "shg": round(tm["shg"], 4)},
         "markten": markten, "badges": badges, "tekst": " ".join(tekst), "redenen": a["redenen"],
         "picks": picks_by_match.get(m["id"], []),
+        "beste": beste,
     }
 
 
@@ -345,12 +358,12 @@ def main():
         "datum": datum,
         "gegenereerd": now.isoformat(timespec="minutes"),
         "demo": bool(args.demo),
-        "instellingen": {"min_kans_veilig": cfg["eisen"]["min_kans_veilig"], "min_kans_value": cfg["eisen"]["min_kans_value"]},
+        "instellingen": {k: {"min_kans": L.get("min_kans"), "min_odd": L["min_odd"], "titel": L["titel"]} for k, L in cfg["lijsten"].items()},
         "statistiek": {"wedstrijden": len(matches), "geanalyseerd": len(analysed), "overgeslagen": skipped,
                        "blessuredata": af is not None},
         "lijsten": lijsten,
         # lichte lijst voor het overzicht; het volledige profiel staat per wedstrijd in data/w/<id>.json
-        "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks")}
+        "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks", "beste")}
                         | {"thuis": {"naam": w["thuis"]["naam"]}, "uit": {"naam": w["uit"]["naam"]},
                            "markten": [m for m in w["markten"] if m["key"] in ("over25", "btts")]}
                         for w in wedstrijden],

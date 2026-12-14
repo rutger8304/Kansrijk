@@ -35,7 +35,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offse
 .bar .t span{display:block;color:#b9ae98;font-weight:500;font-size:12px}
 .back{background:var(--gold);color:var(--dark);border:0;border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;min-height:44px}
 nav{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:9;background:var(--dark);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 8px;border-bottom:1px solid #3a3226}
-nav button{background:none;border:0;color:#cfc4ad;font-weight:600;font-size:15px;padding:14px 12px;white-space:nowrap;border-bottom:3px solid transparent;min-height:48px}
+nav button{background:none;border:0;color:#cfc4ad;font-weight:600;font-size:14px;padding:14px 9px;white-space:nowrap;border-bottom:3px solid transparent;min-height:48px}
 nav button.on{color:var(--gold);border-color:var(--gold)}
 </style>
 <div class="bar">
@@ -46,6 +46,7 @@ nav button.on{color:var(--gold);border-color:var(--gold)}
 <nav id="nav">
   <button data-v="top10">Top 10</button>
   <button data-v="top5">Top 5</button>
+  <button data-v="int">Interessant</button>
   <button data-v="alle">Wedstrijden</button>
   <button data-v="res">Resultaten</button>
 </nav>
@@ -201,6 +202,8 @@ const sgn = (x, d = 1) => { if (x == null) return "—"; const r = +(x * 100).to
 const tijd = iso => iso ? new Date(iso).toLocaleTimeString("nl-NL", {hour:"2-digit", minute:"2-digit"}) : "";
 const dag = iso => iso ? new Date(iso).toLocaleDateString("nl-NL", {day:"numeric", month:"short"}) : "";
 const lang = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", {weekday:"long", day:"numeric", month:"long"});
+const LNAAM = {veilig: "Top 10", value: "Top 5", interessant: "Interessant"};
+const LAANTAL = {veilig: 10, value: 5, interessant: 10};
 const MARKET_PILL = k => k === "1" || k === "2" || k === "X" ? "p-blue" : "p-green";
 
 let P = null, H = [], VIEW = "top10", LIGA = "Alle", PERIOD = 30, DTAB = "ov", SRCK = "venue", TT = "thuis";
@@ -225,11 +228,11 @@ function hero() {
   const s = P.statistiek, L = P.lijsten, hit = stats30();
   return `<section class="hero"><div class="k">${esc(lang(P.datum)).toUpperCase()} · NL-TIJD</div>
     <h1>Picks van vandaag</h1>
-    <p>${(L.veilig?.picks.length || 0) + (L.value?.picks.length || 0)} picks uit ${s.geanalyseerd} geanalyseerde wedstrijden. Check altijd de actuele odd voor je inzet.</p>
+    <p>${(L.veilig?.picks.length || 0) + (L.value?.picks.length || 0)} toppicks en ${L.interessant?.picks.length || 0} interessante wedstrijden uit ${s.geanalyseerd} geanalyseerd. Check altijd de actuele odd voor je inzet.</p>
     <div class="kpis">
       <div class="kpi g"><b>${L.veilig?.picks.length || 0}</b><span>Top 10 · odd 1.50+</span></div>
       <div class="kpi g"><b>${L.value?.picks.length || 0}</b><span>Top 5 · odd 1.90+</span></div>
-      <div class="kpi"><b>${s.geanalyseerd}</b><span>wedstrijden geanalyseerd</span></div>
+      <div class="kpi g"><b>${L.interessant?.picks.length || 0}</b><span>interessant vandaag</span></div>
       <div class="kpi"><b>${hit == null ? "—" : pct(hit)}</b><span>raak, laatste 30 dagen</span></div>
     </div></section>`;
 }
@@ -260,21 +263,25 @@ function pickCard(p, i) {
 }
 
 function viewList(key) {
-  const L = P.lijsten[key], min = key === "veilig" ? P.instellingen?.min_kans_veilig : P.instellingen?.min_kans_value;
+  const L = P.lijsten[key], ins = P.instellingen?.[key] || {}, min = ins.min_kans ?? (key === "veilig" ? P.instellingen?.min_kans_veilig : P.instellingen?.min_kans_value);
   let h = hero() + notes();
   if (!L?.picks.length) return h + `<div class="empty">Vandaag geen picks die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
-  if (L.picks.length < (key === "veilig" ? 10 : 5)) h += `<div class="note">Vandaag ${L.picks.length} pick${L.picks.length > 1 ? "s" : ""} die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
+  if (key === "interessant") h += `<div class="note">Wedstrijden met minimaal ${pct(min || 0.5)} kans en een odd van 1.30+ die net niet aan de strengere eisen van de Top 10 of Top 5 voldoen. Minder zeker, wel het bekijken waard.</div>`;
+  if (key !== "interessant" && L.picks.length < LAANTAL[key]) h += `<div class="note">Vandaag ${L.picks.length} pick${L.picks.length > 1 ? "s" : ""} die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
   return h + L.picks.map(pickCard).join("");
 }
 
 function wCard(w) {
   const m = k => w.markten.find(x => x.key === k)?.kans;
-  const inPick = w.picks?.length ? `<span class="pill p-gold">In ${w.picks.map(p => p.lijst === "veilig" ? "Top 10" : "Top 5").join(" + ")}</span>` : "";
+  const inPick = w.picks?.length ? `<span class="pill p-gold">In ${w.picks.map(p => LNAAM[p.lijst] || p.lijst).join(" + ")}</span>` : "";
+  const b = w.beste;
+  const best = b ? `<div class="pickrow"><div class="m"><small style="margin:0 0 2px">Beste optie</small>${esc(b.naam)}<small>Kans ${pct(b.kans, 1)} · fair ${b.fair?.toFixed(2)} · value <span class="${b.value >= 0 ? "pos" : "neg"}">${sgn(b.value)}</span></small></div><div class="odd">${b.odd.toFixed(2)}</div></div>` : "";
   return `<div class="card">
     <div class="meta"><span>${dag(w.aftrap)} · ${tijd(w.aftrap)}</span><span>${esc(w.competitie)}</span></div>
     <div class="vs">${esc(w.thuis.naam)}<i>v</i>${esc(w.uit.naam)}</div>
     <div class="proj"><b>${w.verwacht[0]}</b> verwachte goals <b>${w.verwacht[1]}</b></div>
     <div>${inPick}<span class="pill ${w.badges[0].startsWith("Beide") ? "p-gold" : "p-grey"}">${esc(w.badges[0])}</span></div>
+    ${best}
     <div class="tiles"><div><span>1e helft</span><b>${pct(w.timing.fhg, 1)}</b></div><div><span>O2.5</span><b>${pct(m("over25"), 1)}</b></div>
       <div><span>BTTS</span><b>${pct(m("btts"), 1)}</b></div><div><span>2e helft</span><b>${pct(w.timing.shg, 1)}</b></div></div>
     <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button></div>`;
@@ -442,7 +449,7 @@ function viewMatch(w) {
   const T = w.thuis, U = w.uit;
   const pos = t => t.positie ? `${t.positie}e${t.van ? " van " + t.van : ""} · ${t.punten} ptn` : "";
   const picks = (w.picks || []).map(p => { const m = w.markten.find(x => x.key === p.markt);
-    return `<div class="mp"><span>${p.lijst === "veilig" ? "Top 10" : "Top 5"}</span><b>${esc(m?.naam)}</b><em>${m?.odd?.toFixed(2) ?? "—"}</em><small>${pct(m?.kans)} kans · ${sgn(m?.value)}</small></div>`; }).join("");
+    return `<div class="mp"><span>${LNAAM[p.lijst] || p.lijst}</span><b>${esc(m?.naam)}</b><em>${m?.odd?.toFixed(2) ?? "—"}</em><small>${pct(m?.kans)} kans · ${sgn(m?.value)}</small></div>`; }).join("");
   const tabs = [["ov", "Overzicht"], ["goals", "Goals"], ["h2h", "H2H"], ["cor", "Corners"], ["mk", "Markten"]];
   const body = DTAB === "goals" ? tabGoals(w) : DTAB === "h2h" ? tabH2H(w) : DTAB === "cor" ? tabCorners(w) : DTAB === "mk" ? tabMarkten(w) : tabOverzicht(w);
   return `<section class="mh">
@@ -471,7 +478,7 @@ function viewRes() {
   const k = list => { const n = list.length, w = list.filter(h => h.uitslag === "gewonnen").length;
     const pr = list.reduce((s, h) => s + (h.uitslag === "gewonnen" ? h.odd - 1 : -1), 0); return {n, hit: n ? w / n : null, roi: n ? pr / n : null, pr}; };
   let h = `<div class="seg">${[[7, "7 dagen"], [30, "30 dagen"], [3650, "Alles"]].map(([d, l]) => `<button data-p="${d}" class="${d === PERIOD ? "on" : ""}">${l}</button>`).join("")}</div>`;
-  for (const [key, label] of [["veilig", "Top 10 · 1.50+"], ["value", "Top 5 · 1.90+"]]) {
+  for (const [key, label] of [["veilig", "Top 10 · 1.50+"], ["value", "Top 5 · 1.90+"], ["interessant", "Interessant vandaag"]]) {
     const s = k(done.filter(x => x.lijst === key));
     h += `<div class="card"><div class="meta"><b>${label}</b><span>${s.n} afgerond</span></div>
       <div class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0">
@@ -483,14 +490,14 @@ function viewRes() {
   return h + `<div class="card">${recent.map(x => {
     const c = x.uitslag === "gewonnen" ? "w" : x.uitslag === "verloren" ? "l" : "o";
     return `<div class="res"><div>${esc(x.thuis)} v ${esc(x.uit)} ${x.score ? `<span style="color:var(--muted)">(${esc(x.score)})</span>` : ""}
-      <small>${esc(x.markt_naam)} @ ${Number(x.odd).toFixed(2)} · ${x.lijst === "veilig" ? "Top 10" : "Top 5"} · ${dag(x.datum + "T12:00:00")}</small></div>
+      <small>${esc(x.markt_naam)} @ ${Number(x.odd).toFixed(2)} · ${LNAAM[x.lijst] || x.lijst} · ${dag(x.datum + "T12:00:00")}</small></div>
       <span class="rd ${c}">${c === "w" ? "✓" : c === "l" ? "✗" : "·"}</span></div>`; }).join("")}</div>`;
 }
 
 function render() {
   const hash = location.hash.slice(1);
   const wid = hash.startsWith("w-") ? hash.slice(2) : null;
-  if (!wid && ["top10", "top5", "alle", "res"].includes(hash)) VIEW = hash;
+  if (!wid && ["top10", "top5", "int", "alle", "res"].includes(hash)) VIEW = hash;
   $("#back").hidden = !wid;
   $("#nav").style.display = wid ? "none" : "";
   document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === VIEW));
@@ -501,7 +508,7 @@ function render() {
     if (DETAIL[wid] === undefined) { html = `<div class="empty">Laden…</div>`; loadDetail(wid).then(() => { if (location.hash === "#w-" + wid) render(); }); }
     else html = viewMatch(DETAIL[wid]);
   }
-  else html = VIEW === "top10" ? viewList("veilig") : VIEW === "top5" ? viewList("value") : VIEW === "alle" ? viewAll() : viewRes();
+  else html = VIEW === "top10" ? viewList("veilig") : VIEW === "top5" ? viewList("value") : VIEW === "int" ? viewList("interessant") : VIEW === "alle" ? viewAll() : viewRes();
   $("#main").innerHTML = html + `<footer>${P ? `Bijgewerkt ${new Date(P.gegenereerd).toLocaleString("nl-NL", {dateStyle:"short", timeStyle:"short"})} · ${P.statistiek.geanalyseerd}/${P.statistiek.wedstrijden} wedstrijden<br>` : ""}Kansen zijn schattingen, geen garanties. Speel bewust · 18+ · loketkansspel.nl</footer>`;
 }
 
