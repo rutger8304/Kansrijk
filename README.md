@@ -17,7 +17,7 @@ Een webapp voor je telefoon. Elke ochtend krijg je:
 
 Deze markten doen mee voor de picks: 1X2, dubbele kans (1X/X2), over 1.5, over 2.5, under 3.5, BTTS, over 2.5 + BTTS, teamgoals over 1.5/2.5 (thuis en uit) en BTTS + winst. Odds voor dubbele kans, teamgoals en BTTS + winst komen van API-Football.
 
-De app draait gratis op GitHub. Elke ochtend om ±07:15 haalt GitHub automatisch de data op, rekent alles door en zet de nieuwe picks klaar.
+De app draait gratis op GitHub. Elke dag om ±07:15, 12:15 en 17:15 haalt GitHub automatisch de data op, rekent alles door en zet de picks klaar. Wedstrijden die al bezig zijn blijven zichtbaar (met LIVE-label), en picks van begonnen wedstrijden blijven staan.
 
 ---
 

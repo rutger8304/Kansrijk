@@ -128,10 +128,12 @@ def score_mix(c):
     return c["kans"] + min(c["value"], 0.20) - (0 if c.get("h2h_ok", True) else 0.02)
 
 
-def select(candidates, cfg):
-    """Vult de lijsten in de volgorde van config.json; een wedstrijd komt maar in één lijst."""
+def select(candidates, cfg, locked=None):
+    """Vult de lijsten in de volgorde van config.json; een wedstrijd komt maar in één lijst.
+    locked = picks die al vaststaan (wedstrijd begonnen), per lijst."""
     eisen = cfg["eisen"]
-    used = set()
+    locked = locked or {}
+    used = {p["match_id"] for L in locked.values() for p in L}
     out = {}
     for lnaam, L in cfg["lijsten"].items():
         min_kans = L.get("min_kans", eisen.get("min_kans_veilig", 0.6))
@@ -152,7 +154,7 @@ def select(candidates, cfg):
                 return (min(c["value"], 0.25) + 0.3 * c["kans"] - pen, c["kans"])
             return (score_mix(c), c["kans"])
 
-        lijst = []
+        lijst = [dict(p, gestart=True) for p in locked.get(lnaam, [])][: L["aantal"]]
         passes = [(base_value, None)] + ([(-0.03, "geen value")] if L.get("opvullen") and base_value > -0.03 else [])
         for min_value, label in passes:
             for c in sorted((c for c in candidates if ok(c, min_value)), key=key, reverse=True):
@@ -309,13 +311,13 @@ def main():
 
     lastx_cache, analysed, skipped = {}, [], {}
     for m in matches:
-        if (m.get("status") or "incomplete") != "incomplete":
+        if (m.get("status") or "incomplete") in ("complete", "canceled", "suspended"):
             continue
         ko = fnum(first(m, "date_unix"))
-        if ko and ko < time.time() - 600 and not args.demo:
-            continue
+        gestart = bool(ko and ko < time.time() - 600 and not args.demo)
         a, reden = analyse_match(m, fs, cfg, pool, tables, names, lastx_cache)
         if a:
+            a["gestart"] = gestart  # bezig: wel tonen, niet meer als nieuwe pick kiezen
             analysed.append(a)
         else:
             skipped[reden] = skipped.get(reden, 0) + 1
@@ -347,6 +349,8 @@ def main():
     # 4. kandidaten en selectie
     candidates = []
     for a in analysed:
+        if a.get("gestart"):
+            continue
         m = a["m"]
         ko = fnum(first(m, "date_unix"))
         for p in a["picks"]:
@@ -357,7 +361,19 @@ def main():
                 verwacht=a["lam"], h2h_aantal=len(a["h2h"]), blessures=a["injuries"], url=match_url(m),
                 vorm=[(a["home"].get("kaart") or {}).get("vorm", [])[-5:], (a["away"].get("kaart") or {}).get("vorm", [])[-5:]],
             ))
-    lijsten = select(candidates, cfg)
+    # picks van een eerdere run vandaag waarvan de wedstrijd al begonnen is, blijven staan
+    locked = {}
+    prev_path = DATA / "predictions.json"
+    if prev_path.exists():
+        try:
+            prev = json.loads(prev_path.read_text())
+            if prev.get("datum") == datum:
+                now_iso = now.isoformat()
+                for lnaam, L in (prev.get("lijsten") or {}).items():
+                    locked[lnaam] = [p for p in L.get("picks", []) if p.get("aftrap") and p["aftrap"] <= now_iso]
+        except (ValueError, OSError):
+            pass
+    lijsten = select(candidates, cfg, locked)
     picks_by_match = {}
     for lnaam, L in lijsten.items():
         for p in L["picks"]:
