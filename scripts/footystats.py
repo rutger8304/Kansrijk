@@ -13,8 +13,26 @@ class FootyStats:
         self.key = key
         self._league_names = None
 
+    calls = []  # samenvatting van elke API-aanroep (zonder sleutel), voor het runverslag
+
     def _get(self, path, **params):
-        data = get_json(f"{BASE}/{path}", {"key": self.key, **params})
+        try:
+            data = get_json(f"{BASE}/{path}", {"key": self.key, **params})
+        except RuntimeError as e:
+            FootyStats.calls.append({"pad": path, "params": params, "fout": str(e)[:300]})
+            raise
+        info = {"pad": path, "params": params}
+        if isinstance(data, dict):
+            info["velden"] = sorted(data.keys())[:15]
+            for k in ("success", "message", "metadata", "pager"):
+                if k in data:
+                    info[k] = str(data[k])[:300]
+            d = data.get("data")
+            info["aantal"] = len(d) if isinstance(d, (list, dict)) else None
+            if isinstance(d, list) and d and isinstance(d[0], dict):
+                info["voorbeeld_velden"] = sorted(d[0].keys())[:60]
+        if len(FootyStats.calls) < 400:
+            FootyStats.calls.append(info)
         if isinstance(data, dict) and data.get("success") is False:
             raise RuntimeError(f"FootyStats-fout bij {path}: {data.get('message') or data}")
         return data.get("data", data) if isinstance(data, dict) else data

@@ -4,7 +4,12 @@ on:
   schedule:
     # 06:15 UTC = 07:15 Nederlandse wintertijd / 08:15 zomertijd
     - cron: "15 6 * * *"
-  workflow_dispatch: {}   # handmatig starten via de Actions-tab
+  workflow_dispatch:     # handmatig starten via de Actions-tab
+    inputs:
+      datum:
+        description: "Datum (JJJJ-MM-DD), leeg = vandaag"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -28,7 +33,9 @@ jobs:
         env:
           FOOTYSTATS_KEY: ${{ secrets.FOOTYSTATS_KEY }}
           APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
-        run: python scripts/run_daily.py
+          DATUM: ${{ github.event.inputs.datum }}
+        run: |
+          if [ -n "$DATUM" ]; then python scripts/run_daily.py --datum "$DATUM"; else python scripts/run_daily.py; fi
 
       - name: Resultaat opslaan
         run: |

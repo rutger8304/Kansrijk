@@ -26,8 +26,13 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 
 
+LOG = []
+
+
 def log(*a):
-    print(*a, flush=True)
+    line = " ".join(str(x) for x in a)
+    LOG.append(line)
+    print(line, flush=True)
 
 
 def get_profile(fs, tid, side, sid, pool, tables, names, lastx_cache, need):
@@ -271,6 +276,7 @@ def main():
 
     # 2. competitiedata (vorm, stand, H2H) en de wedstrijden van vandaag
     leagues = fs.league_names()
+    log(f"Competities in je pakket: {len(set(leagues.values()))} ({len(leagues)} seizoenen)")
     pool, tables, names, league_avg = build_pool(fs, log)
     log(f"Competitiedata: {len(pool)} teams")
     matches = fs.matches_on(datum, cfg["timezone"])
@@ -370,6 +376,10 @@ def main():
     history = history[-3000:]
     hist_path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
     log("Klaar:", {k: len(v["picks"]) for k, v in lijsten.items()}, f"{len(wedstrijden)} wedstrijdprofielen")
+    # runverslag (zonder API-sleutels) zodat problemen achteraf te zien zijn
+    (DATA / "runlog.json").write_text(json.dumps({"tijd": now.isoformat(timespec="minutes"), "datum": datum, "log": LOG,
+                                                 "footystats": getattr(FootyStats, "calls", [])[:400]},
+                                                ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
