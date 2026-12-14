@@ -11,6 +11,7 @@ BASE = "https://api.football-data-api.com"
 class FootyStats:
     def __init__(self, key):
         self.key = key
+        self.last_pager = None
         self._league_names = None
 
     calls = []  # samenvatting van elke API-aanroep (zonder sleutel), voor het runverslag
@@ -33,6 +34,7 @@ class FootyStats:
                 info["voorbeeld_velden"] = sorted(d[0].keys())[:60]
         if len(FootyStats.calls) < 400:
             FootyStats.calls.append(info)
+        self.last_pager = data.get("pager") if isinstance(data, dict) else None
         if isinstance(data, dict) and data.get("success") is False:
             raise RuntimeError(f"FootyStats-fout bij {path}: {data.get('message') or data}")
         return data.get("data", data) if isinstance(data, dict) else data
@@ -80,7 +82,8 @@ class FootyStats:
         while True:
             rows = self._get("league-matches", season_id=season_id, max_per_page=1000, page=page) or []
             out.extend(rows)
-            if len(rows) < 1000 or page >= 5:
+            max_page = int((self.last_pager or {}).get("max_page") or 1)
+            if page >= max_page or not rows or page >= 10:
                 break
             page += 1
         return out
@@ -91,7 +94,8 @@ class FootyStats:
         while True:
             rows = self._get("todays-matches", date=date, timezone=timezone, page=page) or []
             out.extend(rows)
-            if len(rows) < 200 or page >= 10:
+            max_page = int((self.last_pager or {}).get("max_page") or 1)
+            if page >= max_page or not rows or page >= 10:
                 break
             page += 1
         return out
