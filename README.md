@@ -69,7 +69,7 @@ Dit gebeurt per wedstrijd:
 6. **H2H:** bij **5 of meer onderlinge duels** telt het onderlinge doelpuntenpatroon mee (15%). Bij minder dan 5 krijgt de pick een label "H2H (<5)" en zakt hij iets in de ranglijst.
 7. **Blessures/schorsingen** (via API-Football): per speler die zeker mist, daalt de verwachting van dat team met 2,5% (maximaal 12,5%).
 8. **Poisson-verdeling** van alle mogelijke uitslagen. Daaruit volgt de kans per markt.
-9. **Mengen met de markt:** de modelkans wordt voor 35% gemengd met de kans die de bookmaker inschat (zonder zijn marge). Dat maakt de kansen realistischer.
+9. **Mengen met de markt en de statistiek:** bij 1X2 en dubbele kans telt de bookmaker (zonder marge) voor 50% mee. Bij goalmarkten telt de bookmaker 30% en de echte frequentie 25%: hoe vaak de thuisploeg thuis en de uitploeg uit over X goals, BTTS of 2+ eigen goals had, en hoe vaak de tegenstander 2+ goals weggaf. Zo kan een underdog die vaak scoort tegen een lekke defensie toch hoog uitkomen bij teamgoals.
 10. **Value** = kans × odd − 1. Positief betekent dat de odd hoger is dan het model eerlijk vindt.
 
 **Selectie:** per wedstrijd komt er maximaal 1 pick in de lijsten.

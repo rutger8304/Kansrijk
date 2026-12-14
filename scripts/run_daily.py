@@ -92,7 +92,10 @@ def score_match(a, cfg):
     lam_h, lam_a, redenen = res
     p_model = model.market_probs(lam_h, lam_a, cfg["model"]["max_goals"])
     implied = model.market_implied(a["odds"])
-    p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"])
+    hv = (a["home"].get("kaart") or {}).get("venue")
+    av = (a["away"].get("kaart") or {}).get("venue")
+    stats = model.stat_probs(hv, av)
+    p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"], stats, cfg["model"].get("gewicht_statistiek", 0))
     a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
              timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
     h2h_ok = len(a["h2h"]) >= cfg["eisen"]["gewenst_h2h"]

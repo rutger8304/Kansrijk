@@ -172,5 +172,52 @@ def market_implied(odds):
     return out
 
 
-def blend(model_p, implied, weight):
-    return {k: (1 - weight) * v + weight * implied[k] if k in implied else v for k, v in model_p.items()}
+UITSLAG = {"1", "X", "2", "1X", "X2", "12"}
+
+
+def stat_probs(hv, av):
+    """Kansen uit de echte frequenties: thuisploeg in thuiswedstrijden, uitploeg in uitwedstrijden (laatste 10)."""
+    if not hv or not av:
+        return {}
+
+    def avg(a, b):
+        return None if a is None or b is None else (a + b) / 200
+
+    out = {}
+    for n in ("05", "15", "25", "35"):
+        v = avg(hv.get("o" + n), av.get("o" + n))
+        if v is not None:
+            out["over" + n], out["under" + n] = v, 1 - v
+    v = avg(hv.get("btts"), av.get("btts"))
+    if v is not None:
+        out["btts"], out["btts_nee"] = v, 1 - v
+    # teamgoals: wat het team zelf maakt en wat de tegenstander weggeeft
+    for team, opp, side in ((hv, av, "thuis"), (av, hv, "uit")):
+        for n in ("15", "25"):
+            v = avg(team.get("s" + n), opp.get("c" + n))
+            if v is not None:
+                out[f"{side}_over{n}"] = v
+    return out
+
+
+def blend(model_p, implied, weight, stats=None, w_stat=0.0):
+    """Mengt model, bookmaker en echte statistiek. weight is een getal of {'uitslag': x, 'goals': y}."""
+    stats = stats or {}
+    out = {}
+    for k, v in model_p.items():
+        wm = weight if isinstance(weight, (int, float)) else weight["uitslag" if k in UITSLAG else "goals"]
+        parts = [(v, 1.0)]
+        if k in implied:
+            parts.append((implied[k], wm))
+        if k in stats and k not in UITSLAG:
+            parts.append((stats[k], w_stat))
+        rest = 1.0 - sum(w for _, w in parts[1:])
+        parts[0] = (v, max(rest, 0.2))
+        tot = sum(w for _, w in parts)
+        out[k] = sum(p * w for p, w in parts) / tot
+    # dubbele kans consistent houden met de gemengde 1X2 (en met eigen odds als die er zijn)
+    for k, (x, y) in {"1X": ("1", "X"), "X2": ("X", "2"), "12": ("1", "2")}.items():
+        base = out["1"] + out["X"] + out["2"]
+        dc = (out[x] + out[y]) / base
+        out[k] = 0.5 * dc + 0.5 * implied[k] if k in implied else dc
+    return out

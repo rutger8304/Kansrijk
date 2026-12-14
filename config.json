@@ -45,8 +45,12 @@
     "gewicht_vorm": 0.06,
     "blessure_per_speler": 0.025,
     "blessure_max": 0.125,
-    "gewicht_markt": 0.35,
-    "max_goals": 10
+    "gewicht_markt": {
+      "uitslag": 0.5,
+      "goals": 0.3
+    },
+    "max_goals": 10,
+    "gewicht_statistiek": 0.25
   },
   "markten": [
     "1",
