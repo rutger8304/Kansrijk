@@ -75,5 +75,20 @@
     "max_wedstrijden": 30,
     "bookmaker_id": 8,
     "max_verzoeken_per_dag": 95
+  },
+  "combi": {
+    "min_kans_been": 0.75,
+    "min_odd_been": 1.12,
+    "min_value_been": -0.06,
+    "double": {
+      "titel": "Double van de dag",
+      "benen": 2,
+      "min_odd": 1.4
+    },
+    "triple": {
+      "titel": "Triple van de dag",
+      "benen": 3,
+      "min_odd": 1.7
+    }
   }
 }

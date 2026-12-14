@@ -173,6 +173,50 @@ def select(candidates, cfg, locked=None):
     return out
 
 
+def make_combis(candidates, cfg, datum, prev=None, now_iso=""):
+    """Double en triple van de dag: zekerste benen uit verschillende wedstrijden.
+    Een combi waarvan een been al begonnen is, blijft staan."""
+    from itertools import combinations
+    cc = cfg.get("combi") or {}
+    best = {}
+    for c in candidates:
+        if c["kans"] < cc.get("min_kans_been", 0.75) or c["odd"] < cc.get("min_odd_been", 1.12):
+            continue
+        if c["value"] < cc.get("min_value_been", -0.06):
+            continue
+        if c["match_id"] not in best or c["kans"] > best[c["match_id"]]["kans"]:
+            best[c["match_id"]] = c
+    pool = sorted(best.values(), key=lambda c: c["kans"], reverse=True)[:15]
+    out = {}
+    for naam in ("double", "triple"):
+        C = cc.get(naam)
+        if not C:
+            continue
+        oud = (prev or {}).get(naam)
+        if oud and any(b.get("aftrap") and b["aftrap"] <= now_iso for b in oud.get("benen", [])):
+            out[naam] = dict(oud, gestart=True)
+            continue
+        top = None
+        for combo in combinations(pool, C["benen"]):
+            odd = kans = 1.0
+            for b in combo:
+                odd *= b["odd"]
+                kans *= b["kans"]
+            if odd < C["min_odd"]:
+                continue
+            if top is None or kans > top[0]:
+                top = (kans, odd, combo)
+        if top:
+            kans, odd, combo = top
+            out[naam] = {
+                "titel": C["titel"], "id": f"{naam}-{datum}", "odd": round(odd, 2), "kans": round(kans, 4),
+                "value": round(kans * odd - 1, 4),
+                "benen": [{k: b.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
+                                                 "markt_naam", "odd", "kans", "value", "url")} for b in combo],
+            }
+    return out
+
+
 def team_card(t):
     k = t.get("kaart") or {}
     return {"naam": t["naam"], "positie": k.get("positie"), "van": k.get("van"), "punten": k.get("punten"), "doelsaldo": k.get("doelsaldo"),
@@ -401,6 +445,14 @@ def main():
         except (ValueError, OSError):
             pass
     lijsten = select(candidates, cfg, locked)
+    prev_combis = None
+    if prev_path.exists():
+        try:
+            prev = json.loads(prev_path.read_text())
+            prev_combis = prev.get("combis") if prev.get("datum") == datum else None
+        except (ValueError, OSError):
+            pass
+    combis = make_combis(candidates, cfg, datum, prev_combis, now.isoformat())
     picks_by_match = {}
     for lnaam, L in lijsten.items():
         for p in L["picks"]:
@@ -417,6 +469,7 @@ def main():
         "statistiek": {"wedstrijden": len(matches), "geanalyseerd": len(analysed), "overgeslagen": skipped,
                        "blessuredata": af is not None},
         "lijsten": lijsten,
+        "combis": combis,
         # lichte lijst voor het overzicht; het volledige profiel staat per wedstrijd in data/w/<id>.json
         "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks", "beste", "url")}
                         | {"thuis": {"naam": w["thuis"]["naam"]}, "uit": {"naam": w["uit"]["naam"]},
@@ -441,9 +494,19 @@ def main():
                 continue
             history.append({k: p.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
                                                   "markt_naam", "odd", "kans", "value")} | {"datum": datum, "lijst": lnaam, "uitslag": None})
+    for cnaam, cb in combis.items():
+        if (cb["id"], cnaam) in al:
+            continue
+        history.append({"match_id": cb["id"], "combi": True, "lijst": cnaam, "datum": datum, "uitslag": None,
+                        "aftrap": min(b["aftrap"] for b in cb["benen"] if b.get("aftrap")) if cb["benen"] else None,
+                        "thuis": cb["titel"], "uit": "", "markt": "combi",
+                        "markt_naam": " + ".join(f"{b['thuis']}–{b['uit']}: {b['markt_naam']}" for b in cb["benen"]),
+                        "odd": cb["odd"], "kans": cb["kans"], "value": cb["value"],
+                        "benen": [dict(b, uitslag=None) for b in cb["benen"]]})
     history = history[-3000:]
     hist_path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
-    log("Klaar:", {k: len(v["picks"]) for k, v in lijsten.items()}, f"{len(wedstrijden)} wedstrijdprofielen")
+    log("Klaar:", {k: len(v["picks"]) for k, v in lijsten.items()}, {k: (v["odd"], v["kans"]) for k, v in combis.items()},
+        f"{len(wedstrijden)} wedstrijdprofielen")
     # runverslag (zonder API-sleutels) zodat problemen achteraf te zien zijn
     (DATA / "runlog.json").write_text(json.dumps({"tijd": now.isoformat(timespec="minutes"), "datum": datum, "log": LOG,
                                                  "footystats": getattr(FootyStats, "calls", [])[:400]},

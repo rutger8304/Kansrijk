@@ -16,8 +16,57 @@ def won(markt, h, a):
 
 def settle_history(history, fs, now, max_calls=80):
     cache, calls = {}, 0
+    calls_box = [0]
+
+    def fetch(mid):
+        if mid not in cache:
+            if calls_box[0] >= max_calls:
+                return None
+            calls_box[0] += 1
+            try:
+                d = fs.match(mid)
+                cache[mid] = d[0] if isinstance(d, list) and d else d
+            except RuntimeError:
+                cache[mid] = None
+        return cache[mid]
+
     for h in history:
-        if h.get("uitslag") is not None:
+        if h.get("uitslag") is not None or not h.get("combi"):
+            continue
+        for b in h.get("benen", []):
+            if b.get("uitslag") is not None:
+                continue
+            ko = b.get("aftrap")
+            if ko and dt.datetime.fromisoformat(ko) > now - dt.timedelta(hours=2):
+                continue
+            d = fetch(b["match_id"])
+            if not d:
+                continue
+            if d.get("status") in ("canceled", "suspended"):
+                b["uitslag"] = "vervallen"
+            elif d.get("status") == "complete":
+                hg, ag = fnum(d.get("homeGoalCount")), fnum(d.get("awayGoalCount"))
+                if hg is not None and ag is not None:
+                    b["score"] = f"{int(hg)}-{int(ag)}"
+                    b["uitslag"] = "gewonnen" if won(b["markt"], hg, ag) else "verloren"
+        res = [b.get("uitslag") for b in h.get("benen", [])]
+        if "verloren" in res:
+            h["uitslag"] = "verloren"
+        elif res and all(r in ("gewonnen", "vervallen") for r in res):
+            if all(r == "vervallen" for r in res):
+                h["uitslag"] = "vervallen"
+            else:
+                h["uitslag"] = "gewonnen"
+                odd = 1.0
+                for b in h["benen"]:
+                    if b.get("uitslag") == "gewonnen":
+                        odd *= b["odd"]
+                h["odd"] = round(odd, 2)  # afgelaste benen tellen als 1.00
+        h["score"] = " · ".join(b.get("score") or "?" for b in h.get("benen", []))
+    calls = calls_box[0]
+
+    for h in history:
+        if h.get("uitslag") is not None or h.get("combi"):
             continue
         ko = h.get("aftrap")
         if ko and dt.datetime.fromisoformat(ko) > now - dt.timedelta(hours=2):
