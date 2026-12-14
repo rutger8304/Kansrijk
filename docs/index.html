@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14120f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Kansrijk</title>
+<meta name="claude:search" content="A cream, gold and black football prediction app for the phone. It lists the day's top picks with odds, probability and value, every match by league, and a tap-through match profile with form, last 10 stats, head-to-head, goal timing and a market table with fair odds. A results tab tracks hit rate and ROI.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--soft:#f1ece2;--line:#e4dccb;--ink:#17140f;--muted:#7a7263;--gold:#c8a96b;--gold-d:#8a6a2c;--gold-l:#f6eedc;
+  --dark:#14120f;--dark2:#211d17;--win:#2f6b4a;--draw:#77736b;--loss:#a8423a;--pos:#2f7a4c;--neg:#a8423a;--serif:"Newsreader",Georgia,serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:10;background:var(--dark);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #3a3226}
+.logo{font:800 22px/1 Inter;letter-spacing:.02em;color:var(--gold);background:#000;padding:8px 12px;border-radius:8px}
+.logo small{display:block;font:600 8px/1.4 Inter;letter-spacing:.3em;color:#a89060;margin-top:3px}
+.bar .t{font-weight:700;line-height:1.15;font-size:15px;flex:1}
+.bar .t span{display:block;color:#b9ae98;font-weight:500;font-size:12px}
+.back{background:var(--gold);color:var(--dark);border:0;border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;min-height:44px}
+nav{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:9;background:var(--dark);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 8px;border-bottom:1px solid #3a3226}
+nav button{background:none;border:0;color:#cfc4ad;font-weight:600;font-size:15px;padding:14px 12px;white-space:nowrap;border-bottom:3px solid transparent;min-height:48px}
+nav button.on{color:var(--gold);border-color:var(--gold)}
+</style>
+<div class="bar">
+  <div class="logo">KANSRIJK<small>SLIMMER WEDDEN</small></div>
+  <div class="t">Voorspellingen<span id="sub">Voorspellingen</span></div>
+  <button class="back" id="back" hidden>← Terug</button>
+</div>
+<nav id="nav">
+  <button data-v="top10">Top 10</button>
+  <button data-v="top5">Top 5</button>
+  <button data-v="alle">Wedstrijden</button>
+  <button data-v="res">Resultaten</button>
+</nav>
+
+<style>
+main{max-width:720px;margin:0 auto;padding:16px 14px calc(env(safe-area-inset-bottom) + 40px)}
+.hero{background:var(--dark);color:#fff;margin:-16px -14px 16px;padding:22px 18px 24px;border-bottom:4px solid var(--gold)}
+.hero .k{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.06em}
+.hero h1{font:600 34px/1.05 var(--serif);margin:6px 0 10px}
+.hero p{color:#d3c9b6;margin:0;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.kpi{background:var(--dark2);border:1px solid #3a3226;border-radius:14px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;line-height:1.1}
+.kpi span{font-size:12px;color:#b9ae98}
+.kpi.g b{color:var(--gold)}
+.note{background:var(--gold-l);border:1px solid #e9d9b4;color:var(--gold-d);border-radius:12px;padding:10px 12px;font-size:13px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}
+.meta b{color:var(--gold-d)}
+.vs{font:600 25px/1.15 var(--serif);margin:8px 0 4px}
+.vs i{font:400 14px Inter;color:var(--muted);font-style:normal;margin:0 4px}
+.proj{font-size:14px;color:var(--muted);margin-bottom:10px}
+.proj b{color:var(--ink)}
+.pill{display:inline-block;white-space:nowrap;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;margin:0 6px 6px 0}
+.p-gold{background:var(--gold-l);color:var(--gold-d);border:1px solid #e3cf9f}
+.p-green{background:#e3efe7;color:#245c3d}
+.p-blue{background:#e5ecf7;color:#2b4f86}
+.p-grey{background:var(--soft);color:var(--muted);border:1px solid var(--line)}
+.pickrow{display:flex;gap:10px;align-items:stretch;margin:6px 0 10px}
+.pickrow .m{flex:1;background:var(--soft);border-radius:12px;padding:10px 12px;font-weight:700}
+.pickrow .m small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.odd{background:var(--dark);color:var(--gold);border-radius:12px;padding:10px 14px;font-weight:800;font-size:20px;display:grid;place-items:center;min-width:72px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0 12px}
+.tiles div{background:var(--soft);padding:9px 10px;border-radius:4px}
+.tiles span{display:block;font-size:11px;color:var(--muted)}
+.tiles b{font-size:15px}
+.cta{display:block;width:100%;border:0;border-radius:12px;padding:13px;font-weight:700;font-size:15px;min-height:48px}
+.cta.gold{background:var(--gold);color:var(--dark)}
+.cta.dark{background:var(--dark);color:#fff;box-shadow:inset 0 -3px 0 var(--gold)}
+.dots{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
+.dot{width:24px;height:24px;border-radius:50%;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
+.dot.W{background:var(--win)}.dot.G{background:var(--draw)}.dot.V{background:var(--loss)}
+.mini .dot{width:18px;height:18px;font-size:9px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 14px;padding:0 14px}
+.chips button{flex:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;font-size:14px;min-height:44px}
+.chips button.on{background:var(--dark);color:var(--gold);border-color:var(--gold)}
+.empty{text-align:center;color:var(--muted);padding:40px 12px}
+</style>
+<main id="main"><div class="empty">Laden…</div></main>
+
+<style>
+.mh{background:var(--dark);color:#fff;margin:-16px -14px 0;padding:16px 14px 18px}
+.mm{color:var(--gold);font-size:13px;font-weight:600;text-align:center}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:start;text-align:center;margin-top:12px}
+.mt h2{font:600 22px/1.1 var(--serif);margin:0 0 4px;overflow-wrap:anywhere}
+.mt small{display:block;color:#b9ae98;font-size:12px;margin-bottom:8px}
+.mc{padding-top:2px}.mc b{display:block;font-size:22px;color:var(--gold)}.mc span{display:block;font-weight:700;font-size:14px;margin-top:6px}.mc small{color:#b9ae98;font-size:11px}
+.mb{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.mb span{border:1px solid #4a4031;color:#d9cdb5;border-radius:999px;padding:4px 10px;font-size:12px}
+.mp{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:center;background:var(--dark2);border:1px solid var(--gold);border-radius:12px;padding:10px 12px;margin-top:12px}
+.mp span{color:var(--gold);font-size:12px;font-weight:700}.mp b{font-size:15px}.mp em{font-style:normal;grid-row:span 2;background:var(--gold);color:var(--dark);font-weight:800;border-radius:8px;padding:8px 10px}
+.mp small{grid-column:1 / 3;color:#b9ae98;font-size:12px}
+.dt{position:sticky;top:calc(env(safe-area-inset-top) + 66px);z-index:8;display:flex;background:var(--card);border-bottom:1px solid var(--line);margin:0 -14px 14px}
+.dt button{flex:1;border:0;background:none;padding:13px 4px;font-weight:600;font-size:14px;color:var(--muted);border-bottom:3px solid transparent;min-height:48px}
+.dt button.on{color:var(--ink);border-color:var(--gold)}
+.ct{font-size:17px;margin:0 0 12px}
+.ms{text-align:center;color:#b9ae98;font-size:12px;margin-top:10px}
+.tls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.tl{border:1px solid var(--line);border-bottom:4px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+.tl.up{border-bottom-color:#7fb38f}.tl.dn{border-bottom-color:#d07a6c}.tl.md{border-bottom-color:#e3b04b}
+.tl b{font-size:22px}.tl span{font-weight:600;color:#4a443a;font-size:13px}.tl small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.cb{margin-bottom:14px}.cbv{display:flex;justify-content:space-between;align-items:baseline}.cbv b{font-size:22px}.cbv span{font-size:12px;color:var(--muted)}
+.bar2{height:12px;border-radius:6px;background:#f3c1b8;overflow:hidden;margin:6px 0}.bar2 i{display:block;height:100%;background:#8fbf8f}
+.cb p{margin:0;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:6px}
+.sub{font-weight:700;font-size:14px;margin-bottom:4px}
+.rr{display:grid;grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:13px}
+.rr span:first-child{text-align:right}.rr .b{font-weight:700}.rr small{color:var(--muted);font-size:11px}
+.rr em{font-style:normal;font-weight:800;text-align:center;border-radius:4px;padding:6px 0}
+.rr em.W{background:#bfdcc6;color:#1f5a38}.rr em.G{background:#f6d9a6;color:#7a5410}.rr em.V{background:#f3c1b8;color:#8f2f27}
+.tr{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.tr p{margin:0;font-size:14px;font-weight:500;color:#3f392f}
+.ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;border:2px solid}
+.ic.op{color:var(--pos)}.ic.neer{color:var(--neg)}.ic.neutraal{color:var(--muted)}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:12px}
+.tch{background:#4f5a73;color:#fff;padding:12px 14px}.tch b{display:block;font-size:18px}.tch span{font-size:13px;color:#dfe3ec}
+.vt,.st{margin:10px 0 0}.vt td,.st td{text-align:center}.vt th,.st th{text-align:center}
+.vt td:first-child,.st td:first-child,.vt th:first-child,.st th:first-child{text-align:left}
+.ppw{background:#e3b04b;color:#fff;font-weight:700;border-radius:6px;padding:3px 7px}
+.st .hl{background:#d7ead9;font-weight:700}
+.tblc{padding:0;overflow:hidden}
+.ft{table-layout:fixed}.ft th:first-child,.ft td:first-child{width:38%}
+.ft th{font-size:12px;text-align:center;padding:10px 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:90px}
+.ft td{text-align:center;padding:0;border-top:1px solid var(--line)}
+.ft td:first-child{text-align:left;padding:12px 8px 12px 12px;font-weight:600}
+.ft th:first-child{text-align:left;padding-left:12px}
+.ft .c{display:block;border-radius:0;padding:12px 4px;min-width:0}
+.gs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:8px;text-align:center;align-items:center}
+.gs b{display:block;font-size:22px}.gs span{font-size:12px;color:var(--muted)}
+.gm em{font-style:normal;font-weight:700;font-size:15px}.gm em.mid{color:#b07d1c}.gm small{font-size:12px;color:var(--muted)}
+.dt button{font-size:13px;padding:13px 2px}
+
+.ch,.cr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:6px;align-items:center;text-align:center}
+.ch{font-weight:700;font-size:13px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.cr{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cr:last-child{border:0}
+.cr span:nth-child(2){color:var(--muted);font-size:13px}
+.cr .win{font-weight:800;color:var(--pos)}
+.fh{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:6px}
+.fr{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.fo{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fs{font-weight:700}.fd{color:var(--muted);font-size:12px;width:48px;text-align:right}
+.muted{color:var(--muted);font-size:13px}
+.c{display:inline-block;min-width:50px;text-align:center;border-radius:6px;padding:4px 6px;font-weight:700;font-size:13px}
+.c4{background:#2f7a4c;color:#fff}.c3{background:#cfe6d6;color:#1f5a38}.c2{background:#f6e3b6;color:#7a5410}.c1{background:#f3d3cf;color:#8f2f27}.c0{background:var(--soft);color:var(--muted)}
+.gt th{text-align:center;font-size:12px;padding:8px 4px}.gt td{text-align:center;padding:8px 4px}.gt td:first-child{text-align:left;padding-left:0}.gt th:first-child{padding-left:0}
+.gt th{background:none;border-bottom:2px solid var(--line)}
+.kg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.kg div{background:var(--soft);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.kg div>span:not(.c){font-size:12px;color:var(--muted)}.kg .c{font-size:16px;padding:5px 10px}.kg b{font:500 30px/1.1 var(--serif)}.kg small{color:var(--muted);font-size:12px}
+.wdl{display:flex;height:12px;border-radius:6px;overflow:hidden;gap:2px}
+.wl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:12px;color:var(--muted);margin-top:8px}
+.wl span:nth-child(2){text-align:center}.wl span:last-child{text-align:right}.wl b{display:block;color:var(--ink);font-size:18px}
+.interp{border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600}
+.interp span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--soft);color:var(--muted);font-weight:600;text-align:right;padding:10px 6px}
+td{border-top:1px solid var(--line);padding:11px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left;padding-left:12px}
+th:last-child,td:last-child{padding-right:12px}
+td:first-child{font-weight:600}
+.tbl{margin:0 -16px -16px;border-top:1px solid var(--line);overflow-x:auto}
+tr.pk td{background:var(--gold-l)}
+.pos{color:var(--pos);font-weight:700}.neg{color:var(--neg)}
+.ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:#4a443a}
+.ul li{margin-bottom:4px}
+.res{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:14px}
+.res:first-child{border:0}
+.res small{display:block;color:var(--muted);font-size:12px}
+.rd{width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px}
+.rd.w{background:#e3efe7;color:var(--pos)}.rd.l{background:#f6e4e1;color:var(--neg)}.rd.o{background:var(--soft);color:var(--muted)}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:none;padding:9px;border-radius:9px;font-weight:600;font-size:14px;color:var(--muted);min-height:44px}
+.seg button.on{background:var(--dark);color:var(--gold)}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:24px;line-height:1.6}
+</style>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = (x, d = 0) => x == null ? "—" : (x * 100).toFixed(d) + "%";
+const sgn = (x, d = 1) => { if (x == null) return "—"; const r = +(x * 100).toFixed(d); return (r > 0 ? "+" : r < 0 ? "−" : "") + Math.abs(r).toFixed(d) + "%"; };
+const tijd = iso => iso ? new Date(iso).toLocaleTimeString("nl-NL", {hour:"2-digit", minute:"2-digit"}) : "";
+const dag = iso => iso ? new Date(iso).toLocaleDateString("nl-NL", {day:"numeric", month:"short"}) : "";
+const lang = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", {weekday:"long", day:"numeric", month:"long"});
+const MARKET_PILL = k => k === "1" || k === "2" || k === "X" ? "p-blue" : "p-green";
+
+let P = null, H = [], VIEW = "top10", LIGA = "Alle", PERIOD = 30, DTAB = "ov", SRCK = "venue", TT = "thuis";
+const W = id => (P?.wedstrijden || []).find(w => String(w.id) === String(id));
+
+async function load() {
+  if (window.__DATA__) { P = window.__DATA__.predictions; H = window.__DATA__.history || []; return; }
+  const t = "?t=" + Date.now();
+  [P, H] = await Promise.all([
+    fetch("data/predictions.json" + t).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch("data/history.json" + t).then(r => r.ok ? r.json() : []).catch(() => []),
+  ]);
+}
+
+function stats30() {
+  const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const d = H.filter(h => h.datum >= cut && (h.uitslag === "gewonnen" || h.uitslag === "verloren"));
+  return d.length ? d.filter(h => h.uitslag === "gewonnen").length / d.length : null;
+}
+
+function hero() {
+  const s = P.statistiek, L = P.lijsten, hit = stats30();
+  return `<section class="hero"><div class="k">${esc(lang(P.datum)).toUpperCase()} · NL-TIJD</div>
+    <h1>Picks van vandaag</h1>
+    <p>${(L.veilig?.picks.length || 0) + (L.value?.picks.length || 0)} picks uit ${s.geanalyseerd} geanalyseerde wedstrijden. Check altijd de actuele odd voor je inzet.</p>
+    <div class="kpis">
+      <div class="kpi g"><b>${L.veilig?.picks.length || 0}</b><span>Top 10 · odd 1.50+</span></div>
+      <div class="kpi g"><b>${L.value?.picks.length || 0}</b><span>Top 5 · odd 1.90+</span></div>
+      <div class="kpi"><b>${s.geanalyseerd}</b><span>wedstrijden geanalyseerd</span></div>
+      <div class="kpi"><b>${hit == null ? "—" : pct(hit)}</b><span>raak, laatste 30 dagen</span></div>
+    </div></section>`;
+}
+
+function notes() {
+  let h = "";
+  if (P.demo) h += `<div class="note">Demo met verzonnen teams, uitslagen en odds — geen echte voorspellingen.</div>`;
+  if (!P.statistiek.blessuredata) h += `<div class="note">Zonder API-Football-sleutel: geen blessuredata en minder markten.</div>`;
+  return h;
+}
+
+function dots(seq, mini) {
+  return `<div class="dots ${mini ? "mini" : ""}">${(seq || []).map(r => `<span class="dot ${r}">${r}</span>`).join("")}</div>`;
+}
+
+function pickCard(p, i) {
+  return `<div class="card">
+    <div class="meta"><span><b>#${i + 1}</b> · ${esc(p.competitie)}</span><span>${dag(p.aftrap)} · ${tijd(p.aftrap)}</span></div>
+    <div class="vs">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
+    <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
+    <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans ${pct(p.kans, 1)} · fair ${(1 / p.kans).toFixed(2)} · value <span class="${p.value >= 0 ? "pos" : "neg"}">${sgn(p.value)}</span></small></div><div class="odd">${p.odd.toFixed(2)}</div></div>
+    <div>${p.h2h_ok ? `<span class="pill p-grey">H2H ${p.h2h_aantal}</span>` : `<span class="pill p-gold">H2H ${p.h2h_aantal} (&lt;5)</span>`}${
+      p.blessures ? (n => `<span class="pill ${n ? "p-gold" : "p-grey"}">${n ? n + " afwezig" : "geen blessures"}</span>`)((p.blessures.thuis?.length || 0) + (p.blessures.uit?.length || 0)) : ""}${
+      p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
+    ${p.vorm ? `<div class="meta" style="margin:6px 0 12px;align-items:center"><span>${dots(p.vorm[0], 1)}</span><span>vorm laatste 5</span><span>${dots(p.vorm[1], 1)}</span></div>` : ""}
+    <button class="cta dark" data-w="${esc(p.match_id)}">Bekijk wedstrijdprofiel</button>
+  </div>`;
+}
+
+function viewList(key) {
+  const L = P.lijsten[key], min = key === "veilig" ? P.instellingen?.min_kans_veilig : P.instellingen?.min_kans_value;
+  let h = hero() + notes();
+  if (!L?.picks.length) return h + `<div class="empty">Vandaag geen picks die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
+  if (L.picks.length < (key === "veilig" ? 10 : 5)) h += `<div class="note">Vandaag ${L.picks.length} pick${L.picks.length > 1 ? "s" : ""} die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
+  return h + L.picks.map(pickCard).join("");
+}
+
+function wCard(w) {
+  const m = k => w.markten.find(x => x.key === k)?.kans;
+  const inPick = w.picks?.length ? `<span class="pill p-gold">In ${w.picks.map(p => p.lijst === "veilig" ? "Top 10" : "Top 5").join(" + ")}</span>` : "";
+  return `<div class="card">
+    <div class="meta"><span>${dag(w.aftrap)} · ${tijd(w.aftrap)}</span><span>${esc(w.competitie)}</span></div>
+    <div class="vs">${esc(w.thuis.naam)}<i>v</i>${esc(w.uit.naam)}</div>
+    <div class="proj"><b>${w.verwacht[0]}</b> verwachte goals <b>${w.verwacht[1]}</b></div>
+    <div>${inPick}<span class="pill ${w.badges[0].startsWith("Beide") ? "p-gold" : "p-grey"}">${esc(w.badges[0])}</span></div>
+    <div class="tiles"><div><span>1e helft</span><b>${pct(w.timing.fhg, 1)}</b></div><div><span>O2.5</span><b>${pct(m("over25"), 1)}</b></div>
+      <div><span>BTTS</span><b>${pct(m("btts"), 1)}</b></div><div><span>2e helft</span><b>${pct(w.timing.shg, 1)}</b></div></div>
+    <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button></div>`;
+}
+
+function viewAll() {
+  const ws = P.wedstrijden || [];
+  const ligas = ["Alle", ...new Set(ws.map(w => w.competitie))];
+  if (!ligas.includes(LIGA)) LIGA = "Alle";
+  const list = LIGA === "Alle" ? ws : ws.filter(w => w.competitie === LIGA);
+  return notes() + `<div class="chips">${ligas.map(l => `<button data-l="${esc(l)}" class="${l === LIGA ? "on" : ""}">${esc(l)}</button>`).join("")}</div>` +
+    (list.length ? list.map(wCard).join("") : `<div class="empty">Geen wedstrijden.</div>`);
+}
+
+const chip = v => v == null ? `<span class="c c0">—</span>` : `<span class="c ${v >= 70 ? "c4" : v >= 55 ? "c3" : v >= 40 ? "c2" : "c1"}">${v}%</span>`;
+const avg = (a, b) => a == null || b == null ? null : Math.round((a + b) / 2);
+const fx = (v, d = 2) => v == null ? "—" : Number(v).toFixed(d);
+const SRC = {venue: "Thuis / Uit", l10: "Laatste 10", seizoen: "Seizoen"};
+const DETAIL = {};
+
+function srcSeg() {
+  return `<div class="seg">${Object.entries(SRC).map(([k, l]) => `<button data-src="${k}" class="${k === SRCK ? "on" : ""}">${l}</button>`).join("")}</div>`;
+}
+const pick2 = w => [w.thuis[SRCK] || {}, w.uit[SRCK] || {}];
+const srcNote = w => SRCK === "venue" ? `Thuiswedstrijden van ${esc(w.thuis.naam)}, uitwedstrijden van ${esc(w.uit.naam)} (laatste 10).` : SRCK === "l10" ? "Laatste 10 wedstrijden, thuis en uit." : "Dit seizoen in deze competitie.";
+
+function cmpBar(label, a, b, nameA, nameB, lowerBetter) {
+  if (a == null || b == null) return "";
+  const better = lowerBetter ? (a <= b ? 0 : 1) : (a >= b ? 0 : 1);
+  const [x, y] = better === 0 ? [a, b] : [b, a];
+  const diff = lowerBetter ? (y > 0 ? Math.round((y - x) / y * 100) : 0) : (y > 0 ? Math.round((x - y) / y * 100) : 100);
+  const share = lowerBetter ? (a + b ? b / (a + b) : .5) : (a + b ? a / (a + b) : .5);
+  return `<div class="cb"><div class="cbv"><b>${fx(a)}</b><span>${label}</span><b>${fx(b)}</b></div>
+    <div class="bar2"><i style="width:${Math.round(share * 100)}%"></i></div>
+    <p><b>${esc(better === 0 ? nameA : nameB)}</b> is <b class="pos">${diff}%</b> beter qua ${label.toLowerCase()}</p></div>`;
+}
+
+function table3(title, rows, w, a, b) {
+  return `<table class="ft"><thead><tr><th>${title}</th><th>${esc(w.thuis.naam)}</th><th>${esc(w.uit.naam)}</th><th>Gem.</th></tr></thead><tbody>
+    ${rows.map(([l, k]) => `<tr><td>${l}</td><td>${chip(a[k])}</td><td>${chip(b[k])}</td><td>${chip(avg(a[k], b[k]))}</td></tr>`).join("")}</tbody></table>`;
+}
+
+function tiles(w) {
+  const s = w.samenvatting || {}, c = w.competitie_gem || {};
+  const t = (val, unit, label, comp, hi) => val == null ? "" : `<div class="tl ${comp == null ? "" : (hi ? val >= comp : val <= comp) ? "up" : "dn"}">
+    <b>${unit === "%" ? Math.round(val) + "%" : fx(val)}</b> <span>${label}</span><small>${comp == null ? "&nbsp;" : "Competitie gem.: " + (unit === "%" ? comp + "%" : fx(comp))}</small></div>`;
+  return `<div class="tls">${t(s.o25, "%", "Over 2.5", c.o25, 1)}${t(s.o15, "%", "Over 1.5", c.o15, 1)}${t(s.btts, "%", "BTTS", c.btts, 1)}
+    ${t(s.tot, "", "Goals p/w", c.goals, 1)}${t(s.crd_t, "", "Kaarten", c.kaarten, 1)}${t(s.cor_t, "", "Corners", c.corners, 1)}</div>
+    <div class="muted">Thuisstats van ${esc(w.thuis.naam)} + uitstats van ${esc(w.uit.naam)} (laatste 10). Groen = boven het competitiegemiddelde.</div>`;
+}
+
+function resRows(list, teamName) {
+  return (list || []).slice(0, 5).map(g => {
+    const [h, a] = g.thuis ? [teamName, g.tegen] : [g.tegen, teamName];
+    return `<div class="rr"><span class="${g.thuis ? "b" : ""}">${esc(h)}</span><em class="${g.r}">${esc(g.score.replace("-", " - "))}</em><span class="${g.thuis ? "" : "b"}">${esc(a)}</span></div>`;
+  }).join("") || `<div class="muted">Geen wedstrijden.</div>`;
+}
+
+function teamCard(t, side) {
+  const cols = [["l10", "Algemeen"], ["thuis", "Thuis"], ["uit", "Uit"]];
+  const hl = side === "thuis" ? "thuis" : "uit";
+  const xs = t.xg_split || {};
+  const xk = {l10: "overall", thuis: "home", uit: "away"};
+  const row = (label, f) => `<tr><td>${label}</td>${cols.map(([k]) => `<td class="${k === hl ? "hl" : ""}">${t[k] ? f(t[k], k) : "—"}</td>`).join("")}</tr>`;
+  return `<div class="tc"><div class="tch"><b>${esc(t.naam)}</b><span>${t.positie ? `Positie ${t.positie}${t.van ? " van " + t.van : ""} · ${t.punten} ptn · DS ${t.doelsaldo > 0 ? "+" : ""}${t.doelsaldo}` : ""}</span></div>
+    <table class="vt"><thead><tr><th>Vorm</th><th>Laatste 5</th><th>PPW</th></tr></thead><tbody>
+    ${cols.map(([k, l]) => t[k] ? `<tr><td>${l}</td><td>${dots(t[k].reeks.slice(-5), 1)}</td><td><span class="ppw">${t[k].ppg.toFixed(2)}</span></td></tr>` : "").join("")}</tbody></table>
+    <table class="st"><thead><tr><th>Stats</th>${cols.map(([k, l]) => `<th class="${k === hl ? "hl" : ""}">${l}</th>`).join("")}</tr></thead><tbody>
+    ${row("Winst %", s => s.win + "%")}${row("Gem. goals", s => fx(s.tot))}${row("Gescoord", s => fx(s.gs))}${row("Tegen", s => fx(s.gc))}
+    ${row("BTTS", s => s.btts + "%")}${row("Clean sheets", s => s.cs + "%")}${row("Niet gescoord", s => s.fts + "%")}
+    ${xs.overall ? row("xG", (s, k) => fx(xs[xk[k]]?.[0])) + row("xG tegen", (s, k) => fx(xs[xk[k]]?.[1])) : ""}
+    </tbody></table><div class="muted" style="padding:8px 12px">Laatste 10 per kolom · xG uit FootyStats</div></div>`;
+}
+
+function tabOverzicht(w) {
+  const T = w.thuis, U = w.uit, a = T.thuis, b = U.uit;
+  return `
+  <div class="card"><h3 class="ct">Samenvatting</h3>${tiles(w)}</div>
+  <div class="card"><h3 class="ct">Vorm – wie gaat winnen?</h3>
+    ${a && b ? cmpBar("Punten per wedstrijd", a.ppg, b.ppg, T.naam, U.naam) : ""}
+    <div class="two"><div><div class="sub">${esc(T.naam)} · thuis</div>${resRows(a?.laatste, T.naam)}</div>
+    <div><div class="sub">${esc(U.naam)} · uit</div>${resRows(b?.laatste, U.naam)}</div></div></div>
+  <div class="card"><h3 class="ct">Team trends</h3>
+    <div class="seg">${[["thuis", T.naam], ["uit", U.naam]].map(([k, n]) => `<button data-tt="${k}" class="${k === TT ? "on" : ""}">${esc(n)}</button>`).join("")}</div>
+    ${(w[TT].trends || []).map(([toon, txt]) => `<div class="tr"><span class="ic ${toon}">${toon === "op" ? "↑" : toon === "neer" ? "↓" : "~"}</span><p>${esc(txt)}</p></div>`).join("") || `<div class="muted">Geen opvallende reeksen.</div>`}</div>
+  ${teamCard(T, "thuis")}${teamCard(U, "uit")}
+  <div class="card"><h3 class="ct">Blessures & schorsingen</h3>${w.blessures ? ["thuis", "uit"].map(s => `<b>${esc(w[s].naam)}</b><ul class="ul">${(w.blessures[s] || []).map(x => `<li>${esc(x)}</li>`).join("") || "<li>Niemand afwezig gemeld</li>"}</ul>`).join("") : `<div class="muted">Niet beschikbaar voor deze wedstrijd.</div>`}</div>
+  <div class="card"><h3 class="ct">Hoe het model rekent</h3><ul class="ul">${(w.redenen || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+    <div class="interp" style="margin-top:12px"><span>Interpretatie</span>${esc(w.tekst)}</div></div>`;
+}
+
+function scoreBox(team, opp, p, sc, cs) {
+  const v = p * 100, verdict = v >= 75 ? ["Waarschijnlijk", "pos"] : v >= 60 ? ["Gemiddelde kans", "pos"] : v >= 45 ? ["Onzeker", "mid"] : ["Onwaarschijnlijk", "neg"];
+  return `<div class="card"><h3 class="ct">Gaat ${esc(team)} scoren?</h3>
+    <div class="gs"><div><b>${sc ?? "—"}%</b><span>${esc(team)} scoorde in</span></div>
+      <div class="gm"><em class="${verdict[1]}">${verdict[0]}</em><div class="bar2"><i style="width:${Math.round(v)}%"></i></div><small>Model: ${Math.round(v)}% kans</small></div>
+      <div><b>${cs ?? "—"}%</b><span>${esc(opp)} hield de nul</span></div></div></div>`;
+}
+
+function tabGoals(w) {
+  const [a, b] = pick2(w), T = w.thuis.naam, U = w.uit.naam;
+  const m = k => w.markten.find(x => x.key === k)?.kans;
+  return srcSeg() + `<div class="muted" style="margin:-4px 2px 12px">${srcNote(w)}</div>
+  ${scoreBox(T, U, w.scoort.thuis, a.s05, b.cs)}${scoreBox(U, T, w.scoort.uit, b.s05, a.cs)}
+  <div class="card"><h3 class="ct">Gescoord & tegen</h3>${cmpBar("Goals voor", a.gs, b.gs, T, U)}${cmpBar("Tegengoals", a.gc, b.gc, T, U, 1)}</div>
+  <div class="card tblc">${table3("Totaal goals", [["Over 0.5", "o05"], ["Over 1.5", "o15"], ["Over 2.5", "o25"], ["Over 3.5", "o35"]], w, a, b)}</div>
+  <div class="card tblc">${table3("1e / 2e helft", [["1e helft over 0.5", "h1_05"], ["1e helft over 1.5", "h1_15"], ["1e helft over 2.5", "h1_25"], ["2e helft over 0.5", "h2_05"], ["2e helft over 1.5", "h2_15"], ["2e helft over 2.5", "h2_25"]], w, a, b)}</div>
+  <div class="card tblc">${table3("Beide teams scoren", [["BTTS", "btts"], ["BTTS 1e helft", "btts_h1"], ["BTTS 2e helft", "btts_h2"]], w, a, b)}</div>
+  <div class="card tblc">${table3("Zelf gescoord", [["Meer dan 0.5", "s05"], ["Meer dan 1.5", "s15"], ["Meer dan 2.5", "s25"], ["Niet gescoord", "fts"]], w, a, b)}</div>
+  <div class="card tblc">${table3("Tegengoals", [["Meer dan 0.5", "c05"], ["Meer dan 1.5", "c15"], ["Meer dan 2.5", "c25"], ["Clean sheet", "cs"]], w, a, b)}</div>
+  <div class="card"><h3 class="ct">Kans in deze wedstrijd (model)</h3>
+    <div class="kg">${[["Over 1.5", m("over15")], ["Over 2.5", m("over25")], ["BTTS", m("btts")], ["Over 3.5", m("over35")], ["Goal 1e helft", w.timing.fhg], ["Goal 2e helft", w.timing.shg]]
+      .map(([l, v]) => `<div><span>${l}</span>${chip(v == null ? null : Math.round(v * 100))}</div>`).join("")}</div></div>`;
+}
+
+function tabH2H(w) {
+  const z = w.h2h;
+  if (!z) return `<div class="card"><div class="muted">Geen onderlinge duels bekend.</div></div>`;
+  const p = x => Math.round(100 * x / z.n), cnt = v => Math.round(v * z.n / 100);
+  const tile = (v, l, sub) => `<div class="tl ${v >= 60 ? "up" : v >= 45 ? "md" : "dn"}"><b>${v}%</b> <span>${l}</span><small>${sub}</small></div>`;
+  return `<div class="card"><h3 class="ct">${z.n} onderlinge wedstrijden</h3>
+    ${z.n < 5 ? `<div class="note">Minder dan 5 duels: H2H telt niet mee in het model.</div>` : ""}
+    <div class="wdl"><i style="width:${p(z.w)}%;background:var(--win)"></i><i style="width:${p(z.d)}%;background:#e3b04b"></i><i style="width:${p(z.l)}%;background:var(--loss)"></i></div>
+    <div class="wl"><span><b>${z.w} winst</b>${esc(w.thuis.naam)} · ${p(z.w)}%</span><span><b>${z.d} gelijk</b>${p(z.d)}%</span><span><b>${z.l} winst</b>${esc(w.uit.naam)} · ${p(z.l)}%</span></div>
+    <div class="tls" style="margin-top:14px">${tile(z.o15, "Over 1.5", `${cnt(z.o15)} / ${z.n} wedstrijden`)}${tile(z.o25, "Over 2.5", `${cnt(z.o25)} / ${z.n} wedstrijden`)}
+      ${tile(z.o35, "Over 3.5", `${cnt(z.o35)} / ${z.n} wedstrijden`)}${tile(z.btts, "BTTS", `${cnt(z.btts)} / ${z.n} wedstrijden`)}
+      ${z.cs_t != null ? tile(p(z.cs_t), "Clean sheets", esc(w.thuis.naam)) + tile(p(z.cs_u), "Clean sheets", esc(w.uit.naam)) : ""}</div>
+    <div class="muted" style="margin-top:8px">Gemiddeld ${fx(z.gpm)} goals per duel.</div></div>
+  <div class="card"><h3 class="ct">Vorige resultaten</h3>${(z.wedstrijden || []).map(g => `<div class="rr"><span class="${g.r === "W" && g.thuis === w.thuis.naam || g.r === "V" && g.thuis === w.uit.naam ? "b" : ""}">${esc(g.thuis)}</span><em class="${g.r}">${esc(g.score.replace("-", " - "))}</em><span class="${g.r === "W" && g.uit === w.thuis.naam || g.r === "V" && g.uit === w.uit.naam ? "b" : ""}">${esc(g.uit)}</span><small>${g.datum ? new Date(g.datum + "T12:00:00").toLocaleDateString("nl-NL", {day:"numeric", month:"short", year:"2-digit"}) : ""}</small></div>`).join("")}
+    <div class="muted" style="margin-top:8px">Kleur vanuit ${esc(w.thuis.naam)}: groen = winst, oranje = gelijk, rood = verlies.</div></div>`;
+}
+
+function tabCorners(w) {
+  const [a, b] = pick2(w), c = w.competitie_gem || {};
+  if (a.cor_t == null && b.cor_t == null && a.crd_t == null) return srcSeg() + `<div class="card"><div class="muted">Geen corner- of kaartdata beschikbaar voor deze competitie.</div></div>`;
+  const r = (l, k) => `<tr><td>${l}</td><td>${fx(a[k])}</td><td>${fx(b[k])}</td><td>${a[k] != null && b[k] != null ? fx((a[k] + b[k]) / 2) : "—"}</td></tr>`;
+  return srcSeg() + `<div class="muted" style="margin:-4px 2px 12px">${srcNote(w)}</div>
+  <div class="card tblc"><table class="ft"><thead><tr><th>Corners p/w</th><th>${esc(w.thuis.naam)}</th><th>${esc(w.uit.naam)}</th><th>Gem.</th></tr></thead><tbody>
+    ${r("Voor", "cor_f")}${r("Tegen", "cor_a")}${r("Totaal", "cor_t")}</tbody></table>
+    <div class="muted" style="padding:8px 12px">Competitiegemiddelde: ${fx(c.corners)} corners per wedstrijd</div></div>
+  <div class="card tblc">${table3("Corners totaal", [["Over 8.5", "cor85"], ["Over 9.5", "cor95"], ["Over 10.5", "cor105"]], w, a, b)}</div>
+  <div class="card tblc"><table class="ft"><thead><tr><th>Kaarten p/w</th><th>${esc(w.thuis.naam)}</th><th>${esc(w.uit.naam)}</th><th>Gem.</th></tr></thead><tbody>
+    ${r("Voor", "crd_f")}${r("Tegen", "crd_a")}${r("Totaal", "crd_t")}</tbody></table>
+    <div class="muted" style="padding:8px 12px">Competitiegemiddelde: ${fx(c.kaarten)} kaarten per wedstrijd</div></div>
+  <div class="card tblc">${table3("Kaarten totaal", [["Over 3.5", "crd35"], ["Over 4.5", "crd45"]], w, a, b)}</div>
+  <div class="muted">Corners en kaarten zijn informatie: het model maakt hier (nog) geen picks voor.</div>`;
+}
+
+function tabMarkten(w) {
+  const pk = new Set((w.picks || []).map(p => p.markt));
+  return `<div class="card"><h3 class="ct">Goal-timing</h3>
+    <div class="kg"><div><span>Goal 1e helft</span><b>${pct(w.timing.fhg, 1)}</b><small>fair ${(1 / w.timing.fhg).toFixed(2)}</small></div>
+    <div><span>Goal 2e helft</span><b>${pct(w.timing.shg, 1)}</b><small>fair ${(1 / w.timing.shg).toFixed(2)}</small></div>
+    <div><span>${esc(w.thuis.naam)} scoort</span><b>${pct(w.scoort.thuis, 1)}</b><small>fair ${(1 / w.scoort.thuis).toFixed(2)}</small></div>
+    <div><span>${esc(w.uit.naam)} scoort</span><b>${pct(w.scoort.uit, 1)}</b><small>fair ${(1 / w.scoort.uit).toFixed(2)}</small></div></div></div>
+  <div class="card sec"><div class="sh"><div><h3>Alle markten</h3><p>Kans, fair odd, bookmaker-odd en value</p></div></div>
+    <div class="tbl"><table><thead><tr><th>Markt</th><th>Kans</th><th>Fair</th><th>Odd</th><th>Value</th></tr></thead><tbody>
+    ${w.markten.map(m => `<tr class="${pk.has(m.key) ? "pk" : ""}"><td>${esc(m.naam)}</td><td>${pct(m.kans, 1)}</td><td>${m.fair?.toFixed(2) ?? "—"}</td>
+      <td>${m.odd ? m.odd.toFixed(2) : "—"}</td><td class="${m.value == null ? "" : m.value >= 0 ? "pos" : "neg"}">${sgn(m.value)}</td></tr>`).join("")}
+    </tbody></table></div></div>`;
+}
+
+function viewMatch(w) {
+  if (!w) return `<div class="empty">Wedstrijd niet gevonden.</div>`;
+  const T = w.thuis, U = w.uit;
+  const pos = t => t.positie ? `${t.positie}e${t.van ? " van " + t.van : ""} · ${t.punten} ptn` : "";
+  const picks = (w.picks || []).map(p => { const m = w.markten.find(x => x.key === p.markt);
+    return `<div class="mp"><span>${p.lijst === "veilig" ? "Top 10" : "Top 5"}</span><b>${esc(m?.naam)}</b><em>${m?.odd?.toFixed(2) ?? "—"}</em><small>${pct(m?.kans)} kans · ${sgn(m?.value)}</small></div>`; }).join("");
+  const tabs = [["ov", "Overzicht"], ["goals", "Goals"], ["h2h", "H2H"], ["cor", "Corners"], ["mk", "Markten"]];
+  const body = DTAB === "goals" ? tabGoals(w) : DTAB === "h2h" ? tabH2H(w) : DTAB === "cor" ? tabCorners(w) : DTAB === "mk" ? tabMarkten(w) : tabOverzicht(w);
+  return `<section class="mh">
+    <div class="mm">${esc(w.competitie)}</div>
+    <div class="mt"><div><h2>${esc(T.naam)}</h2><small>${pos(T)}</small>${dots(T.vorm.slice(-5), 1)}</div>
+      <div class="mc"><b>${tijd(w.aftrap)}</b><small>${dag(w.aftrap)}</small><span>${w.verwacht[0]} – ${w.verwacht[1]}</span><small>verwacht</small></div>
+      <div><h2>${esc(U.naam)}</h2><small>${pos(U)}</small>${dots(U.vorm.slice(-5), 1)}</div></div>
+    ${w.stadion ? `<div class="ms">Stadion: ${esc(w.stadion)}</div>` : ""}
+    <div class="mb">${w.badges.map(b => `<span>${esc(b)}</span>`).join("")}</div>
+    ${picks}
+  </section>
+  <div class="dt">${tabs.map(([k, l]) => `<button data-dt="${k}" class="${k === DTAB ? "on" : ""}">${l}</button>`).join("")}</div>
+  ${body}`;
+}
+
+async function loadDetail(id) {
+  if (DETAIL[id] !== undefined) return DETAIL[id];
+  if (window.__DATA__?.details) return (DETAIL[id] = window.__DATA__.details[id] || null);
+  DETAIL[id] = await fetch(`data/w/${encodeURIComponent(id)}.json?t=${P?.gegenereerd || ""}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  return DETAIL[id];
+}
+
+function viewRes() {
+  const cut = new Date(Date.now() - PERIOD * 864e5).toISOString().slice(0, 10);
+  const done = H.filter(h => h.datum >= cut && (h.uitslag === "gewonnen" || h.uitslag === "verloren"));
+  const k = list => { const n = list.length, w = list.filter(h => h.uitslag === "gewonnen").length;
+    const pr = list.reduce((s, h) => s + (h.uitslag === "gewonnen" ? h.odd - 1 : -1), 0); return {n, hit: n ? w / n : null, roi: n ? pr / n : null, pr}; };
+  let h = `<div class="seg">${[[7, "7 dagen"], [30, "30 dagen"], [3650, "Alles"]].map(([d, l]) => `<button data-p="${d}" class="${d === PERIOD ? "on" : ""}">${l}</button>`).join("")}</div>`;
+  for (const [key, label] of [["veilig", "Top 10 · 1.50+"], ["value", "Top 5 · 1.90+"]]) {
+    const s = k(done.filter(x => x.lijst === key));
+    h += `<div class="card"><div class="meta"><b>${label}</b><span>${s.n} afgerond</span></div>
+      <div class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0">
+      <div><span>Raak</span><b>${pct(s.hit)}</b></div><div><span>ROI</span><b class="${s.roi > 0 ? "pos" : s.roi < 0 ? "neg" : ""}">${sgn(s.roi, 0)}</b></div>
+      <div><span>Units</span><b>${s.n ? (s.pr > 0 ? "+" : s.pr < 0 ? "−" : "") + Math.abs(s.pr).toFixed(1) : "—"}</b></div></div></div>`;
+  }
+  const recent = H.filter(x => x.datum >= cut).sort((a, b) => (b.aftrap || "").localeCompare(a.aftrap || "")).slice(0, 80);
+  if (!recent.length) return h + `<div class="empty">Nog geen afgeronde picks.</div>`;
+  return h + `<div class="card">${recent.map(x => {
+    const c = x.uitslag === "gewonnen" ? "w" : x.uitslag === "verloren" ? "l" : "o";
+    return `<div class="res"><div>${esc(x.thuis)} v ${esc(x.uit)} ${x.score ? `<span style="color:var(--muted)">(${esc(x.score)})</span>` : ""}
+      <small>${esc(x.markt_naam)} @ ${Number(x.odd).toFixed(2)} · ${x.lijst === "veilig" ? "Top 10" : "Top 5"} · ${dag(x.datum + "T12:00:00")}</small></div>
+      <span class="rd ${c}">${c === "w" ? "✓" : c === "l" ? "✗" : "·"}</span></div>`; }).join("")}</div>`;
+}
+
+function render() {
+  const hash = location.hash.slice(1);
+  const wid = hash.startsWith("w-") ? hash.slice(2) : null;
+  if (!wid && ["top10", "top5", "alle", "res"].includes(hash)) VIEW = hash;
+  $("#back").hidden = !wid;
+  $("#nav").style.display = wid ? "none" : "";
+  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === VIEW));
+  $("#sub").textContent = P ? (wid ? "Kansprofiel" : lang(P.datum)) : "Voorspellingen";
+  let html;
+  if (!P) html = `<div class="empty">Nog geen voorspellingen. De eerste run komt elke ochtend automatisch.</div>`;
+  else if (wid) {
+    if (DETAIL[wid] === undefined) { html = `<div class="empty">Laden…</div>`; loadDetail(wid).then(() => { if (location.hash === "#w-" + wid) render(); }); }
+    else html = viewMatch(DETAIL[wid]);
+  }
+  else html = VIEW === "top10" ? viewList("veilig") : VIEW === "top5" ? viewList("value") : VIEW === "alle" ? viewAll() : viewRes();
+  $("#main").innerHTML = html + `<footer>${P ? `Bijgewerkt ${new Date(P.gegenereerd).toLocaleString("nl-NL", {dateStyle:"short", timeStyle:"short"})} · ${P.statistiek.geanalyseerd}/${P.statistiek.wedstrijden} wedstrijden<br>` : ""}Kansen zijn schattingen, geen garanties. Speel bewust · 18+ · loketkansspel.nl</footer>`;
+}
+
+$("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { VIEW = b.dataset.v; location.hash = VIEW; } });
+$("#back").addEventListener("click", () => { if (history.length > 1) history.back(); else location.hash = VIEW; });
+$("#main").addEventListener("click", e => {
+  const w = e.target.closest("[data-w]"), l = e.target.closest("[data-l]"), p = e.target.closest("[data-p]");
+  const dtb = e.target.closest("[data-dt]"), src = e.target.closest("[data-src]");
+  if (dtb) { DTAB = dtb.dataset.dt; render(); const t = $(".mh"); if (t && scrollY > t.offsetHeight) scrollTo(0, t.offsetHeight); }
+  else if (src) { SRCK = src.dataset.src; render(); }
+  else if (e.target.closest("[data-tt]")) { TT = e.target.closest("[data-tt]").dataset.tt; render(); }
+  else if (w) { DTAB = "ov"; TT = "thuis"; location.hash = "w-" + w.dataset.w; }
+  else if (l) { LIGA = l.dataset.l; render(); }
+  else if (p) { PERIOD = +p.dataset.p; render(); }
+});
+let lastWasMatch = false;
+addEventListener("hashchange", () => { const m = location.hash.startsWith("#w-"); render(); if (m || lastWasMatch) scrollTo(0, 0); lastWasMatch = m; });
+load().then(render);
+}
+</script>
+</body>
+</html>

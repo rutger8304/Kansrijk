@@ -1,0 +1,376 @@
+"""Dagelijkse run: haalt wedstrijden op, voorspelt, kiest de beste picks en schrijft JSON voor de app.
+
+Gebruik:
+    FOOTYSTATS_KEY=... [APIFOOTBALL_KEY=...] python scripts/run_daily.py
+    python scripts/run_daily.py --demo            (nepdata, om de app te bekijken)
+    python scripts/run_daily.py --datum 2026-12-20
+"""
+import argparse
+import datetime as dt
+import json
+import math
+import os
+import sys
+import time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).parent))
+
+import model  # noqa: E402
+from footystats import FootyStats, first, fnum, h2h_from_match, odds_from_match, team_profile  # noqa: E402
+from profiles import build_pool, h2h_from_pool, team_profile_from_pool  # noqa: E402
+from settle import settle_history  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "docs" / "data"
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def get_profile(fs, tid, side, sid, pool, tables, names, lastx_cache, need):
+    """Profiel uit de competitiewedstrijden, aangevuld met xG uit FootyStats' 'laatste 10'."""
+    if tid not in lastx_cache:
+        try:
+            lastx_cache[tid] = team_profile(fs.last_x(tid))
+        except RuntimeError as e:
+            log("  lastx mislukt", tid, e)
+            lastx_cache[tid] = None
+    lx = lastx_cache[tid]
+    games = pool.get(tid, [])
+    p = team_profile_from_pool(tid, games, side, (tables.get(sid) or {}).get(tid), sid, names) if games else None
+    if p and p["gespeeld"] >= need:
+        if lx:
+            p["xg_for"], p["xg_against"], p["xg_split"] = lx.get("xg_for"), lx.get("xg_against"), lx.get("xg_split")
+        return p
+    if lx and lx["gespeeld"] >= need:  # terugval: alleen FootyStats' samenvatting
+        lx = dict(lx, kaart=(p or {}).get("kaart"), ht_share=None)
+        return lx
+    return None
+
+
+def analyse_match(m, fs, cfg, pool, tables, names, lastx_cache):
+    hid, aid = m.get("homeID"), m.get("awayID")
+    sid = int(first(m, "competition_id", "season", default=0) or 0)
+    need = cfg["eisen"]["min_wedstrijden_per_team"]
+    home = get_profile(fs, hid, "home", sid, pool, tables, names, lastx_cache, need)
+    away = get_profile(fs, aid, "away", sid, pool, tables, names, lastx_cache, need)
+    if not home or not away:
+        return None, f"minder dan {need} gespeelde wedstrijden"
+
+    try:
+        detail = fs.match(m["id"])
+        if isinstance(detail, list):
+            detail = detail[0] if detail else {}
+    except RuntimeError:
+        detail = {}
+    h2h = h2h_from_match(detail, hid, aid) or h2h_from_pool(pool, hid, aid)
+    odds = odds_from_match(detail or {}) or {}
+    odds.update({k: v for k, v in odds_from_match(m).items() if k not in odds})
+
+    home = dict(home, naam=first(m, "home_name", default=names.get(hid) or home.get("naam") or "Thuis"))
+    away = dict(away, naam=first(m, "away_name", default=names.get(aid) or away.get("naam") or "Uit"))
+    for t in (home, away):
+        k = t.get("kaart")
+        if k and k.get("trends"):
+            k["trends"] = [(toon, txt.replace("Dit team", t["naam"])) for toon, txt in k["trends"]]
+    return {"m": m, "sid": sid, "home": home, "away": away, "h2h": h2h, "odds": odds, "injuries": None}, None
+
+
+def score_match(a, cfg):
+    res = model.expected_goals(a["home"], a["away"], a["h2h"], a["injuries"], cfg)
+    if not res:
+        a["picks"] = []
+        return
+    lam_h, lam_a, redenen = res
+    p_model = model.market_probs(lam_h, lam_a, cfg["model"]["max_goals"])
+    implied = model.market_implied(a["odds"])
+    p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"])
+    a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
+             timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
+    h2h_ok = len(a["h2h"]) >= cfg["eisen"]["gewenst_h2h"]
+    picks = []
+    for k in cfg["markten"]:
+        odd = a["odds"].get(k)
+        if odd:
+            picks.append({
+                "markt": k, "markt_naam": naam(k, a), "odd": round(odd, 2),
+                "kans": round(p[k], 4), "kans_model": round(p_model[k], 4),
+                "value": round(p[k] * odd - 1, 4), "h2h_ok": h2h_ok,
+            })
+    a["picks"] = picks
+
+
+def naam(k, a):
+    return model.MARKT_NAMEN[k].format(thuis=a["home"]["naam"], uit=a["away"]["naam"])
+
+
+def select(candidates, cfg):
+    eisen = cfg["eisen"]
+    used = set()
+    out = {}
+    order = sorted(cfg["lijsten"].items(), key=lambda kv: kv[1]["sorteer_op"] != "kans")
+    for lnaam, L in order:
+        min_kans = eisen["min_kans_veilig"] if L["sorteer_op"] == "kans" else eisen["min_kans_value"]
+
+        def ok(c, min_value):
+            if c["match_id"] in used:
+                return False
+            if c["odd"] < L["min_odd"] or (L.get("max_odd") and c["odd"] > L["max_odd"]):
+                return False
+            return c["kans"] >= min_kans and c["value"] >= min_value
+
+        def key(c):
+            pen = 0 if c["h2h_ok"] else 0.02
+            if L["sorteer_op"] == "kans":
+                return (c["kans"] - pen, c["value"])
+            return (min(c["value"], 0.25) + 0.3 * c["kans"] - pen, c["kans"])
+
+        lijst = []
+        for min_value, label in ((eisen["min_value"], None), (-0.03, "geen value")):
+            for c in sorted((c for c in candidates if ok(c, min_value)), key=key, reverse=True):
+                if len(lijst) >= L["aantal"]:
+                    break
+                if c["match_id"] in used:
+                    continue
+                c = dict(c)
+                if label and c["value"] < eisen["min_value"]:
+                    c["label"] = label
+                lijst.append(c)
+                used.add(c["match_id"])
+            if len(lijst) >= L["aantal"] or L["sorteer_op"] != "kans":
+                break
+        out[lnaam] = {"titel": L["titel"], "picks": lijst}
+    return out
+
+
+def team_card(t):
+    k = t.get("kaart") or {}
+    return {"naam": t["naam"], "positie": k.get("positie"), "van": k.get("van"), "punten": k.get("punten"), "doelsaldo": k.get("doelsaldo"),
+            "vorm": k.get("vorm") or [], "l10": k.get("l10"), "venue": k.get("venue"), "thuis": k.get("thuis"), "uit": k.get("uit"),
+            "seizoen": k.get("seizoen"), "trends": k.get("trends") or [],
+            "ppg10": t.get("ppg10"), "xg": [t.get("xg_for"), t.get("xg_against")], "xg_split": t.get("xg_split")}
+
+
+def match_card(a, tz, leagues, picks_by_match, league_avg):
+    m, p = a["m"], a["p"]
+    ko = fnum(first(m, "date_unix"))
+    markten = []
+    for k in model.TABEL:
+        kans = p.get(k)
+        if kans is None:
+            continue
+        odd = a["odds"].get(k)
+        markten.append({"key": k, "naam": naam(k, a), "kans": round(kans, 4),
+                        "fair": round(1 / kans, 2) if kans > 0.005 else None,
+                        "odd": round(odd, 2) if odd else None,
+                        "value": round(kans * odd - 1, 4) if odd else None})
+    h2h = a["h2h"]
+    h2h_info = None
+    if h2h:
+        n = len(h2h)
+        hn, an = a["home"]["naam"], a["away"]["naam"]
+        h2h_info = {
+            "n": n, "w": sum(g[0] > g[1] for g in h2h), "d": sum(g[0] == g[1] for g in h2h), "l": sum(g[0] < g[1] for g in h2h),
+            "gpm": round(sum(g[0] + g[1] for g in h2h) / n, 2),
+            "btts": round(100 * sum(g[0] > 0 and g[1] > 0 for g in h2h) / n),
+            "o15": round(100 * sum(g[0] + g[1] > 1 for g in h2h) / n),
+            "o25": round(100 * sum(g[0] + g[1] > 2 for g in h2h) / n),
+            "o35": round(100 * sum(g[0] + g[1] > 3 for g in h2h) / n),
+            "cs_t": sum(g[1] == 0 for g in h2h), "cs_u": sum(g[0] == 0 for g in h2h),
+            "wedstrijden": [{
+                "datum": dt.datetime.fromtimestamp(g[2], tz).date().isoformat() if len(g) > 2 and g[2] else None,
+                "thuis": hn if (len(g) < 4 or g[3]) else an, "uit": an if (len(g) < 4 or g[3]) else hn,
+                "score": f"{int(g[0])}-{int(g[1])}" if (len(g) < 4 or g[3]) else f"{int(g[1])}-{int(g[0])}",
+                "r": "W" if g[0] > g[1] else "G" if g[0] == g[1] else "V",
+            } for g in h2h],
+        }
+
+    tm = a["timing"]
+    badges = []
+    ph, pa = a["home"].get("ppg10") or 0, a["away"].get("ppg10") or 0
+    badges.append("Beide teams 1.00+ PPG" if ph >= 1 and pa >= 1 else "Minstens één team onder 1.00 PPG")
+    if tm["shg"] - tm["fhg"] > 0.12:
+        badges.append("Voorkeur 2e helft")
+    if not h2h or len(h2h) < 5:
+        badges.append("H2H < 5")
+
+    overs = [x for x in markten if x["key"].startswith("over") and x["key"] != "over05"]
+    sterk = max(overs, key=lambda x: x["kans"]) if overs else None
+    val = [x for x in markten if x["value"] is not None and x["value"] > 0 and x["kans"] >= 0.4]
+    best = max(val, key=lambda x: x["value"]) if val else None
+    tekst = []
+    if sterk:
+        tekst.append(f"{sterk['naam']} is de sterkste over-kans met {sterk['kans'] * 100:.1f}%.")
+    if best:
+        tekst.append(f"Beste value: {best['naam']} @ {best['odd']:.2f} ({best['value'] * 100:+.1f}%).")
+    else:
+        tekst.append("Geen markt met positieve value bij een kans van 40%+.")
+
+    # samenvatting zoals FootyStats: thuisstats van de thuisploeg + uitstats van de uitploeg
+    hv, av = (a["home"].get("kaart") or {}).get("venue") or {}, (a["away"].get("kaart") or {}).get("venue") or {}
+
+    def both(k):
+        x, y = hv.get(k), av.get(k)
+        return None if x is None or y is None else round((x + y) / 2, 2)
+    samenvatting = {k: both(k) for k in ("o15", "o25", "btts", "tot", "crd_t", "cor_t")}
+    lam_h, lam_a = a["lam"]
+    return {
+        "id": m["id"],
+        "stadion": first(m, "stadium_name"),
+        "samenvatting": samenvatting,
+        "competitie_gem": league_avg.get(a["sid"]),
+        "scoort": {"thuis": round(1 - math.exp(-lam_h), 4), "uit": round(1 - math.exp(-lam_a), 4)},
+        "competitie": leagues.get(a["sid"], "Competitie"),
+        "aftrap": dt.datetime.fromtimestamp(ko, tz).isoformat() if ko else None,
+        "thuis": team_card(a["home"]), "uit": team_card(a["away"]),
+        "verwacht": a["lam"], "h2h": h2h_info, "blessures": a["injuries"],
+        "timing": {"fhg": round(tm["fhg"], 4), "shg": round(tm["shg"], 4)},
+        "markten": markten, "badges": badges, "tekst": " ".join(tekst), "redenen": a["redenen"],
+        "picks": picks_by_match.get(m["id"], []),
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--demo", action="store_true")
+    ap.add_argument("--datum")
+    args = ap.parse_args()
+
+    cfg = json.loads((ROOT / "config.json").read_text())
+    tz = ZoneInfo(cfg["timezone"])
+    now = dt.datetime.now(tz)
+    datum = args.datum or now.date().isoformat()
+
+    if args.demo:
+        import demo
+        fs, af = demo.FakeFootyStats(datum), demo.FakeApiFootball()
+    else:
+        key = os.environ.get("FOOTYSTATS_KEY")
+        if not key:
+            sys.exit("FOOTYSTATS_KEY ontbreekt (zet hem als GitHub-secret of omgevingsvariabele).")
+        fs = FootyStats(key)
+        af = None
+        if cfg["api_football"]["gebruiken"] and os.environ.get("APIFOOTBALL_KEY"):
+            from apifootball import ApiFootball
+            af = ApiFootball(os.environ["APIFOOTBALL_KEY"], log=log)
+
+    DATA.mkdir(parents=True, exist_ok=True)
+    hist_path = DATA / "history.json"
+    history = json.loads(hist_path.read_text()) if hist_path.exists() else []
+    if args.demo and not history:
+        history = demo.fake_history(datum)
+
+    # 1. uitslagen van eerdere picks bijwerken
+    try:
+        settle_history(history, fs, now)
+    except Exception as e:
+        log("Afrekenen mislukt:", e)
+
+    # 2. competitiedata (vorm, stand, H2H) en de wedstrijden van vandaag
+    leagues = fs.league_names()
+    pool, tables, names, league_avg = build_pool(fs, log)
+    log(f"Competitiedata: {len(pool)} teams")
+    matches = fs.matches_on(datum, cfg["timezone"])
+    log(f"{len(matches)} wedstrijden op {datum}")
+
+    lastx_cache, analysed, skipped = {}, [], {}
+    for m in matches:
+        if (m.get("status") or "incomplete") != "incomplete":
+            continue
+        ko = fnum(first(m, "date_unix"))
+        if ko and ko < time.time() - 600 and not args.demo:
+            continue
+        a, reden = analyse_match(m, fs, cfg, pool, tables, names, lastx_cache)
+        if a:
+            analysed.append(a)
+        else:
+            skipped[reden] = skipped.get(reden, 0) + 1
+
+    # 3. voorlopige scores, dan blessures/extra odds voor de beste kandidaten
+    for a in analysed:
+        score_match(a, cfg)
+    if af:
+        top = sorted(analysed, key=lambda a: max([p["kans"] for p in a["picks"]] + [0]), reverse=True)
+        for a in top[: cfg["api_football"]["max_wedstrijden"]]:
+            try:
+                fx = af.find_fixture(datum, cfg["timezone"], a["home"]["naam"], a["away"]["naam"], first(a["m"], "date_unix"))
+                if not fx:
+                    continue
+                fid = fx["fixture"]["id"]
+                a["injuries"] = af.injuries(fid, fx["teams"]["home"]["id"], fx["teams"]["away"]["id"])
+                extra = af.odds(fid, cfg["api_football"]["bookmaker_id"])
+                a["odds"].update({k: v for k, v in extra.items() if k not in a["odds"]})
+                score_match(a, cfg)
+            except RuntimeError as e:
+                log("  API-Football:", e)
+                if "plan" in str(e).lower() or "access" in str(e).lower():
+                    log("  -> API-Football-abonnement dekt dit niet; verder zonder blessuredata.")
+                    break
+        log(f"API-Football: {af.requests} verzoeken gebruikt")
+
+    analysed = [a for a in analysed if a.get("p")]
+
+    # 4. kandidaten en selectie
+    candidates = []
+    for a in analysed:
+        m = a["m"]
+        ko = fnum(first(m, "date_unix"))
+        for p in a["picks"]:
+            candidates.append(dict(
+                p, match_id=m["id"], thuis=a["home"]["naam"], uit=a["away"]["naam"],
+                competitie=leagues.get(a["sid"], "Competitie"),
+                aftrap=dt.datetime.fromtimestamp(ko, tz).isoformat() if ko else None,
+                verwacht=a["lam"], h2h_aantal=len(a["h2h"]), blessures=a["injuries"],
+                vorm=[(a["home"].get("kaart") or {}).get("vorm", [])[-5:], (a["away"].get("kaart") or {}).get("vorm", [])[-5:]],
+            ))
+    lijsten = select(candidates, cfg)
+    picks_by_match = {}
+    for lnaam, L in lijsten.items():
+        for p in L["picks"]:
+            picks_by_match.setdefault(p["match_id"], []).append({"lijst": lnaam, "markt": p["markt"]})
+
+    wedstrijden = sorted((match_card(a, tz, leagues, picks_by_match, league_avg) for a in analysed),
+                         key=lambda w: (w["aftrap"] or "", w["competitie"]))
+
+    result = {
+        "datum": datum,
+        "gegenereerd": now.isoformat(timespec="minutes"),
+        "demo": bool(args.demo),
+        "instellingen": {"min_kans_veilig": cfg["eisen"]["min_kans_veilig"], "min_kans_value": cfg["eisen"]["min_kans_value"]},
+        "statistiek": {"wedstrijden": len(matches), "geanalyseerd": len(analysed), "overgeslagen": skipped,
+                       "blessuredata": af is not None},
+        "lijsten": lijsten,
+        # lichte lijst voor het overzicht; het volledige profiel staat per wedstrijd in data/w/<id>.json
+        "wedstrijden": [{k: w[k] for k in ("id", "competitie", "aftrap", "verwacht", "badges", "timing", "picks")}
+                        | {"thuis": {"naam": w["thuis"]["naam"]}, "uit": {"naam": w["uit"]["naam"]},
+                           "markten": [m for m in w["markten"] if m["key"] in ("over25", "btts")]}
+                        for w in wedstrijden],
+    }
+    (DATA / "predictions.json").write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")))
+    wdir = DATA / "w"
+    wdir.mkdir(exist_ok=True)
+    for f in wdir.glob("*.json"):
+        f.unlink()
+    for w in wedstrijden:
+        (wdir / f"{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, separators=(",", ":")))
+
+    # 5. geschiedenis
+    now_iso = now.isoformat()
+    history = [h for h in history if h.get("datum") != datum or (h.get("aftrap") and h["aftrap"] <= now_iso)]
+    al = {(h["match_id"], h["lijst"]) for h in history if h.get("datum") == datum}
+    for lnaam, L in lijsten.items():
+        for p in L["picks"]:
+            if (p["match_id"], lnaam) in al:
+                continue
+            history.append({k: p.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
+                                                  "markt_naam", "odd", "kans", "value")} | {"datum": datum, "lijst": lnaam, "uitslag": None})
+    history = history[-3000:]
+    hist_path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
+    log("Klaar:", {k: len(v["picks"]) for k, v in lijsten.items()}, f"{len(wedstrijden)} wedstrijdprofielen")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,39 @@
+name: Dagelijkse voorspellingen
+
+on:
+  schedule:
+    # 06:15 UTC = 07:15 Nederlandse wintertijd / 08:15 zomertijd
+    - cron: "15 6 * * *"
+  workflow_dispatch: {}   # handmatig starten via de Actions-tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voorspellingen
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Voorspellingen maken
+        env:
+          FOOTYSTATS_KEY: ${{ secrets.FOOTYSTATS_KEY }}
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: python scripts/run_daily.py
+
+      - name: Resultaat opslaan
+        run: |
+          git config user.name "voorspeller-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs/data
+          git diff --cached --quiet || git commit -m "Voorspellingen $(date +%F)"
+          git push

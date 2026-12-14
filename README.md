@@ -1,1 +1,107 @@
-# Kansrijk
+# Kansrijk – voetbalvoorspellingen
+
+Een webapp voor je telefoon. Elke ochtend krijg je:
+
+- **Top 10**: de 10 meest waarschijnlijke picks met een odd van 1.50 of hoger
+- **Top 5**: de 5 picks met de meeste value bij een odd van 1.90 of hoger
+- **Wedstrijden**: alle geanalyseerde wedstrijden per competitie, met kans op een goal per helft, O2.5 en BTTS
+- **Wedstrijdpagina** (tik op een wedstrijd), met vijf tabbladen:
+  - *Overzicht*: samenvatting tegenover het competitiegemiddelde (over 2.5/1.5, BTTS, goals, kaarten, corners), "wie gaat winnen" (thuisvorm tegen uitvorm, met uitslagen), team trends, teamkaarten met vorm en stats voor algemeen/thuis/uit (inclusief xG), blessures en de redenering van het model
+  - *Goals*: gaat team X scoren?, vergelijking goals voor/tegen, tabellen voor totaal goals, 1e en 2e helft, BTTS (ook per helft), zelf gescoord en tegengoals
+  - *H2H*: winstverdeling, overs, BTTS en clean sheets met aantallen, en alle vorige uitslagen
+  - *Corners*: corners en kaarten voor/tegen/totaal, over-percentages en het competitiegemiddelde
+  - *Markten*: goal-timing, kans dat elk team scoort en alle markten (kans, fair odd, odd, value)
+  - Bij Goals en Corners kies je tussen thuis/uit, laatste 10 en dit seizoen
+- **Resultaten**: hoe vaak de picks raak waren en wat het oplevert (ROI), automatisch bijgehouden
+
+Deze markten doen mee voor de picks: 1X2, dubbele kans (1X/X2), over 1.5, over 2.5, under 3.5, BTTS, over 2.5 + BTTS, teamgoals over 1.5/2.5 (thuis en uit) en BTTS + winst. Odds voor dubbele kans, teamgoals en BTTS + winst komen van API-Football.
+
+De app draait gratis op GitHub. Elke ochtend om ±07:15 haalt GitHub automatisch de data op, rekent alles door en zet de nieuwe picks klaar.
+
+---
+
+## Wat je nodig hebt
+
+| Wat | Waarvoor | Kosten |
+|---|---|---|
+| **FootyStats API** (footystats.org/api) | wedstrijden, laatste 10, H2H, xG, odds | vanaf £29,99/mnd |
+| **API-Football** (dashboard.api-football.com) – *optioneel maar aanbevolen* | blessures/schorsingen + odds teamgoals en BTTS+winst | gratis (100/dag) of Pro $19/mnd |
+| **GitHub-account** (github.com) | laat de app elke dag draaien en host de pagina | gratis |
+
+> Tip: de gratis versie van API-Football geeft mogelijk geen toegang tot het lopende seizoen. Als je in de Actions-log "plan" of "season" ziet staan, heb je Pro nodig voor de blessuredata. Zonder die data werkt de app ook, alleen dan zonder blessures en met minder markten.
+
+### Competities om te kiezen bij FootyStats
+
+**Europa:** Eredivisie, Eerste Divisie · Premier League, Championship, League One, League Two · La Liga, Segunda División · Bundesliga, 2. Bundesliga · Serie A, Serie B · Ligue 1, Ligue 2 · Primeira Liga, Liga Portugal 2 · Süper Lig, 1. Lig · Belgische Pro League · Schotse Premiership · Ekstraklasa (PL) · Superliga (DK) · Eliteserien (NO) · Super League (GR) · Champions League, Europa League, Conference League
+**Azië:** J1 League, K League 1, Saudi Pro League
+**Amerika:** MLS, Liga MX, Brasileirão Série A, Liga Profesional (ARG)
+
+De app gebruikt automatisch alle competities in je FootyStats-pakket. Je hoeft in de code niets aan te passen.
+
+---
+
+## Installatie (eenmalig, ±15 minuten, makkelijkst op een computer)
+
+1. **Maak een repository.** Log in op github.com → **New repository** → naam `voetbal-voorspeller` → kies **Public** (dan is de pagina gratis) → **Create**.
+2. **Upload de bestanden.** Pak de zip uit. Kies in je repository **Add file → Upload files** en sleep de *inhoud* van de map erin (`config.json`, `README.md`, en de mappen `scripts`, `docs` en `.github`) → **Commit changes**.
+   *Zie je de map `.github` niet staan?* Dat is een verborgen map. Kies dan **Add file → Create new file**, typ als naam `.github/workflows/daily.yml` en plak de inhoud van dat bestand erin.
+3. **Zet je API-sleutels erin.** Ga naar **Settings → Secrets and variables → Actions → New repository secret**:
+   - Naam `FOOTYSTATS_KEY`, met als waarde je FootyStats-sleutel
+   - Naam `APIFOOTBALL_KEY`, met als waarde je API-Football-sleutel (optioneel)
+
+   Je sleutels blijven geheim en komen nooit op de pagina te staan.
+4. **Zet de pagina aan.** Ga naar **Settings → Pages → Source: Deploy from a branch**, kies **main** en de map **/docs** → **Save**. Na een minuut krijg je een adres als `https://jouwnaam.github.io/voetbal-voorspeller/`.
+5. **Doe de eerste run.** Ga naar **Actions → Dagelijkse voorspellingen → Run workflow**. Na een paar minuten staan de picks op je pagina. Daarna gaat het elke ochtend vanzelf.
+6. **Zet de app op je telefoon.** Open het adres in Safari (iPhone) of Chrome (Android) → **Deel → Zet op beginscherm**. Je hebt nu een app-icoon.
+
+---
+
+## Zo werkt het model
+
+Dit gebeurt per wedstrijd:
+
+1. **Eis:** beide teams hebben **minimaal 10 gespeelde wedstrijden**. Zo niet, dan wordt de wedstrijd overgeslagen.
+2. **Verwachte doelpunten:** de aanval van de thuisploeg wordt afgezet tegen de verdediging van de uitploeg, en andersom. Dat gebeurt over de laatste 10 wedstrijden, met aparte thuis- en uitcijfers.
+3. **xG** van de laatste 10 telt voor 50% mee. Dat is betrouwbaarder dan alleen echte goals.
+4. **Thuisvoordeel.**
+5. **Vorm:** de punten per wedstrijd van de laatste 5 worden vergeleken met die van de laatste 10. Een stijgende of dalende lijn verschuift de verwachting met maximaal 7%.
+6. **H2H:** bij **5 of meer onderlinge duels** telt het onderlinge doelpuntenpatroon mee (15%). Bij minder dan 5 krijgt de pick een label "H2H (<5)" en zakt hij iets in de ranglijst.
+7. **Blessures/schorsingen** (via API-Football): per speler die zeker mist, daalt de verwachting van dat team met 2,5% (maximaal 12,5%).
+8. **Poisson-verdeling** van alle mogelijke uitslagen. Daaruit volgt de kans per markt.
+9. **Mengen met de markt:** de modelkans wordt voor 35% gemengd met de kans die de bookmaker inschat (zonder zijn marge). Dat maakt de kansen realistischer.
+10. **Value** = kans × odd − 1. Positief betekent dat de odd hoger is dan het model eerlijk vindt.
+
+**Selectie:** per wedstrijd komt er maximaal 1 pick in de lijsten.
+
+- **Top 10** sorteert op kans: minimaal 65% kans en geen negatieve value.
+- **Top 5** sorteert op value: minimaal 55% kans.
+
+Zijn er te weinig picks die aan de eisen voldoen, dan zie je er gewoon minder.
+
+## Instellingen aanpassen (`config.json`)
+
+| Instelling | Betekenis |
+|---|---|
+| `lijsten.veilig.min_odd` / `lijsten.value.min_odd` | minimale odd (1.50 / 1.90) |
+| `aantal` | aantal picks per lijst |
+| `eisen.min_wedstrijden_per_team` | minimaal aantal gespeelde wedstrijden (10) |
+| `eisen.gewenst_h2h` | gewenst aantal H2H-duels (5) |
+| `eisen.min_kans_veilig` / `min_kans_value` | minimale kans per lijst |
+| `model.gewicht_*` | hoe zwaar xG, H2H, vorm en de markt meetellen |
+| `markten` | welke markten meedoen voor de Top 10/Top 5. Mogelijk: `1`, `X`, `2`, `1X`, `X2`, `over15`, `over25`, `over35`, `under25`, `under35`, `btts`, `btts_nee`, `over25_btts`, `thuis_over15`, `thuis_over25`, `uit_over15`, `uit_over25`, `btts_thuiswin`, `btts_uitwin` |
+
+Pas het bestand aan op GitHub (potloodje) → **Commit**. De volgende run gebruikt de nieuwe instellingen.
+
+## Lokaal testen
+
+```bash
+python scripts/run_daily.py --demo          # nepdata, geen sleutel nodig
+FOOTYSTATS_KEY=... python scripts/run_daily.py
+python -m http.server -d docs 8000          # open http://localhost:8000
+```
+
+## Belangrijk
+
+- Kansen zijn schattingen, geen garanties. Ook een pick van 70% gaat 3 op de 10 keer mis.
+- Kijk eerst een paar weken naar het tabblad **Resultaten** voordat je er geld op zet.
+- Zet nooit meer in dan je kunt missen. Hulp nodig? Kijk op loketkansspel.nl.

@@ -1,0 +1,60 @@
+{
+  "timezone": "Europe/Amsterdam",
+  "lijsten": {
+    "veilig": {
+      "titel": "Top 10 (odd 1.50+)",
+      "aantal": 10,
+      "min_odd": 1.5,
+      "max_odd": null,
+      "sorteer_op": "kans"
+    },
+    "value": {
+      "titel": "Top 5 (odd 1.90+)",
+      "aantal": 5,
+      "min_odd": 1.9,
+      "max_odd": null,
+      "sorteer_op": "value"
+    }
+  },
+  "eisen": {
+    "min_wedstrijden_per_team": 10,
+    "gewenst_h2h": 5,
+    "min_kans_veilig": 0.65,
+    "min_kans_value": 0.55,
+    "min_value": 0.0,
+    "max_picks_per_wedstrijd": 1
+  },
+  "model": {
+    "thuisvoordeel": 0.08,
+    "gewicht_xg": 0.5,
+    "gewicht_h2h": 0.15,
+    "gewicht_vorm": 0.06,
+    "blessure_per_speler": 0.025,
+    "blessure_max": 0.125,
+    "gewicht_markt": 0.35,
+    "max_goals": 10
+  },
+  "markten": [
+    "1",
+    "X",
+    "2",
+    "X2",
+    "1X",
+    "over25",
+    "btts",
+    "over25_btts",
+    "thuis_over15",
+    "thuis_over25",
+    "uit_over15",
+    "uit_over25",
+    "btts_thuiswin",
+    "btts_uitwin",
+    "over15",
+    "under35"
+  ],
+  "api_football": {
+    "gebruiken": true,
+    "max_wedstrijden": 40,
+    "bookmaker_id": 8
+  }
+}
