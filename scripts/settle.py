@@ -6,12 +6,16 @@ from footystats import fnum
 
 def won(markt, h, a):
     btts = h > 0 and a > 0
-    return {
-        "1": h > a, "X": h == a, "2": a > h,
-        "over25": h + a > 2, "btts": btts, "over25_btts": btts and h + a > 2,
+    t = h + a
+    r = {
+        "1": h > a, "X": h == a, "2": a > h, "1X": h >= a, "X2": a >= h, "12": h != a,
+        "btts": btts, "btts_nee": not btts, "over25_btts": btts and t > 2,
         "thuis_over15": h > 1, "thuis_over25": h > 2, "uit_over15": a > 1, "uit_over25": a > 2,
         "btts_thuiswin": btts and h > a, "btts_uitwin": btts and a > h,
-    }[markt]
+    }
+    for n, lim in (("05", 0), ("15", 1), ("25", 2), ("35", 3)):
+        r["over" + n], r["under" + n] = t > lim, t <= lim
+    return r[markt]
 
 
 def settle_history(history, fs, now, max_calls=80):
