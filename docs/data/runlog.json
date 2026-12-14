@@ -1,0 +1,46 @@
+{
+ "tijd": "2026-12-14T20:40+01:00",
+ "datum": "2026-12-15",
+ "log": [
+  "Competities in je pakket: 0 (0 seizoenen)",
+  "Competitiedata: 0 teams",
+  "0 wedstrijden op 2026-12-15",
+  "Klaar: {'veilig': 0, 'value': 0} 0 wedstrijdprofielen"
+ ],
+ "footystats": [
+  {
+   "pad": "league-list",
+   "params": {
+    "chosen_leagues_only": "true"
+   },
+   "fout": "Kon https://api.football-data-api.com/league-list niet ophalen: HTTP Error 500: Internal Server Error"
+  },
+  {
+   "pad": "league-list",
+   "params": {
+    "chosen_leagues_only": "true"
+   },
+   "fout": "Kon https://api.football-data-api.com/league-list niet ophalen: HTTP Error 500: Internal Server Error"
+  },
+  {
+   "pad": "todays-matches",
+   "params": {
+    "date": "2026-12-15",
+    "timezone": "Europe/Amsterdam",
+    "page": 1
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1787', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 1}",
+   "aantal": 0
+  }
+ ]
+}
