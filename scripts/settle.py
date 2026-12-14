@@ -20,7 +20,7 @@ def settle_history(history, fs, now, max_calls=80):
         if h.get("uitslag") is not None:
             continue
         ko = h.get("aftrap")
-        if ko and dt.datetime.fromisoformat(ko) > now - dt.timedelta(hours=3):
+        if ko and dt.datetime.fromisoformat(ko) > now - dt.timedelta(hours=2):
             continue
         mid = h["match_id"]
         if mid not in cache:

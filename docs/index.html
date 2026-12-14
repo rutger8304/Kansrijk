@@ -97,6 +97,11 @@ main{max-width:720px;margin:0 auto;padding:16px 14px calc(env(safe-area-inset-bo
 .live.on{background:#a8423a;border-color:#a8423a;color:#fff}
 .mh .live{border-color:#4a4031;color:var(--gold);margin-top:12px}.mh .live.on{color:#fff}
 .lv{color:#c0392b!important;font-weight:800}
+.rb{margin:-16px -16px 12px;padding:9px 16px;border-radius:18px 18px 0 0;font-weight:700;font-size:14px}
+.rb.w{background:#dff0e4;color:#1f5a38}.rb.l{background:#f6e0dc;color:#8f2f27}.rb.o{background:var(--soft);color:var(--muted);font-weight:600}
+.card.won{border-color:#9cc9a9}.card.lost{border-color:#e0aaa1}
+.ds{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:15px}
+.ds b{margin-right:auto}.ds span{font-weight:700}
 .empty{text-align:center;color:var(--muted);padding:40px 12px}
 </style>
 <main id="main"><div class="empty">Laden…</div></main>
@@ -255,8 +260,32 @@ function dots(seq, mini) {
   return `<div class="dots ${mini ? "mini" : ""}">${(seq || []).map(r => `<span class="dot ${r}">${r}</span>`).join("")}</div>`;
 }
 
-function pickCard(p, i) {
-  return `<div class="card">
+function uitslag(p, lijst) {
+  return H.find(h => h.datum === P.datum && String(h.match_id) === String(p.match_id) && h.lijst === lijst && h.markt === p.markt);
+}
+
+function resBadge(r, p) {
+  if (r?.uitslag === "gewonnen") return `<div class="rb w">✓ Goed${r.score ? ` · eindstand ${esc(r.score)}` : ""}</div>`;
+  if (r?.uitslag === "verloren") return `<div class="rb l">✗ Fout${r.score ? ` · eindstand ${esc(r.score)}` : ""}</div>`;
+  if (r?.uitslag === "vervallen") return `<div class="rb o">Wedstrijd afgelast</div>`;
+  if (isLive(p.aftrap)) return `<div class="rb o">● Bezig · uitslag volgt na de wedstrijd</div>`;
+  if (isDone(p.aftrap)) return `<div class="rb o">⏳ Afgelopen · wordt om 23:45 of de volgende ochtend afgerekend</div>`;
+  return "";
+}
+
+function dagScore(key) {
+  const picks = P.lijsten[key]?.picks || [];
+  if (!picks.length) return "";
+  let g = 0, f = 0, o = 0;
+  for (const p of picks) { const r = uitslag(p, key)?.uitslag; if (r === "gewonnen") g++; else if (r === "verloren") f++; else if (r !== "vervallen") o++; }
+  if (!g && !f) return "";
+  return `<div class="ds"><b>Vandaag</b><span class="pos">✓ ${g} goed</span><span class="neg">✗ ${f} fout</span><span>${o} open</span></div>`;
+}
+
+function pickCard(p, i, key) {
+  const r = uitslag(p, key);
+  return `<div class="card ${r?.uitslag === "gewonnen" ? "won" : r?.uitslag === "verloren" ? "lost" : ""}">
+    ${resBadge(r, p)}
     <div class="meta"><span><b>#${i + 1}</b> · ${esc(p.competitie)}</span><span>${isLive(p.aftrap) ? `<b class="lv">● LIVE</b> · ` : ""}${dag(p.aftrap)} · ${tijd(p.aftrap)}</span></div>
     <div class="vs">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
     <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
@@ -276,7 +305,7 @@ function viewList(key) {
   if (!L?.picks.length) return h + `<div class="empty">Vandaag geen picks die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
   if (key === "interessant") h += `<div class="note">Wedstrijden met minimaal ${pct(min || 0.5)} kans en een odd van 1.30+ die net niet aan de strengere eisen van de Top 10 of Top 5 voldoen. Minder zeker, wel het bekijken waard.</div>`;
   if (key !== "interessant" && L.picks.length < LAANTAL[key]) h += `<div class="note">Vandaag ${L.picks.length} pick${L.picks.length > 1 ? "s" : ""} die aan alle eisen voldoen${min ? ` (kans ${pct(min)}+)` : ""}.</div>`;
-  return h + L.picks.map(pickCard).join("");
+  return h + dagScore(key) + L.picks.map((p, i) => pickCard(p, i, key)).join("");
 }
 
 function wCard(w) {

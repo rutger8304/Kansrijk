@@ -7,6 +7,8 @@ on:
     # extra runs om 12:15 en 17:15 (NL-wintertijd): verse odds en blessures voor latere wedstrijden
     - cron: "15 11 * * *"
     - cron: "15 16 * * *"
+    # 23:45: picks van vandaag afrekenen (goed/fout) zodat je het dezelfde avond ziet
+    - cron: "45 22 * * *"
   workflow_dispatch:     # handmatig starten via de Actions-tab
     inputs:
       datum:
