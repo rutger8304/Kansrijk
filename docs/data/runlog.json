@@ -1,11 +1,11 @@
 {
- "tijd": "2026-12-14T21:09+01:00",
- "datum": "2026-12-15",
+ "tijd": "2026-12-14T21:16+01:00",
+ "datum": "2026-12-14",
  "log": [
   "Competities in je pakket: 48 (733 seizoenen)",
   "Competitiedata: 1041 teams",
-  "7 wedstrijden op 2026-12-15",
-  "Klaar: {'veilig': 0, 'value': 0, 'interessant': 5} 5 wedstrijdprofielen"
+  "18 wedstrijden op 2026-12-14",
+  "Klaar: {'veilig': 0, 'value': 0, 'interessant': 2} 10 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -22,7 +22,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1570', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1455', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 2000, 'total_results': 48}",
    "aantal": 48,
    "voorbeeld_velden": [
@@ -46,7 +46,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1570', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1455', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 2000, 'total_results': 48}",
    "aantal": 48,
    "voorbeeld_velden": [
@@ -72,7 +72,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1569', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1454', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 538}",
    "aantal": 538,
    "voorbeeld_velden": [
@@ -154,7 +154,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1568', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1453', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 540}",
    "aantal": 540,
    "voorbeeld_velden": [
@@ -236,7 +236,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1567', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1452', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 198}",
    "aantal": 198,
    "voorbeeld_velden": [
@@ -318,7 +318,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1566', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1451', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 228}",
    "aantal": 228,
    "voorbeeld_velden": [
@@ -400,7 +400,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1565', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1450', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -482,7 +482,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1564', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1449', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -564,7 +564,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1563', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1448', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 234}",
    "aantal": 234,
    "voorbeeld_velden": [
@@ -646,7 +646,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1562', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1447', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 281}",
    "aantal": 281,
    "voorbeeld_velden": [
@@ -728,7 +728,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1561', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1446', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -810,7 +810,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1560', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1445', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -892,7 +892,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1559', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1444', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -974,7 +974,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1558', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1443', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -1056,7 +1056,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1557', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1442', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -1138,7 +1138,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1556', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1441', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -1220,7 +1220,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1555', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1440', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 552}",
    "aantal": 552,
    "voorbeeld_velden": [
@@ -1302,7 +1302,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1554', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1439', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 558}",
    "aantal": 558,
    "voorbeeld_velden": [
@@ -1384,7 +1384,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1553', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1438', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 552}",
    "aantal": 552,
    "voorbeeld_velden": [
@@ -1466,7 +1466,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1552', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1437', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 557}",
    "aantal": 557,
    "voorbeeld_velden": [
@@ -1548,7 +1548,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1551', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1436', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 552}",
    "aantal": 552,
    "voorbeeld_velden": [
@@ -1630,7 +1630,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1550', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1435', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 557}",
    "aantal": 557,
    "voorbeeld_velden": [
@@ -1712,7 +1712,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1549', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1434', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -1794,7 +1794,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1548', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1433', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -1876,7 +1876,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1547', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1432', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 462}",
    "aantal": 462,
    "voorbeeld_velden": [
@@ -1958,7 +1958,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1546', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1431', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 468}",
    "aantal": 468,
    "voorbeeld_velden": [
@@ -2040,7 +2040,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1545', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1430', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -2122,7 +2122,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1544', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1429', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -2204,7 +2204,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1543', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1428', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -2286,7 +2286,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1542', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1427', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 309}",
    "aantal": 309,
    "voorbeeld_velden": [
@@ -2368,7 +2368,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1541', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1426', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -2450,7 +2450,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1540', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1425', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -2532,7 +2532,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1539', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1424', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -2614,7 +2614,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1538', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1423', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -2696,7 +2696,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1537', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1422', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -2778,7 +2778,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1536', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1421', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -2860,7 +2860,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1535', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1420', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -2942,7 +2942,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1534', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1419', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -3024,7 +3024,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1533', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1418', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -3106,7 +3106,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1532', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1417', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 390}",
    "aantal": 390,
    "voorbeeld_velden": [
@@ -3188,7 +3188,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1531', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1416', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -3270,7 +3270,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1530', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1415', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 313}",
    "aantal": 313,
    "voorbeeld_velden": [
@@ -3352,7 +3352,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1529', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1414', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -3434,7 +3434,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1528', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1413', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -3516,7 +3516,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1527', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1412', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 132}",
    "aantal": 132,
    "voorbeeld_velden": [
@@ -3598,7 +3598,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1526', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1411', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 195}",
    "aantal": 195,
    "voorbeeld_velden": [
@@ -3680,7 +3680,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1525', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1410', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 156}",
    "aantal": 156,
    "voorbeeld_velden": [
@@ -3762,7 +3762,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1524', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1409', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 163}",
    "aantal": 163,
    "voorbeeld_velden": [
@@ -3844,7 +3844,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1523', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1408', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -3926,7 +3926,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1522', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1407', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -4008,7 +4008,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1521', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1406', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -4090,7 +4090,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1520', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1405', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -4172,7 +4172,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1519', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1404', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 242}",
    "aantal": 242,
    "voorbeeld_velden": [
@@ -4254,7 +4254,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1518', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1403', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -4336,7 +4336,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1517', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1402', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 510}",
    "aantal": 510,
    "voorbeeld_velden": [
@@ -4418,7 +4418,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1516', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1401', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 510}",
    "aantal": 510,
    "voorbeeld_velden": [
@@ -4500,7 +4500,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1515', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1400', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 132}",
    "aantal": 132,
    "voorbeeld_velden": [
@@ -4582,7 +4582,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1514', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1399', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 228}",
    "aantal": 228,
    "voorbeeld_velden": [
@@ -4664,7 +4664,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1513', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1398', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 90}",
    "aantal": 90,
    "voorbeeld_velden": [
@@ -4746,7 +4746,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1512', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1397', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 180}",
    "aantal": 180,
    "voorbeeld_velden": [
@@ -4828,7 +4828,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1511', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1396', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -4910,7 +4910,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1510', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1395', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 380}",
    "aantal": 380,
    "voorbeeld_velden": [
@@ -4992,7 +4992,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1509', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1394', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -5074,7 +5074,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1508', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1393', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -5156,7 +5156,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1507', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1392', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 182}",
    "aantal": 182,
    "voorbeeld_velden": [
@@ -5238,7 +5238,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1506', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1391', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 236}",
    "aantal": 236,
    "voorbeeld_velden": [
@@ -5320,7 +5320,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1505', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1390', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -5402,7 +5402,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1504', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1389', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -5484,7 +5484,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1503', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1388', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 167}",
    "aantal": 167,
    "voorbeeld_velden": [
@@ -5566,7 +5566,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1502', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1387', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 337}",
    "aantal": 337,
    "voorbeeld_velden": [
@@ -5648,7 +5648,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1501', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1386', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 134}",
    "aantal": 134,
    "voorbeeld_velden": [
@@ -5730,7 +5730,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1500', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1385', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -5812,7 +5812,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1499', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1384', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 180}",
    "aantal": 180,
    "voorbeeld_velden": [
@@ -5894,7 +5894,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1498', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1383', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 180}",
    "aantal": 180,
    "voorbeeld_velden": [
@@ -5976,7 +5976,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1497', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1382', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 132}",
    "aantal": 132,
    "voorbeeld_velden": [
@@ -6058,7 +6058,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1496', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1381', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 192}",
    "aantal": 192,
    "voorbeeld_velden": [
@@ -6140,7 +6140,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1495', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1380', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 180}",
    "aantal": 180,
    "voorbeeld_velden": [
@@ -6222,7 +6222,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1494', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1379', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 181}",
    "aantal": 181,
    "voorbeeld_velden": [
@@ -6304,7 +6304,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1493', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1378', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 198}",
    "aantal": 198,
    "voorbeeld_velden": [
@@ -6386,7 +6386,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1492', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1377', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 231}",
    "aantal": 231,
    "voorbeeld_velden": [
@@ -6468,7 +6468,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1491', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1376', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 2, 'results_per_page': 600, 'total_results': 1189}",
    "aantal": 600,
    "voorbeeld_velden": [
@@ -6550,7 +6550,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1490', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1375', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 2, 'max_page': 2, 'results_per_page': 600, 'total_results': 1189}",
    "aantal": 589,
    "voorbeeld_velden": [
@@ -6632,7 +6632,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1489', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1374', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 2, 'results_per_page': 600, 'total_results': 1175}",
    "aantal": 600,
    "voorbeeld_velden": [
@@ -6714,7 +6714,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1488', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1373', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 2, 'max_page': 2, 'results_per_page': 600, 'total_results': 1175}",
    "aantal": 575,
    "voorbeeld_velden": [
@@ -6796,7 +6796,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1487', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1372', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 132}",
    "aantal": 132,
    "voorbeeld_velden": [
@@ -6878,7 +6878,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1486', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1371', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 193}",
    "aantal": 193,
    "voorbeeld_velden": [
@@ -6960,7 +6960,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1485', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1370', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 228}",
    "aantal": 228,
    "voorbeeld_velden": [
@@ -7042,7 +7042,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1484', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1369', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 228}",
    "aantal": 228,
    "voorbeeld_velden": [
@@ -7124,7 +7124,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1483', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1368', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -7206,7 +7206,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1482', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1367', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 306}",
    "aantal": 306,
    "voorbeeld_velden": [
@@ -7288,7 +7288,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1481', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1366', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 224}",
    "aantal": 224,
    "voorbeeld_velden": [
@@ -7370,7 +7370,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1480', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1365', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 271}",
    "aantal": 271,
    "voorbeeld_velden": [
@@ -7452,7 +7452,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1479', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1364', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 240}",
    "aantal": 240,
    "voorbeeld_velden": [
@@ -7534,7 +7534,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1478', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1363', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 317}",
    "aantal": 317,
    "voorbeeld_velden": [
@@ -7616,7 +7616,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1477', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1362', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 390}",
    "aantal": 390,
    "voorbeeld_velden": [
@@ -7698,7 +7698,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1476', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1361', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 376}",
    "aantal": 376,
    "voorbeeld_velden": [
@@ -7780,7 +7780,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1475', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1360', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 12}",
    "aantal": 12,
    "voorbeeld_velden": [
@@ -7862,7 +7862,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1474', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1359', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 132}",
    "aantal": 132,
    "voorbeeld_velden": [
@@ -7944,7 +7944,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1473', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1358', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 366}",
    "aantal": 366,
    "voorbeeld_velden": [
@@ -8026,7 +8026,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1472', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1357', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 600, 'total_results': 409}",
    "aantal": 409,
    "voorbeeld_velden": [
@@ -8095,7 +8095,7 @@
   {
    "pad": "todays-matches",
    "params": {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "timezone": "Europe/Amsterdam",
     "page": 1
    },
@@ -8108,9 +8108,9 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1471', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 7}",
-   "aantal": 7,
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1356', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 18}",
+   "aantal": 18,
    "voorbeeld_velden": [
     "GoalCount_2hg",
     "HTGoalCount",
@@ -8177,7 +8177,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 601
+    "team_id": 4821
    },
    "velden": [
     "data",
@@ -8188,7 +8188,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1470', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1355', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8218,7 +8218,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 604
+    "team_id": 4835
    },
    "velden": [
     "data",
@@ -8229,7 +8229,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1469', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1354', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8259,7 +8259,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8597408
+    "match_id": 8573857
    },
    "velden": [
     "data",
@@ -8270,14 +8270,14 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1468', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1353', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5089
+    "team_id": 397
    },
    "velden": [
     "data",
@@ -8288,7 +8288,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1467', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1352', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8318,7 +8318,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5068
+    "team_id": 395
    },
    "velden": [
     "data",
@@ -8329,7 +8329,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1466', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1351', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8359,7 +8359,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620754
+    "match_id": 8550015
    },
    "velden": [
     "data",
@@ -8370,14 +8370,14 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1465', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1350', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5062
+    "team_id": 398
    },
    "velden": [
     "data",
@@ -8388,7 +8388,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1464', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1349', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8418,7 +8418,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5065
+    "team_id": 394
    },
    "velden": [
     "data",
@@ -8429,7 +8429,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1463', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1348', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8459,7 +8459,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620630
+    "match_id": 8550246
    },
    "velden": [
     "data",
@@ -8470,14 +8470,14 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1462', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1347', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 231
+    "team_id": 4516
    },
    "velden": [
     "data",
@@ -8488,7 +8488,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1461', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1346', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8518,7 +8518,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 243
+    "team_id": 672363
    },
    "velden": [
     "data",
@@ -8529,7 +8529,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1460', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1345', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8559,7 +8559,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565324
+    "match_id": 8584251
    },
    "velden": [
     "data",
@@ -8570,14 +8570,14 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1459', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1344', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 253
+    "team_id": 90
    },
    "velden": [
     "data",
@@ -8588,7 +8588,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1458', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1343', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8618,7 +8618,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 247
+    "team_id": 2356
    },
    "velden": [
     "data",
@@ -8629,7 +8629,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1457', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1342', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
    "aantal": 3,
    "voorbeeld_velden": [
@@ -8659,7 +8659,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566901
+    "match_id": 8545197
    },
    "velden": [
     "data",
@@ -8670,7 +8670,507 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1456', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1341', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 454
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1340', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 435
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1339', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8551480
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1338', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 150
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1337', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 92
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1336', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8557796
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1335', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 280
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1334', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 281
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1333', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8570460
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1332', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 78
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1331', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 172
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1330', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8574305
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1329', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 165
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1328', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1037
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1327', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8574031
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1326', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   }
