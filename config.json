@@ -72,7 +72,8 @@
   ],
   "api_football": {
     "gebruiken": true,
-    "max_wedstrijden": 40,
-    "bookmaker_id": 8
+    "max_wedstrijden": 30,
+    "bookmaker_id": 8,
+    "max_verzoeken_per_dag": 95
   }
 }

@@ -326,23 +326,49 @@ def main():
     for a in analysed:
         score_match(a, cfg)
     if af:
-        top = sorted(analysed, key=lambda a: max([p["kans"] for p in a["picks"]] + [0]), reverse=True)
-        for a in top[: cfg["api_football"]["max_wedstrijden"]]:
+        # cache per dag: latere runs gebruiken eerder opgehaalde blessures/odds en sparen zo verzoeken
+        cache_path = DATA / "af_cache.json"
+        cache = {}
+        if cache_path.exists():
             try:
-                fx = af.find_fixture(datum, cfg["timezone"], a["home"]["naam"], a["away"]["naam"], first(a["m"], "date_unix"))
-                if not fx:
+                cache = json.loads(cache_path.read_text())
+            except ValueError:
+                cache = {}
+        if cache.get("datum") != datum:
+            cache = {"datum": datum, "verbruikt": 0, "wedstrijden": {}}
+        budget = cfg["api_football"].get("max_verzoeken_per_dag", 95)
+        todo = [a for a in analysed if not a.get("gestart")]
+        top = sorted(todo, key=lambda a: max([p["kans"] for p in a["picks"]] + [0]), reverse=True)
+        for a in top[: cfg["api_football"]["max_wedstrijden"]]:
+            key = str(a["m"]["id"])
+            hit = cache["wedstrijden"].get(key)
+            try:
+                if hit is None:
+                    if cache["verbruikt"] + af.requests + 4 > budget:
+                        log("  API-Football: dagbudget bereikt, rest zonder blessuredata")
+                        break
+                    fx = af.find_fixture(datum, cfg["timezone"], a["home"]["naam"], a["away"]["naam"], first(a["m"], "date_unix"))
+                    if not fx:
+                        cache["wedstrijden"][key] = {"gevonden": False}
+                        continue
+                    fid = fx["fixture"]["id"]
+                    hit = {"gevonden": True, "fid": fid,
+                           "injuries": af.injuries(fid, fx["teams"]["home"]["id"], fx["teams"]["away"]["id"]),
+                           "odds": af.odds(fid, cfg["api_football"]["bookmaker_id"])}
+                    cache["wedstrijden"][key] = hit
+                if not hit.get("gevonden"):
                     continue
-                fid = fx["fixture"]["id"]
-                a["injuries"] = af.injuries(fid, fx["teams"]["home"]["id"], fx["teams"]["away"]["id"])
-                extra = af.odds(fid, cfg["api_football"]["bookmaker_id"])
-                a["odds"].update({k: v for k, v in extra.items() if k not in a["odds"]})
+                a["injuries"] = hit["injuries"]
+                a["odds"].update({k: v for k, v in hit["odds"].items() if k not in a["odds"]})
                 score_match(a, cfg)
             except RuntimeError as e:
                 log("  API-Football:", e)
-                if "plan" in str(e).lower() or "access" in str(e).lower():
-                    log("  -> API-Football-abonnement dekt dit niet; verder zonder blessuredata.")
+                if any(w in str(e).lower() for w in ("plan", "access", "limit", "season")):
+                    log("  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.")
                     break
-        log(f"API-Football: {af.requests} verzoeken gebruikt")
+        cache["verbruikt"] += af.requests
+        cache_path.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")))
+        log(f"API-Football: {af.requests} verzoeken deze run, {cache['verbruikt']} vandaag")
 
     analysed = [a for a in analysed if a.get("p")]
 
