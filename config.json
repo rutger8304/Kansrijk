@@ -67,8 +67,7 @@
     "uit_over25",
     "btts_thuiswin",
     "btts_uitwin",
-    "over15",
-    "under35"
+    "over15"
   ],
   "api_football": {
     "gebruiken": true,

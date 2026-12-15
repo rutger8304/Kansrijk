@@ -225,7 +225,7 @@ def team_card(t):
             "ppg10": t.get("ppg10"), "xg": [t.get("xg_for"), t.get("xg_against")], "xg_split": t.get("xg_split")}
 
 
-def match_card(a, tz, leagues, picks_by_match, league_avg):
+def match_card(a, tz, leagues, picks_by_match, league_avg, toegestaan=()):
     m, p = a["m"], a["p"]
     ko = fnum(first(m, "date_unix"))
     markten = []
@@ -260,7 +260,8 @@ def match_card(a, tz, leagues, picks_by_match, league_avg):
         }
 
     # beste optie: vooral kans, value telt beperkt mee; niet tegen de bookmaker in gokken
-    opties = [m for m in markten if m["odd"] and m["odd"] >= 1.30 and m["kans"] >= 0.60 and m["value"] >= -0.05]
+    opties = [m for m in markten if m["key"] in toegestaan and m["odd"] and m["odd"] >= 1.30
+              and m["kans"] >= 0.60 and m["value"] >= -0.05]
     beste = max(opties, key=lambda m: m["kans"] + 0.5 * min(m["value"], 0.10)) if opties else None
 
     tm = a["timing"]
@@ -458,7 +459,7 @@ def main():
         for p in L["picks"]:
             picks_by_match.setdefault(p["match_id"], []).append({"lijst": lnaam, "markt": p["markt"]})
 
-    wedstrijden = sorted((match_card(a, tz, leagues, picks_by_match, league_avg) for a in analysed),
+    wedstrijden = sorted((match_card(a, tz, leagues, picks_by_match, league_avg, set(cfg["markten"])) for a in analysed),
                          key=lambda w: (w["aftrap"] or "", w["competitie"]))
 
     result = {

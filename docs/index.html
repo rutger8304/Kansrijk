@@ -553,13 +553,18 @@ function viewRes() {
       <div><span>Raak</span><b>${pct(s.hit)}</b></div><div><span>ROI</span><b class="${s.roi > 0 ? "pos" : s.roi < 0 ? "neg" : ""}">${sgn(s.roi, 0)}</b></div>
       <div><span>Units</span><b>${s.n ? (s.pr > 0 ? "+" : s.pr < 0 ? "−" : "") + Math.abs(s.pr).toFixed(1) : "—"}</b></div></div></div>`;
   }
-  const recent = H.filter(x => x.datum >= cut).sort((a, b) => (b.aftrap || "").localeCompare(a.aftrap || "")).slice(0, 80);
-  if (!recent.length) return h + `<div class="empty">Nog geen afgeronde picks.</div>`;
-  return h + `<div class="card">${recent.map(x => {
+  const row = x => {
     const c = x.uitslag === "gewonnen" ? "w" : x.uitslag === "verloren" ? "l" : "o";
-    return `<div class="res"><div>${esc(x.thuis)} v ${esc(x.uit)} ${x.score ? `<span style="color:var(--muted)">(${esc(x.score)})</span>` : ""}
-      <small>${esc(x.markt_naam)} @ ${Number(x.odd).toFixed(2)} · ${LNAAM[x.lijst] || x.lijst} · ${dag(x.datum + "T12:00:00")}</small></div>
-      <span class="rd ${c}">${c === "w" ? "✓" : c === "l" ? "✗" : "·"}</span></div>`; }).join("")}</div>`;
+    return `<div class="res"><div>${x.combi ? esc(x.thuis) : `${esc(x.thuis)} v ${esc(x.uit)}`} ${x.score ? `<span style="color:var(--muted)">(${esc(x.score)})</span>` : ""}
+      <small>${esc(x.markt_naam)} @ ${Number(x.odd).toFixed(2)} · ${LNAAM[x.lijst] || x.lijst} · ${dag(x.aftrap || x.datum + "T12:00:00")} ${x.aftrap ? tijd(x.aftrap) : ""}</small></div>
+      <span class="rd ${c}">${c === "w" ? "✓" : c === "l" ? "✗" : x.uitslag === "vervallen" ? "–" : "·"}</span></div>`; };
+  const settled = H.filter(x => x.datum >= cut && x.uitslag).sort((a, b) => (b.aftrap || "").localeCompare(a.aftrap || ""));
+  const open = H.filter(x => !x.uitslag).sort((a, b) => (a.aftrap || "").localeCompare(b.aftrap || ""));
+  h += `<h3 class="ct" style="margin:18px 2px 8px">Afgerond (${settled.length})</h3>`;
+  h += settled.length ? `<div class="card">${settled.slice(0, 100).map(row).join("")}</div>` : `<div class="empty" style="padding:16px">Nog geen afgeronde picks.</div>`;
+  h += `<h3 class="ct" style="margin:18px 2px 8px">Nog open (${open.length})</h3>`;
+  h += open.length ? `<div class="card">${open.slice(0, 60).map(row).join("")}</div>` : `<div class="empty" style="padding:16px">Geen open picks.</div>`;
+  return h;
 }
 
 function render() {
