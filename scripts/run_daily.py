@@ -518,4 +518,16 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        import traceback
+        LOG.append("FOUT: " + traceback.format_exc())
+        print(LOG[-1], flush=True)
+        try:
+            DATA.mkdir(parents=True, exist_ok=True)
+            (DATA / "runlog.json").write_text(json.dumps({"fout": True, "log": LOG,
+                                                         "footystats": getattr(FootyStats, "calls", [])[-50:]},
+                                                        ensure_ascii=False, indent=1))
+        finally:
+            sys.exit(1)

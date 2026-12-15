@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # volledige geschiedenis, nodig om bij te werken als er tijdens de run iets is gewijzigd
 
       - uses: actions/setup-python@v5
         with:
@@ -44,6 +46,7 @@ jobs:
           if [ -n "$DATUM" ]; then python scripts/run_daily.py --datum "$DATUM"; else python scripts/run_daily.py; fi
 
       - name: Resultaat opslaan
+        if: always()   # ook bij een fout het runverslag opslaan
         run: |
           git config user.name "voorspeller-bot"
           git config user.email "actions@users.noreply.github.com"
