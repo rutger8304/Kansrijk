@@ -8,7 +8,7 @@ import urllib.request
 _cache = {}
 
 
-def get_json(url, params=None, headers=None, retries=3, pause=1.5):
+def get_json(url, params=None, headers=None, retries=5, pause=3):
     if params:
         url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     key = (url, tuple(sorted((headers or {}).items())))
@@ -28,7 +28,7 @@ def get_json(url, params=None, headers=None, retries=3, pause=1.5):
                 time.sleep(pause * 4 * (attempt + 1))
             elif e.code in (401, 403):
                 raise RuntimeError(f"Toegang geweigerd ({e.code}) voor {url.split('?')[0]} - controleer je API-sleutel/abonnement") from e
-            else:
+            else:  # 5xx: server even onbereikbaar, langer wachten (3, 6, 9, 12 s)
                 time.sleep(pause * (attempt + 1))
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
             last_err = e
