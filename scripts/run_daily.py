@@ -526,7 +526,9 @@ if __name__ == "__main__":
         print(LOG[-1], flush=True)
         try:
             DATA.mkdir(parents=True, exist_ok=True)
-            (DATA / "runlog.json").write_text(json.dumps({"fout": True, "log": LOG,
+            import datetime as _dt
+            (DATA / "runlog.json").write_text(json.dumps({"fout": True, "tijd": _dt.datetime.now().isoformat(timespec="minutes"),
+                                                         "sleutel_lengte": len(os.environ.get("FOOTYSTATS_KEY", "")), "log": LOG,
                                                          "footystats": getattr(FootyStats, "calls", [])[-50:]},
                                                         ensure_ascii=False, indent=1))
         finally:
