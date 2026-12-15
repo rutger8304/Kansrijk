@@ -2,8 +2,9 @@ name: Dagelijkse voorspellingen
 
 on:
   schedule:
-    # 06:15 UTC = 07:15 Nederlandse wintertijd / 08:15 zomertijd
-    - cron: "15 6 * * *"
+    # 03:45 UTC = 04:45 Nederlandse wintertijd / 05:45 zomertijd
+    # (ruim voor 06:15, want GitHub start geplande runs soms een half uur of later)
+    - cron: "45 3 * * *"
     # extra runs om 12:15 en 17:15 (NL-wintertijd): verse odds en blessures voor latere wedstrijden
     - cron: "15 11 * * *"
     - cron: "15 16 * * *"
