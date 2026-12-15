@@ -94,6 +94,9 @@ main{max-width:720px;margin:0 auto;padding:16px 14px calc(env(safe-area-inset-bo
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 14px;padding:0 14px}
 .chips button{flex:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;font-size:14px;min-height:44px}
 .chips button.on{background:var(--dark);color:var(--gold);border-color:var(--gold)}
+.lvr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.fsl{display:block;text-align:center;font-size:12px;color:var(--muted);margin-top:8px}
+.mh .fsl{color:#b9ae98}
 .live{display:block;text-align:center;margin-top:8px;padding:12px;border-radius:12px;border:1px solid var(--line);color:var(--gold-d);font-weight:700;font-size:14px;text-decoration:none;min-height:44px}
 .live.on{background:#a8423a;border-color:#a8423a;color:#fff}
 .mh .live{border-color:#4a4031;color:var(--gold);margin-top:12px}.mh .live.on{color:#fff}
@@ -221,7 +224,13 @@ const dag = iso => iso ? new Date(iso).toLocaleDateString("nl-NL", {day:"numeric
 const lang = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", {weekday:"long", day:"numeric", month:"long"});
 const isLive = iso => { if (!iso) return false; const t = Date.parse(iso), n = Date.now(); return n >= t && n <= t + 115 * 60000; };
 const isDone = iso => iso && Date.now() > Date.parse(iso) + 115 * 60000;
-const liveBtn = (url, iso) => url ? `<a class="live ${isLive(iso) ? "on" : ""}" href="${esc(url)}" target="_blank" rel="noopener">${isLive(iso) ? "● Nu live · volg op FootyStats ↗" : isDone(iso) ? "Uitslag & stats op FootyStats ↗" : "Wedstrijd op FootyStats ↗"}</a>` : "";
+const liveBtn = (url, iso, thuis, uit) => {
+  const q = encodeURIComponent(`${thuis || ""} vs ${uit || ""}`);
+  const live = isLive(iso), done = isDone(iso);
+  return `<div class="lvr"><a class="live ${live ? "on" : ""}" href="https://www.aiscore.com/" target="_blank" rel="noopener">${live ? "● Live op AiScore ↗" : done ? "Uitslag op AiScore ↗" : "AiScore ↗"}</a>
+    <a class="live g" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">${live ? "Live stand (Google) ↗" : "Google ↗"}</a></div>
+    ${url ? `<a class="fsl" href="${esc(url)}" target="_blank" rel="noopener">Wedstrijdpagina op FootyStats (max. 5 per dag met gratis account)</a>` : ""}`;
+};
 const LNAAM = {veilig: "Top 10", value: "Top 5", interessant: "Interessant", double: "Double", triple: "Triple"};
 const LAANTAL = {veilig: 10, value: 5, interessant: 10};
 const MARKET_PILL = k => k === "1" || k === "2" || k === "X" ? "p-blue" : "p-green";
@@ -303,7 +312,7 @@ function pickCard(p, i, key) {
       p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
     ${p.vorm ? `<div class="meta" style="margin:6px 0 12px;align-items:center"><span>${dots(p.vorm[0], 1)}</span><span>vorm laatste 5</span><span>${dots(p.vorm[1], 1)}</span></div>` : ""}
     <button class="cta dark" data-w="${esc(p.match_id)}">Bekijk wedstrijdprofiel</button>
-    ${liveBtn(p.url, p.aftrap)}
+    ${liveBtn(p.url, p.aftrap, p.thuis, p.uit)}
   </div>`;
 }
 
@@ -351,7 +360,7 @@ function wCard(w) {
     ${best}
     <div class="tiles"><div><span>1e helft</span><b>${pct(w.timing.fhg, 1)}</b></div><div><span>O2.5</span><b>${pct(m("over25"), 1)}</b></div>
       <div><span>BTTS</span><b>${pct(m("btts"), 1)}</b></div><div><span>2e helft</span><b>${pct(w.timing.shg, 1)}</b></div></div>
-    <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button>${liveBtn(w.url, w.aftrap)}</div>`;
+    <button class="cta gold" data-w="${esc(w.id)}">Open kansprofiel</button>${liveBtn(w.url, w.aftrap, w.thuis.naam, w.uit.naam)}</div>`;
 }
 
 function viewAll() {
@@ -527,7 +536,7 @@ function viewMatch(w) {
     ${w.stadion ? `<div class="ms">Stadion: ${esc(w.stadion)}</div>` : ""}
     <div class="mb">${w.badges.map(b => `<span>${esc(b)}</span>`).join("")}</div>
     ${picks}
-    ${liveBtn(w.url, w.aftrap)}
+    ${liveBtn(w.url, w.aftrap, T.naam, U.naam)}
   </section>
   <div class="dt">${tabs.map(([k, l]) => `<button data-dt="${k}" class="${k === DTAB ? "on" : ""}">${l}</button>`).join("")}</div>
   ${body}`;
