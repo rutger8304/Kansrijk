@@ -225,10 +225,8 @@ const lang = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", {weekday
 const isLive = iso => { if (!iso) return false; const t = Date.parse(iso), n = Date.now(); return n >= t && n <= t + 115 * 60000; };
 const isDone = iso => iso && Date.now() > Date.parse(iso) + 115 * 60000;
 const liveBtn = (url, iso, thuis, uit) => {
-  const q = encodeURIComponent(`${thuis || ""} vs ${uit || ""}`);
   const live = isLive(iso), done = isDone(iso);
-  return `<div class="lvr"><a class="live ${live ? "on" : ""}" href="https://www.aiscore.com/" target="_blank" rel="noopener">${live ? "● Live op AiScore ↗" : done ? "Uitslag op AiScore ↗" : "AiScore ↗"}</a>
-    <a class="live g" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">${live ? "Live stand (Google) ↗" : "Google ↗"}</a></div>
+  return `<a class="live ${live ? "on" : ""}" href="https://www.aiscore.com/" target="_blank" rel="noopener">${live ? "● Nu live · bekijk op AiScore ↗" : done ? "Uitslag op AiScore ↗" : "Live volgen op AiScore ↗"}</a>
     ${url ? `<a class="fsl" href="${esc(url)}" target="_blank" rel="noopener">Wedstrijdpagina op FootyStats (max. 5 per dag met gratis account)</a>` : ""}`;
 };
 const LNAAM = {veilig: "Top 10", value: "Top 5", interessant: "Interessant", double: "Double", triple: "Triple"};
