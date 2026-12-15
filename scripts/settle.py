@@ -18,11 +18,15 @@ def won(markt, h, a):
     return r[markt]
 
 
-def settle_history(history, fs, now, max_calls=80):
+def settle_history(history, fs, now, max_calls=80, uitslagen=None, log=print):
+    uitslagen = uitslagen or {}
     cache, calls = {}, 0
     calls_box = [0]
 
     def fetch(mid):
+        if mid in uitslagen:
+            hg, ag = uitslagen[mid]
+            return {"status": "complete", "homeGoalCount": hg, "awayGoalCount": ag}
         if mid not in cache:
             if calls_box[0] >= max_calls:
                 return None
@@ -76,19 +80,24 @@ def settle_history(history, fs, now, max_calls=80):
         if ko and dt.datetime.fromisoformat(ko) > now - dt.timedelta(hours=2):
             continue
         mid = h["match_id"]
-        if mid not in cache:
-            if calls >= max_calls:
-                break
-            calls += 1
-            try:
-                d = fs.match(mid)
-                cache[mid] = d[0] if isinstance(d, list) and d else d
-            except RuntimeError:
-                cache[mid] = None
-        d = cache[mid]
+        if mid in uitslagen:
+            d = {"status": "complete", "homeGoalCount": uitslagen[mid][0], "awayGoalCount": uitslagen[mid][1]}
+        else:
+            if mid not in cache:
+                if calls >= max_calls:
+                    break
+                calls += 1
+                try:
+                    d = fs.match(mid)
+                    cache[mid] = d[0] if isinstance(d, list) and d else d
+                except RuntimeError:
+                    cache[mid] = None
+            d = cache[mid]
         if not d:
             continue
         status = d.get("status")
+        if status not in ("complete", "canceled", "suspended"):
+            log(f"  nog niet af te rekenen: {h.get('thuis')} - {h.get('uit')} (status {status})")
         if status in ("canceled", "suspended"):
             h["uitslag"] = "vervallen"
         elif status == "complete":

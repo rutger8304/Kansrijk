@@ -341,17 +341,20 @@ def main():
     if args.demo and not history:
         history = demo.fake_history(datum)
 
-    # 1. uitslagen van eerdere picks bijwerken
-    try:
-        settle_history(history, fs, now)
-    except Exception as e:
-        log("Afrekenen mislukt:", e)
-
-    # 2. competitiedata (vorm, stand, H2H) en de wedstrijden van vandaag
+    # 1. competitiedata (vorm, stand, H2H)
     leagues = fs.league_names()
     log(f"Competities in je pakket: {len(set(leagues.values()))} ({len(leagues)} seizoenen)")
     pool, tables, names, league_avg = build_pool(fs, log)
     log(f"Competitiedata: {len(pool)} teams")
+
+    # 2. uitslagen van eerdere picks bijwerken (eerst uit de competitiedata, anders per wedstrijd opvragen)
+    uitslagen = {g["id"]: (g["hg"], g["ag"]) for games in pool.values() for g in games}
+    try:
+        open_voor = sum(1 for h in history if h.get("uitslag") is None)
+        settle_history(history, fs, now, uitslagen=uitslagen, log=log)
+        log(f"Afgerekend: {open_voor - sum(1 for h in history if h.get('uitslag') is None)} picks")
+    except Exception as e:
+        log("Afrekenen mislukt:", e)
     matches = fs.matches_on(datum, cfg["timezone"])
     log(f"{len(matches)} wedstrijden op {datum}")
 
