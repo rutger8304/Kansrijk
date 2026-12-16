@@ -1,13 +1,15 @@
 {
- "tijd": "2026-12-16T17:49+01:00",
- "datum": "2026-12-16",
+ "tijd": "2026-12-17T00:12+01:00",
+ "datum": "2026-12-17",
  "log": [
   "Competities in je pakket: 48 (733 seizoenen)",
   "Competitiedata: 1041 teams",
-  "Afgerekend: 4 picks",
-  "8 wedstrijden op 2026-12-16",
-  "API-Football: 0 verzoeken deze run, 20 vandaag",
-  "Klaar: {'veilig': 0, 'value': 0, 'interessant': 7} {'double': (1.49, 0.6387), 'triple': (1.8, 0.5051)} 4 wedstrijdprofielen"
+  "Afgerekend: 5 picks",
+  "22 wedstrijden op 2026-12-17",
+  "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
+  "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
+  "API-Football: 1 verzoeken deze run, 1 vandaag",
+  "Klaar: {'veilig': 2, 'value': 0, 'interessant': 9} {'double': (1.4, 0.7179), 'triple': (1.78, 0.5864)} 22 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -8097,7 +8099,7 @@
   {
    "pad": "todays-matches",
    "params": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "timezone": "Europe/Amsterdam",
     "page": 1
    },
@@ -8111,8 +8113,8 @@
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1701', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 8}",
-   "aantal": 8,
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 22}",
+   "aantal": 22,
    "voorbeeld_velden": [
     "GoalCount_2hg",
     "HTGoalCount",
@@ -8179,7 +8181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5071
+    "team_id": 5088
    },
    "velden": [
     "data",
@@ -8220,7 +8222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5069
+    "team_id": 5070
    },
    "velden": [
     "data",
@@ -8261,7 +8263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620736
+    "match_id": 8620661
    },
    "velden": [
     "data",
@@ -8279,7 +8281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1109
+    "team_id": 5066
    },
    "velden": [
     "data",
@@ -8320,7 +8322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1101
+    "team_id": 5093
    },
    "velden": [
     "data",
@@ -8361,7 +8363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8603772
+    "match_id": 8620692
    },
    "velden": [
     "data",
@@ -8379,7 +8381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1224
+    "team_id": 787
    },
    "velden": [
     "data",
@@ -8420,7 +8422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1225
+    "team_id": 961
    },
    "velden": [
     "data",
@@ -8461,7 +8463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8550511
+    "match_id": 8550508
    },
    "velden": [
     "data",
@@ -8479,7 +8481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 677310
+    "team_id": 252
    },
    "velden": [
     "data",
@@ -8520,7 +8522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1929220
+    "team_id": 3141
    },
    "velden": [
     "data",
@@ -8561,7 +8563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8788152
+    "match_id": 8566868
    },
    "velden": [
     "data",
@@ -8573,6 +8575,1806 @@
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1689', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 3289
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1688', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 2516
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1687', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701006
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1686', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 120
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1685', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 293
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1684', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701013
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1683', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 955
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1682', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1863
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1681', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701015
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1680', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 986
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1679', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 411
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1678', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701019
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1677', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 172
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1676', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1789
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1675', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701020
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1674', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 960
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1673', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 209
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1672', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701022
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1671', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 12956
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1670', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 55
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1669', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701023
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1668', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 3604
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1667', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 888
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1666', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701026
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1665', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 375
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1664', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 5408
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1663', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701027
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1662', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 70
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1661', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 185
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1660', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701031
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1659', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 894
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1658', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 532
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1657', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701034
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1656', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 56
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1655', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 103
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1654', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701041
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1653', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 525
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1652', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 336
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1651', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701042
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1650', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 464
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1649', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 671
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1648', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701045
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1647', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 3743
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1646', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 32
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1645', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701046
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1644', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1231
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1643', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 42
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1642', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701049
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1641', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 3542
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1640', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1089
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1639', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701054
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1638', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 2430
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1637', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 6498
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1636', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8701086
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1635', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   }
