@@ -1,13 +1,13 @@
 {
- "tijd": "2026-12-16T00:55+01:00",
+ "tijd": "2026-12-16T05:22+01:00",
  "datum": "2026-12-16",
  "log": [
   "Competities in je pakket: 48 (733 seizoenen)",
   "Competitiedata: 1041 teams",
-  "Afgerekend: 7 picks",
+  "Afgerekend: 0 picks",
   "7 wedstrijden op 2026-12-16",
-  "API-Football: 13 verzoeken deze run, 13 vandaag",
-  "Klaar: {'veilig': 0, 'value': 0, 'interessant': 6} {'double': (1.42, 0.6438)} 6 wedstrijdprofielen"
+  "API-Football: 3 verzoeken deze run, 16 vandaag",
+  "Klaar: {'veilig': 0, 'value': 0, 'interessant': 7} {'double': (1.48, 0.6403), 'triple': (1.79, 0.5059)} 7 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -8679,7 +8679,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1224
+    "team_id": 1109
    },
    "velden": [
     "data",
@@ -8720,7 +8720,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1225
+    "team_id": 1101
    },
    "velden": [
     "data",
@@ -8761,7 +8761,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8550511
+    "match_id": 8603772
    },
    "velden": [
     "data",
@@ -8773,6 +8773,106 @@
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1683', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
+   "aantal": 221
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1224
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1682', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 1225
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1681', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "match",
+   "params": {
+    "match_id": 8550511
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1680', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   }
