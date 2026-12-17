@@ -1,14 +1,14 @@
 {
- "tijd": "2026-12-17T00:12+01:00",
+ "tijd": "2026-12-17T05:23+01:00",
  "datum": "2026-12-17",
  "log": [
   "Competities in je pakket: 48 (733 seizoenen)",
   "Competitiedata: 1041 teams",
-  "Afgerekend: 5 picks",
+  "Afgerekend: 0 picks",
   "22 wedstrijden op 2026-12-17",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 1 vandaag",
+  "API-Football: 1 verzoeken deze run, 2 vandaag",
   "Klaar: {'veilig': 2, 'value': 0, 'interessant': 9} {'double': (1.4, 0.7179), 'triple': (1.78, 0.5864)} 22 wedstrijdprofielen"
  ],
  "footystats": [
