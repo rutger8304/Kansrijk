@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-17T12:44+01:00",
+ "tijd": "2026-12-17T17:50+01:00",
  "datum": "2026-12-17",
  "log": [
   "Competities in je pakket: 48 (733 seizoenen)",
@@ -8,8 +8,8 @@
   "22 wedstrijden op 2026-12-17",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 3 vandaag",
-  "Klaar: {'veilig': 2, 'value': 0, 'interessant': 9} {'double': (1.4, 0.7179), 'triple': (1.78, 0.5864)} 22 wedstrijdprofielen"
+  "API-Football: 1 verzoeken deze run, 4 vandaag",
+  "Klaar: {'veilig': 2, 'value': 1, 'interessant': 8} {'double': (1.4, 0.701), 'triple': (1.75, 0.5876)} 21 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -8181,7 +8181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5088
+    "team_id": 5066
    },
    "velden": [
     "data",
@@ -8222,7 +8222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5070
+    "team_id": 5093
    },
    "velden": [
     "data",
@@ -8263,7 +8263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620661
+    "match_id": 8620692
    },
    "velden": [
     "data",
@@ -8281,7 +8281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5066
+    "team_id": 787
    },
    "velden": [
     "data",
@@ -8322,7 +8322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5093
+    "team_id": 961
    },
    "velden": [
     "data",
@@ -8363,7 +8363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620692
+    "match_id": 8550508
    },
    "velden": [
     "data",
@@ -8381,7 +8381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 787
+    "team_id": 252
    },
    "velden": [
     "data",
@@ -8422,7 +8422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 961
+    "team_id": 3141
    },
    "velden": [
     "data",
@@ -8463,7 +8463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8550508
+    "match_id": 8566868
    },
    "velden": [
     "data",
@@ -8481,7 +8481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 252
+    "team_id": 3289
    },
    "velden": [
     "data",
@@ -8522,7 +8522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3141
+    "team_id": 2516
    },
    "velden": [
     "data",
@@ -8563,7 +8563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566868
+    "match_id": 8701006
    },
    "velden": [
     "data",
@@ -8581,7 +8581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3289
+    "team_id": 120
    },
    "velden": [
     "data",
@@ -8622,7 +8622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2516
+    "team_id": 293
    },
    "velden": [
     "data",
@@ -8663,7 +8663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701006
+    "match_id": 8701013
    },
    "velden": [
     "data",
@@ -8681,7 +8681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 120
+    "team_id": 955
    },
    "velden": [
     "data",
@@ -8722,7 +8722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 293
+    "team_id": 1863
    },
    "velden": [
     "data",
@@ -8763,7 +8763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701013
+    "match_id": 8701015
    },
    "velden": [
     "data",
@@ -8781,7 +8781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 955
+    "team_id": 986
    },
    "velden": [
     "data",
@@ -8822,7 +8822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1863
+    "team_id": 411
    },
    "velden": [
     "data",
@@ -8863,7 +8863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701015
+    "match_id": 8701019
    },
    "velden": [
     "data",
@@ -8881,7 +8881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 986
+    "team_id": 172
    },
    "velden": [
     "data",
@@ -8922,7 +8922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 411
+    "team_id": 1789
    },
    "velden": [
     "data",
@@ -8963,7 +8963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701019
+    "match_id": 8701020
    },
    "velden": [
     "data",
@@ -8981,7 +8981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 172
+    "team_id": 960
    },
    "velden": [
     "data",
@@ -9022,7 +9022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1789
+    "team_id": 209
    },
    "velden": [
     "data",
@@ -9063,7 +9063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701020
+    "match_id": 8701022
    },
    "velden": [
     "data",
@@ -9081,7 +9081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 960
+    "team_id": 12956
    },
    "velden": [
     "data",
@@ -9122,7 +9122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 209
+    "team_id": 55
    },
    "velden": [
     "data",
@@ -9163,7 +9163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701022
+    "match_id": 8701023
    },
    "velden": [
     "data",
@@ -9181,7 +9181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 12956
+    "team_id": 3604
    },
    "velden": [
     "data",
@@ -9222,7 +9222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 55
+    "team_id": 888
    },
    "velden": [
     "data",
@@ -9263,7 +9263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701023
+    "match_id": 8701026
    },
    "velden": [
     "data",
@@ -9281,7 +9281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3604
+    "team_id": 375
    },
    "velden": [
     "data",
@@ -9322,7 +9322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 888
+    "team_id": 5408
    },
    "velden": [
     "data",
@@ -9363,7 +9363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701026
+    "match_id": 8701027
    },
    "velden": [
     "data",
@@ -9381,7 +9381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 375
+    "team_id": 70
    },
    "velden": [
     "data",
@@ -9422,7 +9422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5408
+    "team_id": 185
    },
    "velden": [
     "data",
@@ -9463,7 +9463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701027
+    "match_id": 8701031
    },
    "velden": [
     "data",
@@ -9481,7 +9481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 70
+    "team_id": 894
    },
    "velden": [
     "data",
@@ -9522,7 +9522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 185
+    "team_id": 532
    },
    "velden": [
     "data",
@@ -9563,7 +9563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701031
+    "match_id": 8701034
    },
    "velden": [
     "data",
@@ -9581,7 +9581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 894
+    "team_id": 56
    },
    "velden": [
     "data",
@@ -9622,7 +9622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 532
+    "team_id": 103
    },
    "velden": [
     "data",
@@ -9663,7 +9663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701034
+    "match_id": 8701041
    },
    "velden": [
     "data",
@@ -9681,7 +9681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 56
+    "team_id": 525
    },
    "velden": [
     "data",
@@ -9722,7 +9722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 103
+    "team_id": 336
    },
    "velden": [
     "data",
@@ -9763,7 +9763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701041
+    "match_id": 8701042
    },
    "velden": [
     "data",
@@ -9781,7 +9781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 525
+    "team_id": 464
    },
    "velden": [
     "data",
@@ -9822,7 +9822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 336
+    "team_id": 671
    },
    "velden": [
     "data",
@@ -9863,7 +9863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701042
+    "match_id": 8701045
    },
    "velden": [
     "data",
@@ -9881,7 +9881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 464
+    "team_id": 3743
    },
    "velden": [
     "data",
@@ -9922,7 +9922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 671
+    "team_id": 32
    },
    "velden": [
     "data",
@@ -9963,7 +9963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701045
+    "match_id": 8701046
    },
    "velden": [
     "data",
@@ -9981,7 +9981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3743
+    "team_id": 1231
    },
    "velden": [
     "data",
@@ -10022,7 +10022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 32
+    "team_id": 42
    },
    "velden": [
     "data",
@@ -10063,7 +10063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701046
+    "match_id": 8701049
    },
    "velden": [
     "data",
@@ -10081,7 +10081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1231
+    "team_id": 3542
    },
    "velden": [
     "data",
@@ -10122,7 +10122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 42
+    "team_id": 1089
    },
    "velden": [
     "data",
@@ -10163,7 +10163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701049
+    "match_id": 8701054
    },
    "velden": [
     "data",
@@ -10181,7 +10181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3542
+    "team_id": 2430
    },
    "velden": [
     "data",
@@ -10222,7 +10222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1089
+    "team_id": 6498
    },
    "velden": [
     "data",
@@ -10263,106 +10263,6 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8701054
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1638', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 2430
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1637', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 6498
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1636', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
     "match_id": 8701086
    },
    "velden": [
@@ -10374,7 +10274,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1635', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1638', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   }
