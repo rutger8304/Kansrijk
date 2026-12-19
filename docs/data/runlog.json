@@ -1,16 +1,15 @@
 {
- "tijd": "2026-12-19T17:44+01:00",
- "datum": "2026-12-19",
+ "tijd": "2026-12-20T00:09+01:00",
+ "datum": "2026-12-20",
  "log": [
   "Competities in je pakket: 48 (734 seizoenen)",
   "Competitiedata: 1039 teams",
-  "  nog niet af te rekenen: Amarante - GD Chaves (status incomplete)",
-  "Afgerekend: 4 picks",
-  "116 wedstrijden op 2026-12-19",
+  "Afgerekend: 6 picks",
+  "58 wedstrijden op 2026-12-20",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 4 vandaag",
-  "Klaar: {'veilig': 3, 'value': 2, 'interessant': 10} {'double': (1.4, 0.711), 'triple': (1.74, 0.5752)} 72 wedstrijdprofielen"
+  "API-Football: 1 verzoeken deze run, 1 vandaag",
+  "Klaar: {'veilig': 0, 'value': 3, 'interessant': 10} {'double': (1.42, 0.6971), 'triple': (1.72, 0.583)} 58 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -8098,27 +8097,9 @@
    ]
   },
   {
-   "pad": "match",
-   "params": {
-    "match_id": 8573986
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1701', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
    "pad": "todays-matches",
    "params": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "timezone": "Europe/Amsterdam",
     "page": 1
    },
@@ -8131,9 +8112,9 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1700', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 116}",
-   "aantal": 116,
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1701', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 200, 'total_results': 58}",
+   "aantal": 58,
    "voorbeeld_velden": [
     "GoalCount_2hg",
     "HTGoalCount",
@@ -8200,7 +8181,48 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 4878
+    "team_id": 601
+   },
+   "velden": [
+    "data",
+    "message",
+    "metadata",
+    "pager",
+    "success"
+   ],
+   "success": "True",
+   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1700', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
+   "aantal": 3,
+   "voorbeeld_velden": [
+    "alt_names",
+    "competition_id",
+    "continent",
+    "country",
+    "english_name",
+    "founded",
+    "full_name",
+    "id",
+    "image",
+    "last_updated_match_timestamp",
+    "last_x_home_away_or_overall",
+    "last_x_match_num",
+    "name",
+    "official_sites",
+    "performance_rank",
+    "risk",
+    "season",
+    "season_format",
+    "stats",
+    "table_position",
+    "url"
+   ]
+  },
+  {
+   "pad": "lastx",
+   "params": {
+    "team_id": 605
    },
    "velden": [
     "data",
@@ -8239,9 +8261,9 @@
    ]
   },
   {
-   "pad": "lastx",
+   "pad": "match",
    "params": {
-    "team_id": 165
+    "match_id": 8597511
    },
    "velden": [
     "data",
@@ -8253,54 +8275,13 @@
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1698', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8573986
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1701', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 93
+    "team_id": 199
    },
    "velden": [
     "data",
@@ -8341,7 +8322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 150
+    "team_id": 11116
    },
    "velden": [
     "data",
@@ -8382,7 +8363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8557787
+    "match_id": 8583434
    },
    "velden": [
     "data",
@@ -8400,7 +8381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 222
+    "team_id": 4841
    },
    "velden": [
     "data",
@@ -8441,7 +8422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 162
+    "team_id": 182
    },
    "velden": [
     "data",
@@ -8482,7 +8463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8557790
+    "match_id": 8574079
    },
    "velden": [
     "data",
@@ -8500,7 +8481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 148
+    "team_id": 379
    },
    "velden": [
     "data",
@@ -8541,7 +8522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 239
+    "team_id": 377
    },
    "velden": [
     "data",
@@ -8582,7 +8563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8557793
+    "match_id": 8547836
    },
    "velden": [
     "data",
@@ -8600,7 +8581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1019
+    "team_id": 471
    },
    "velden": [
     "data",
@@ -8641,7 +8622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1154
+    "team_id": 467
    },
    "velden": [
     "data",
@@ -8682,7 +8663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8558364
+    "match_id": 8545186
    },
    "velden": [
     "data",
@@ -8700,7 +8681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 30
+    "team_id": 25
    },
    "velden": [
     "data",
@@ -8741,7 +8722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 28
+    "team_id": 23
    },
    "velden": [
     "data",
@@ -8782,7 +8763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8558381
+    "match_id": 8558490
    },
    "velden": [
     "data",
@@ -8800,7 +8781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1017
+    "team_id": 527
    },
    "velden": [
     "data",
@@ -8841,7 +8822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 29
+    "team_id": 61
    },
    "velden": [
     "data",
@@ -8882,7 +8863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8558384
+    "match_id": 8562258
    },
    "velden": [
     "data",
@@ -8900,7 +8881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1018
+    "team_id": 48
    },
    "velden": [
     "data",
@@ -8941,7 +8922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 21
+    "team_id": 544
    },
    "velden": [
     "data",
@@ -8982,7 +8963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8558435
+    "match_id": 8572670
    },
    "velden": [
     "data",
@@ -9000,7 +8981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 526
+    "team_id": 552
    },
    "velden": [
     "data",
@@ -9041,7 +9022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 537
+    "team_id": 128
    },
    "velden": [
     "data",
@@ -9082,7 +9063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8562365
+    "match_id": 8572877
    },
    "velden": [
     "data",
@@ -9100,7 +9081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2088
+    "team_id": 52
    },
    "velden": [
     "data",
@@ -9141,7 +9122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2079
+    "team_id": 542
    },
    "velden": [
     "data",
@@ -9182,7 +9163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563094
+    "match_id": 8572878
    },
    "velden": [
     "data",
@@ -9200,7 +9181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2077
+    "team_id": 893
    },
    "velden": [
     "data",
@@ -9241,7 +9222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2071
+    "team_id": 894
    },
    "velden": [
     "data",
@@ -9282,7 +9263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563095
+    "match_id": 8554569
    },
    "velden": [
     "data",
@@ -9300,7 +9281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1208
+    "team_id": 253
    },
    "velden": [
     "data",
@@ -9341,7 +9322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 976
+    "team_id": 240
    },
    "velden": [
     "data",
@@ -9382,7 +9363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563097
+    "match_id": 8566852
    },
    "velden": [
     "data",
@@ -9400,7 +9381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2074
+    "team_id": 291
    },
    "velden": [
     "data",
@@ -9441,7 +9422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2092
+    "team_id": 283
    },
    "velden": [
     "data",
@@ -9482,7 +9463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563099
+    "match_id": 8570484
    },
    "velden": [
     "data",
@@ -9500,7 +9481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 124
+    "team_id": 350
    },
    "velden": [
     "data",
@@ -9541,7 +9522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2073
+    "team_id": 355
    },
    "velden": [
     "data",
@@ -9582,7 +9563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563100
+    "match_id": 8583336
    },
    "velden": [
     "data",
@@ -9600,7 +9581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2075
+    "team_id": 316
    },
    "velden": [
     "data",
@@ -9641,7 +9622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2072
+    "team_id": 298
    },
    "velden": [
     "data",
@@ -9682,7 +9663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8563102
+    "match_id": 8584482
    },
    "velden": [
     "data",
@@ -9700,7 +9681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 3143
+    "team_id": 382
    },
    "velden": [
     "data",
@@ -9741,7 +9722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 227
+    "team_id": 372
    },
    "velden": [
     "data",
@@ -9782,7 +9763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565260
+    "match_id": 8547783
    },
    "velden": [
     "data",
@@ -9800,7 +9781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 221
+    "team_id": 367
    },
    "velden": [
     "data",
@@ -9841,7 +9822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 250
+    "team_id": 375
    },
    "velden": [
     "data",
@@ -9882,7 +9863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565261
+    "match_id": 8547829
    },
    "velden": [
     "data",
@@ -9900,7 +9881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 219
+    "team_id": 456
    },
    "velden": [
     "data",
@@ -9941,7 +9922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 108
+    "team_id": 455
    },
    "velden": [
     "data",
@@ -9982,7 +9963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565263
+    "match_id": 8544975
    },
    "velden": [
     "data",
@@ -10000,7 +9981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1835
+    "team_id": 1047
    },
    "velden": [
     "data",
@@ -10041,7 +10022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 248
+    "team_id": 2356
    },
    "velden": [
     "data",
@@ -10082,7 +10063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565266
+    "match_id": 8544980
    },
    "velden": [
     "data",
@@ -10100,7 +10081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 241
+    "team_id": 156
    },
    "velden": [
     "data",
@@ -10141,7 +10122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 243
+    "team_id": 143
    },
    "velden": [
     "data",
@@ -10182,7 +10163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565268
+    "match_id": 8557786
    },
    "velden": [
     "data",
@@ -10200,7 +10181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 228
+    "team_id": 209
    },
    "velden": [
     "data",
@@ -10241,7 +10222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 208
+    "team_id": 220
    },
    "velden": [
     "data",
@@ -10282,7 +10263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565373
+    "match_id": 8557791
    },
    "velden": [
     "data",
@@ -10300,7 +10281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 255
+    "team_id": 211
    },
    "velden": [
     "data",
@@ -10341,7 +10322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 256
+    "team_id": 144
    },
    "velden": [
     "data",
@@ -10382,7 +10363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565669
+    "match_id": 8558102
    },
    "velden": [
     "data",
@@ -10400,7 +10381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 266
+    "team_id": 1030
    },
    "velden": [
     "data",
@@ -10441,7 +10422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 231
+    "team_id": 4866
    },
    "velden": [
     "data",
@@ -10482,7 +10463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565704
+    "match_id": 8573999
    },
    "velden": [
     "data",
@@ -10500,7 +10481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 264
+    "team_id": 2350
    },
    "velden": [
     "data",
@@ -10541,7 +10522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 267
+    "team_id": 2335
    },
    "velden": [
     "data",
@@ -10582,7 +10563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8565712
+    "match_id": 8614211
    },
    "velden": [
     "data",
@@ -10600,7 +10581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1837
+    "team_id": 24
    },
    "velden": [
     "data",
@@ -10641,7 +10622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 160
+    "team_id": 32
    },
    "velden": [
     "data",
@@ -10682,7 +10663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566148
+    "match_id": 8558351
    },
    "velden": [
     "data",
@@ -10700,7 +10681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 146
+    "team_id": 42
    },
    "velden": [
     "data",
@@ -10741,7 +10722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 216
+    "team_id": 51
    },
    "velden": [
     "data",
@@ -10782,7 +10763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566193
+    "match_id": 8572531
    },
    "velden": [
     "data",
@@ -10800,7 +10781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 213
+    "team_id": 532
    },
    "velden": [
     "data",
@@ -10841,7 +10822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1021
+    "team_id": 536
    },
    "velden": [
     "data",
@@ -10882,7 +10863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566195
+    "match_id": 8562236
    },
    "velden": [
     "data",
@@ -10900,7 +10881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 145
+    "team_id": 6653
    },
    "velden": [
     "data",
@@ -10941,7 +10922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 141
+    "team_id": 10306
    },
    "velden": [
     "data",
@@ -10982,7 +10963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566216
+    "match_id": 8579484
    },
    "velden": [
     "data",
@@ -11000,7 +10981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 159
+    "team_id": 116
    },
    "velden": [
     "data",
@@ -11041,7 +11022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 223
+    "team_id": 1103
    },
    "velden": [
     "data",
@@ -11082,7 +11063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566303
+    "match_id": 8603810
    },
    "velden": [
     "data",
@@ -11100,7 +11081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 147
+    "team_id": 281
    },
    "velden": [
     "data",
@@ -11141,7 +11122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 272
+    "team_id": 117
    },
    "velden": [
     "data",
@@ -11182,7 +11163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566606
+    "match_id": 8570447
    },
    "velden": [
     "data",
@@ -11200,7 +11181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 273
+    "team_id": 311
    },
    "velden": [
     "data",
@@ -11241,7 +11222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 269
+    "team_id": 309
    },
    "velden": [
     "data",
@@ -11282,7 +11263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566842
+    "match_id": 8584277
    },
    "velden": [
     "data",
@@ -11300,7 +11281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 275
+    "team_id": 888
    },
    "velden": [
     "data",
@@ -11341,7 +11322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 254
+    "team_id": 889
    },
    "velden": [
     "data",
@@ -11382,7 +11363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566856
+    "match_id": 8554530
    },
    "velden": [
     "data",
@@ -11400,7 +11381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 236
+    "team_id": 898
    },
    "velden": [
     "data",
@@ -11441,7 +11422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 245
+    "team_id": 94
    },
    "velden": [
     "data",
@@ -11482,7 +11463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8566859
+    "match_id": 8554536
    },
    "velden": [
     "data",
@@ -11500,7 +11481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 238
+    "team_id": 163
    },
    "velden": [
     "data",
@@ -11541,7 +11522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 260
+    "team_id": 174
    },
    "velden": [
     "data",
@@ -11582,7 +11563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567048
+    "match_id": 8574303
    },
    "velden": [
     "data",
@@ -11600,7 +11581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 247
+    "team_id": 960
    },
    "velden": [
     "data",
@@ -11641,7 +11622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 212
+    "team_id": 1112
    },
    "velden": [
     "data",
@@ -11682,7 +11663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567053
+    "match_id": 8604022
    },
    "velden": [
     "data",
@@ -11700,7 +11681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 263
+    "team_id": 366
    },
    "velden": [
     "data",
@@ -11741,7 +11722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 249
+    "team_id": 120
    },
    "velden": [
     "data",
@@ -11782,7 +11763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567069
+    "match_id": 8547799
    },
    "velden": [
     "data",
@@ -11800,7 +11781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 234
+    "team_id": 109
    },
    "velden": [
     "data",
@@ -11841,7 +11822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 259
+    "team_id": 192
    },
    "velden": [
     "data",
@@ -11882,7 +11863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567125
+    "match_id": 8583424
    },
    "velden": [
     "data",
@@ -11900,7 +11881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 265
+    "team_id": 462
    },
    "velden": [
     "data",
@@ -11941,7 +11922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 246
+    "team_id": 514
    },
    "velden": [
     "data",
@@ -11982,7 +11963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567138
+    "match_id": 8614547
    },
    "velden": [
     "data",
@@ -12000,7 +11981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 235
+    "team_id": 59
    },
    "velden": [
     "data",
@@ -12041,7 +12022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 244
+    "team_id": 149
    },
    "velden": [
     "data",
@@ -12082,7 +12063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8567146
+    "match_id": 8557915
    },
    "velden": [
     "data",
@@ -12100,7 +12081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5199
+    "team_id": 541
    },
    "velden": [
     "data",
@@ -12141,7 +12122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1108
+    "team_id": 49
    },
    "velden": [
     "data",
@@ -12182,7 +12163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8603901
+    "match_id": 8572475
    },
    "velden": [
     "data",
@@ -12200,7 +12181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 288
+    "team_id": 5130
    },
    "velden": [
     "data",
@@ -12241,7 +12222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 280
+    "team_id": 5191
    },
    "velden": [
     "data",
@@ -12282,7 +12263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8570307
+    "match_id": 8603992
    },
    "velden": [
     "data",
@@ -12300,7 +12281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 10870
+    "team_id": 460
    },
    "velden": [
     "data",
@@ -12341,7 +12322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 279
+    "team_id": 466
    },
    "velden": [
     "data",
@@ -12382,7 +12363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8584529
+    "match_id": 8544969
    },
    "velden": [
     "data",
@@ -12400,7 +12381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 374
+    "team_id": 2572
    },
    "velden": [
     "data",
@@ -12441,7 +12422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 378
+    "team_id": 95
    },
    "velden": [
     "data",
@@ -12482,7 +12463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8547817
+    "match_id": 8562252
    },
    "velden": [
     "data",
@@ -12500,7 +12481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 401
+    "team_id": 277
    },
    "velden": [
     "data",
@@ -12541,7 +12522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 399
+    "team_id": 295
    },
    "velden": [
     "data",
@@ -12582,7 +12563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8549991
+    "match_id": 8570490
    },
    "velden": [
     "data",
@@ -12600,7 +12581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 187
+    "team_id": 293
    },
    "velden": [
     "data",
@@ -12641,7 +12622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 189
+    "team_id": 292
    },
    "velden": [
     "data",
@@ -12682,7 +12663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8583625
+    "match_id": 8570531
    },
    "velden": [
     "data",
@@ -12700,7 +12681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 459
+    "team_id": 672363
    },
    "velden": [
     "data",
@@ -12741,7 +12722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 465
+    "team_id": 310
    },
    "velden": [
     "data",
@@ -12782,7 +12763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8614424
+    "match_id": 8584279
    },
    "velden": [
     "data",
@@ -12800,7 +12781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 461
+    "team_id": 289
    },
    "velden": [
     "data",
@@ -12841,7 +12822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 518
+    "team_id": 278
    },
    "velden": [
     "data",
@@ -12882,7 +12863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8544973
+    "match_id": 8584460
    },
    "velden": [
     "data",
@@ -12900,7 +12881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 892
+    "team_id": 5131
    },
    "velden": [
     "data",
@@ -12941,7 +12922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 890
+    "team_id": 1101
    },
    "velden": [
     "data",
@@ -12982,7 +12963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8554464
+    "match_id": 8604040
    },
    "velden": [
     "data",
@@ -13000,7 +12981,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 895
+    "team_id": 4835
    },
    "velden": [
     "data",
@@ -13041,7 +13022,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 891
+    "team_id": 166
    },
    "velden": [
     "data",
@@ -13082,7 +13063,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8554491
+    "match_id": 8574005
    },
    "velden": [
     "data",
@@ -13100,7 +13081,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 6621
+    "team_id": 15804
    },
    "velden": [
     "data",
@@ -13141,7 +13122,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 97
+    "team_id": 177
    },
    "velden": [
     "data",
@@ -13182,7 +13163,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8579534
+    "match_id": 8574395
    },
    "velden": [
     "data",
@@ -13200,7 +13181,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1076
+    "team_id": 5400
    },
    "velden": [
     "data",
@@ -13241,7 +13222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 900
+    "team_id": 13181
    },
    "velden": [
     "data",
@@ -13282,7 +13263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8608903
+    "match_id": 8579531
    },
    "velden": [
     "data",
@@ -13300,7 +13281,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 2567
+    "team_id": 534
    },
    "velden": [
     "data",
@@ -13341,7 +13322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 535
+    "team_id": 525
    },
    "velden": [
     "data",
@@ -13382,7 +13363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8562217
+    "match_id": 8562235
    },
    "velden": [
     "data",
@@ -13400,7 +13381,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 151
+    "team_id": 35
    },
    "velden": [
     "data",
@@ -13441,7 +13422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 92
+    "team_id": 39
    },
    "velden": [
     "data",
@@ -13482,7 +13463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8557788
+    "match_id": 8572434
    },
    "velden": [
     "data",
@@ -13500,7 +13481,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 287
+    "team_id": 121
    },
    "velden": [
     "data",
@@ -13541,7 +13522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 76
+    "team_id": 380
    },
    "velden": [
     "data",
@@ -13582,7 +13563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8570522
+    "match_id": 8547811
    },
    "velden": [
     "data",
@@ -13600,7 +13581,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 46
+    "team_id": 464
    },
    "velden": [
     "data",
@@ -13641,7 +13622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 33
+    "team_id": 74
    },
    "velden": [
     "data",
@@ -13682,7 +13663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8572469
+    "match_id": 8545191
    },
    "velden": [
     "data",
@@ -13700,7 +13681,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 4556
+    "team_id": 286
    },
    "velden": [
     "data",
@@ -13741,7 +13722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 294
+    "team_id": 84
    },
    "velden": [
     "data",
@@ -13782,7 +13763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8584282
+    "match_id": 8570324
    },
    "velden": [
     "data",
@@ -13800,7 +13781,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 4546
+    "team_id": 6257
    },
    "velden": [
     "data",
@@ -13841,7 +13822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 312
+    "team_id": 282
    },
    "velden": [
     "data",
@@ -13882,7 +13863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8584479
+    "match_id": 8584430
    },
    "velden": [
     "data",
@@ -13900,7 +13881,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 1107
+    "team_id": 1028
    },
    "velden": [
     "data",
@@ -13941,7 +13922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 106
+    "team_id": 175
    },
    "velden": [
     "data",
@@ -13982,7 +13963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8603927
+    "match_id": 8574364
    },
    "velden": [
     "data",
@@ -13994,1406 +13975,6 @@
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1527', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 387
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1526', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 371
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1525', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8547815
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1524', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 10708
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1523', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 183
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1522', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8574381
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1521', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 5168
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1520', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 1109
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1519', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8603974
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1518', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 509
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1517', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 517
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1516', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8614403
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1515', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 393
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1514', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 369
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1513', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8550232
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1512', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 79
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1511', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 896
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1510', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8554556
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1509', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 540
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1508', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 558
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1507', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8572836
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1506', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 113
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1505', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 90
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1504', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8544991
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1503', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 2573
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1502', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 669434
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1501', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8562338
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1500', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 529
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1499', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 533
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1498', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8562356
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1497', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 376
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1496', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 373
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1495', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8547816
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1494', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 83
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1493', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 290
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1492', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8570494
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1491', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 296
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1490', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 297
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1489', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8584524
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1488', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 167
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1487', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 4810
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1486', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8574360
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1485', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 221
   }
