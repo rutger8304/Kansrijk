@@ -1,15 +1,15 @@
 {
- "tijd": "2026-12-21T12:51+01:00",
+ "tijd": "2026-12-21T17:54+01:00",
  "datum": "2026-12-21",
  "log": [
   "Competities in je pakket: 48 (734 seizoenen)",
   "Competitiedata: 1039 teams",
-  "Afgerekend: 1 picks",
+  "Afgerekend: 0 picks",
   "10 wedstrijden op 2026-12-21",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 3 vandaag",
-  "Klaar: {'veilig': 0, 'value': 1, 'interessant': 3} {'double': (1.45, 0.6546), 'triple': (1.75, 0.5116)} 9 wedstrijdprofielen"
+  "API-Football: 1 verzoeken deze run, 4 vandaag",
+  "Klaar: {'veilig': 0, 'value': 1, 'interessant': 3} {'double': (1.45, 0.6546), 'triple': (1.75, 0.5116)} 8 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -110,7 +110,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -136,10 +139,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -192,7 +192,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -218,10 +221,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -274,7 +274,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -300,10 +303,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -356,7 +356,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -382,10 +385,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -438,7 +438,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -464,10 +467,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -520,7 +520,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -546,10 +549,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -602,7 +602,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -628,10 +631,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -684,7 +684,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -710,10 +713,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -766,7 +766,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -792,10 +795,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -848,7 +848,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -874,10 +877,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -930,7 +930,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -956,10 +959,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1012,7 +1012,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1038,10 +1041,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1094,7 +1094,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1120,10 +1123,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1176,7 +1176,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1202,10 +1205,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1258,7 +1258,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1284,10 +1287,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1340,7 +1340,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1366,10 +1369,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1422,7 +1422,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1448,10 +1451,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1504,7 +1504,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1530,10 +1533,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1586,7 +1586,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1612,10 +1615,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1668,7 +1668,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1694,10 +1697,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1750,7 +1750,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1776,10 +1779,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1832,7 +1832,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1858,10 +1861,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1914,7 +1914,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -1940,10 +1943,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -1996,7 +1996,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2022,10 +2025,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2078,7 +2078,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2104,10 +2107,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2160,7 +2160,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2186,10 +2189,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2242,7 +2242,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2268,10 +2271,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2324,7 +2324,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2350,10 +2353,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2406,7 +2406,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2432,10 +2435,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2488,7 +2488,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2514,10 +2517,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2570,7 +2570,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2596,10 +2599,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2652,7 +2652,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2678,10 +2681,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2734,7 +2734,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2760,10 +2763,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2816,7 +2816,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2842,10 +2845,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2898,7 +2898,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -2924,10 +2927,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -2980,7 +2980,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3006,10 +3009,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3062,7 +3062,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3088,10 +3091,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3144,7 +3144,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3170,10 +3173,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3226,7 +3226,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3252,10 +3255,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3308,7 +3308,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3334,10 +3337,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3390,7 +3390,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3416,10 +3419,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3472,7 +3472,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3498,10 +3501,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3554,7 +3554,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3580,10 +3583,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3636,7 +3636,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3662,10 +3665,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3718,7 +3718,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3744,10 +3747,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3800,7 +3800,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3826,10 +3829,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3882,7 +3882,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3908,10 +3911,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -3964,7 +3964,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -3990,10 +3993,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4046,7 +4046,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4072,10 +4075,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4128,7 +4128,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4154,10 +4157,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4210,7 +4210,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4236,10 +4239,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4292,7 +4292,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4318,10 +4321,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4374,7 +4374,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4400,10 +4403,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4456,7 +4456,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4482,10 +4485,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4538,7 +4538,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4564,10 +4567,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4620,7 +4620,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4646,10 +4649,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4702,7 +4702,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4728,10 +4731,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4784,7 +4784,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4810,10 +4813,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4866,7 +4866,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4892,10 +4895,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -4948,7 +4948,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -4974,10 +4977,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5030,7 +5030,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5056,10 +5059,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5112,7 +5112,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5138,10 +5141,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5194,7 +5194,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5220,10 +5223,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5276,7 +5276,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5302,10 +5305,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5358,7 +5358,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5384,10 +5387,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5440,7 +5440,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5466,10 +5469,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5522,7 +5522,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5548,10 +5551,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5604,7 +5604,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5630,10 +5633,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5686,7 +5686,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5712,10 +5715,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5768,7 +5768,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5794,10 +5797,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5850,7 +5850,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5876,10 +5879,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -5932,7 +5932,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -5958,10 +5961,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6014,7 +6014,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6040,10 +6043,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6096,7 +6096,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6122,10 +6125,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6178,7 +6178,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6204,10 +6207,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6260,7 +6260,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6286,10 +6289,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6342,7 +6342,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6368,10 +6371,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6424,7 +6424,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6450,10 +6453,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6506,7 +6506,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6532,10 +6535,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6588,7 +6588,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6614,10 +6617,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6670,7 +6670,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6696,10 +6699,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6752,7 +6752,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6778,10 +6781,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6834,7 +6834,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6860,10 +6863,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6916,7 +6916,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -6942,10 +6945,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -6998,7 +6998,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7024,10 +7027,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7080,7 +7080,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7106,10 +7109,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7162,7 +7162,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7188,10 +7191,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7244,7 +7244,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7270,10 +7273,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7326,7 +7326,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7352,10 +7355,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7408,7 +7408,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7434,10 +7437,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7490,7 +7490,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7516,10 +7519,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7572,7 +7572,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7598,10 +7601,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7654,7 +7654,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7680,10 +7683,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7736,7 +7736,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7762,10 +7765,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7818,7 +7818,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7844,10 +7847,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7900,7 +7900,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -7926,10 +7929,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -7982,7 +7982,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -8008,10 +8011,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -8064,7 +8064,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -8090,10 +8093,7 @@
     "o05_potential",
     "o15HT_potential",
     "o15_2H_potential",
-    "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential"
+    "o15_potential"
    ]
   },
   {
@@ -8145,7 +8145,10 @@
     "corners_o95_potential",
     "corners_potential",
     "date_unix",
+    "et_winner_id",
+    "extra_time",
     "freekicks_recorded",
+    "ft_winner_id",
     "game_week",
     "goalTimingDisabled",
     "goal_timings_recorded",
@@ -8172,16 +8175,13 @@
     "o15HT_potential",
     "o15_2H_potential",
     "o15_potential",
-    "o25_potential",
-    "o35_potential",
-    "o45_potential",
-    "odds_1st_half_over05"
+    "o25_potential"
    ]
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5088
+    "team_id": 185
    },
    "velden": [
     "data",
@@ -8222,7 +8222,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5066
+    "team_id": 11088
    },
    "velden": [
     "data",
@@ -8263,7 +8263,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620543
+    "match_id": 8583472
    },
    "velden": [
     "data",
@@ -8276,12 +8276,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1698', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 185
+    "team_id": 5070
    },
    "velden": [
     "data",
@@ -8322,7 +8322,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 11088
+    "team_id": 5067
    },
    "velden": [
     "data",
@@ -8363,7 +8363,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8583472
+    "match_id": 8620643
    },
    "velden": [
     "data",
@@ -8376,12 +8376,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1695', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5070
+    "team_id": 12956
    },
    "velden": [
     "data",
@@ -8422,7 +8422,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5067
+    "team_id": 6633
    },
    "velden": [
     "data",
@@ -8463,7 +8463,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620643
+    "match_id": 8579434
    },
    "velden": [
     "data",
@@ -8476,12 +8476,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1692', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 12956
+    "team_id": 171
    },
    "velden": [
     "data",
@@ -8522,7 +8522,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 6633
+    "team_id": 78
    },
    "velden": [
     "data",
@@ -8563,7 +8563,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8579434
+    "match_id": 8574345
    },
    "velden": [
     "data",
@@ -8576,12 +8576,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1689', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 171
+    "team_id": 4515
    },
    "velden": [
     "data",
@@ -8622,7 +8622,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 78
+    "team_id": 4516
    },
    "velden": [
     "data",
@@ -8663,7 +8663,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8574345
+    "match_id": 8584285
    },
    "velden": [
     "data",
@@ -8676,12 +8676,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1686', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 4515
+    "team_id": 152
    },
    "velden": [
     "data",
@@ -8722,7 +8722,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 4516
+    "team_id": 158
    },
    "velden": [
     "data",
@@ -8763,7 +8763,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8584285
+    "match_id": 8557789
    },
    "velden": [
     "data",
@@ -8776,12 +8776,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1683', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 152
+    "team_id": 285
    },
    "velden": [
     "data",
@@ -8822,7 +8822,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 158
+    "team_id": 284
    },
    "velden": [
     "data",
@@ -8863,7 +8863,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8557789
+    "match_id": 8570412
    },
    "velden": [
     "data",
@@ -8876,12 +8876,12 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1680', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   },
   {
    "pad": "lastx",
    "params": {
-    "team_id": 285
+    "team_id": 1033
    },
    "velden": [
     "data",
@@ -8922,7 +8922,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 284
+    "team_id": 82
    },
    "velden": [
     "data",
@@ -8963,7 +8963,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8570412
+    "match_id": 8574291
    },
    "velden": [
     "data",
@@ -8976,107 +8976,7 @@
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
    "metadata": "{'request_limit': '1800', 'request_remaining': '1677', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 1033
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1676', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 82
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1675', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
-    "match_id": 8574291
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1674', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 221
+   "aantal": 230
   }
  ]
 }
