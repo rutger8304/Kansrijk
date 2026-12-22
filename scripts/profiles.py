@@ -128,6 +128,9 @@ def summary(games, tid, names=None):
             c["s" + k] += f > lim     # team zelf scoorde meer dan
             c["c" + k] += a > lim     # team kreeg meer dan
         c["btts"] += f > 0 and a > 0
+        c["wbtts"] += f > a and a > 0          # gewonnen én beide teams scoorden
+        c["lbtts"] += a > f and f > 0          # verloren én beide teams scoorden
+        c["o25btts"] += f > 0 and a > 0 and tot > 2
         c["cs"] += a == 0
         c["fts"] += f == 0
         if g["hth"] is not None and g["hta"] is not None:
@@ -163,6 +166,8 @@ def summary(games, tid, names=None):
         "gs": round(gs / n, 2), "gc": round(gc / n, 2), "tot": round((gs + gc) / n, 2),
         "ppg": round((3 * w + d) / n, 2), "win": _pct(w, n),
         "btts": _pct(c["btts"], n), "cs": _pct(c["cs"], n), "fts": _pct(c["fts"], n),
+        "wbtts": _pct(c["wbtts"], n), "lbtts": _pct(c["lbtts"], n), "o25btts": _pct(c["o25btts"], n),
+        "verlies": _pct(l, n),
         "reeks": seq[::-1],      # oud -> nieuw
         "laatste": lijst[:10],   # nieuw -> oud
     }

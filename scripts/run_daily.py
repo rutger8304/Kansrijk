@@ -94,7 +94,13 @@ def score_match(a, cfg):
     implied = model.market_implied(a["odds"])
     hv = (a["home"].get("kaart") or {}).get("venue")
     av = (a["away"].get("kaart") or {}).get("venue")
-    stats = model.stat_probs(hv, av, a["h2h"], cfg["eisen"]["gewenst_h2h"])
+    m = a["m"]
+    potentials = {}
+    for pk in ("btts", "o15", "o25", "o35"):
+        v = fnum(first(m, f"{pk}_potential"))
+        if v is not None and 0 < v <= 100:
+            potentials[pk] = v / 100
+    stats = model.stat_probs(hv, av, a["h2h"], cfg["eisen"]["gewenst_h2h"], potentials)
     p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"], stats, cfg["model"].get("gewicht_statistiek", 0))
     a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
              timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
@@ -141,6 +147,8 @@ def select(candidates, cfg, locked=None):
 
         def ok(c, min_value):
             if c["match_id"] in used:
+                return False
+            if L.get("alleen_markten") and c["markt"] not in L["alleen_markten"]:
                 return False
             if c["odd"] < L["min_odd"] or (L.get("max_odd") and c["odd"] > L["max_odd"]):
                 return False
@@ -387,7 +395,13 @@ def main():
             cache = {"datum": datum, "verbruikt": 0, "wedstrijden": {}}
         budget = cfg["api_football"].get("max_verzoeken_per_dag", 95)
         todo = [a for a in analysed if not a.get("gestart")]
-        top = sorted(todo, key=lambda a: max([p["kans"] for p in a["picks"]] + [0]), reverse=True)
+        def prioriteit(a):  # kansrijk voor een veilige markt óf voor winst/BTTS-specials
+            veilig = max([p["kans"] for p in a["picks"]] + [0])
+            pp = a.get("p") or {}
+            special = max(pp.get("btts_thuiswin", 0), pp.get("btts_uitwin", 0), pp.get("over25_btts", 0) * 0.8,
+                          pp.get("1", 0) * 0.7, pp.get("2", 0) * 0.7)
+            return max(veilig, special * 1.6)
+        top = sorted(todo, key=prioriteit, reverse=True)
         for a in top[: cfg["api_football"]["max_wedstrijden"]]:
             key = str(a["m"]["id"])
             hit = cache["wedstrijden"].get(key)

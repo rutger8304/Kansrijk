@@ -175,7 +175,7 @@ def market_implied(odds):
 UITSLAG = {"1", "X", "2", "1X", "X2", "12"}
 
 
-def stat_probs(hv, av, h2h=None, min_h2h=5):
+def stat_probs(hv, av, h2h=None, min_h2h=5, potentials=None):
     """Kansen uit de echte frequenties: thuisploeg in thuiswedstrijden, uitploeg in uitwedstrijden (laatste 10),
     aangevuld met de onderlinge duels als dat er minstens min_h2h zijn (telt dan voor een derde mee)."""
     if not hv or not av:
@@ -203,6 +203,23 @@ def stat_probs(hv, av, h2h=None, min_h2h=5):
     v = mix(avg(hv.get("btts"), av.get("btts")), "btts")
     if v is not None:
         out["btts"], out["btts_nee"] = v, 1 - v
+    # combimarkten: hoe vaak won het team mét BTTS, en hoe vaak verloor de tegenstander mét BTTS
+    v = avg(hv.get("wbtts"), av.get("lbtts"))
+    if v is not None:
+        out["btts_thuiswin"] = v
+    v = avg(av.get("wbtts"), hv.get("lbtts"))
+    if v is not None:
+        out["btts_uitwin"] = v
+    v = avg(hv.get("o25btts"), av.get("o25btts"))
+    if v is not None:
+        out["over25_btts"] = v
+    # FootyStats' eigen kanspercentages ("potentials") tellen voor een derde mee waar ze er zijn
+    for key, pk in (("btts", "btts"), ("over15", "o15"), ("over25", "o25"), ("over35", "o35")):
+        pv = (potentials or {}).get(pk)
+        if pv is not None and key in out:
+            out[key] = (2 * out[key] + pv) / 3
+            other = {"btts": "btts_nee", "over15": "under15", "over25": "under25", "over35": "under35"}[key]
+            out[other] = 1 - out[key]
     # teamgoals: wat het team zelf maakt en wat de tegenstander weggeeft
     for team, opp, side in ((hv, av, "thuis"), (av, hv, "uit")):
         for n in ("15", "25"):

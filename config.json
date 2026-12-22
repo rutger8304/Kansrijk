@@ -20,6 +20,22 @@
       "min_kans": 0.55,
       "min_value": 0.0
     },
+    "specials": {
+      "titel": "Specials: winst & BTTS",
+      "aantal": 5,
+      "min_odd": 1.7,
+      "max_odd": 5.0,
+      "sorteer_op": "mix",
+      "min_kans": 0.4,
+      "min_value": 0.0,
+      "alleen_markten": [
+        "1",
+        "2",
+        "over25_btts",
+        "btts_thuiswin",
+        "btts_uitwin"
+      ]
+    },
     "interessant": {
       "titel": "Interessant vandaag",
       "aantal": 10,
@@ -71,7 +87,7 @@
   ],
   "api_football": {
     "gebruiken": true,
-    "max_wedstrijden": 30,
+    "max_wedstrijden": 40,
     "bookmaker_id": 8,
     "max_verzoeken_per_dag": 95
   },

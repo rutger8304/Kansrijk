@@ -4,6 +4,7 @@ Een webapp voor je telefoon. Elke ochtend krijg je:
 
 - **Top 10**: de 10 meest waarschijnlijke picks met een odd van 1.50 of hoger
 - **Top 5**: de 5 picks met de meeste value bij een odd van 1.90 of hoger
+- **Specials**: tot 5 picks voor teamwinst, winst + BTTS en over 2.5 + BTTS (kans 40%+, odd 1.70+, geen negatieve value)
 - **Combi**: de double en triple van de dag, 2 of 3 wedstrijden gecombineerd waarvan elk onderdeel minimaal 75% kans heeft (totaalodd minimaal 1.40 / 1.70)
 - **Interessant vandaag**: tot 10 wedstrijden met minimaal 50% kans en odd 1.30+ die net niet aan de strengere eisen voldoen
 - **Wedstrijden**: alle geanalyseerde wedstrijden per competitie, met kans op een goal per helft, O2.5 en BTTS
