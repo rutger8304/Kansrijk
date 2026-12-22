@@ -16,6 +16,7 @@
   "winst": 0,
   "roi": null
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-14",
@@ -42,6 +43,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7972
+    },
     {
      "naam": "Over 1.5",
      "odd": 1.11,

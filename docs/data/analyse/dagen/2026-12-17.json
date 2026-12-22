@@ -16,6 +16,7 @@
   "winst": 1.15,
   "roi": 0.575
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-17",
@@ -46,6 +47,16 @@
      "naam": "Over 1.5",
      "odd": 1.16,
      "kans": 0.8785
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.6782
+    },
+    {
+     "naam": "Hearts over 1.5 goals",
+     "odd": null,
+     "kans": 0.6025
     },
     {
      "naam": "Uitwinst",
@@ -90,6 +101,11 @@
    ],
    "uitgekomen": [
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.8413
+    },
+    {
      "naam": "Over 1.5",
      "odd": 1.05,
      "kans": 0.83
@@ -103,6 +119,11 @@
      "naam": "Over 2.5 goals",
      "odd": 1.31,
      "kans": 0.6314
+    },
+    {
+     "naam": "Atalanta over 1.5 goals",
+     "odd": null,
+     "kans": 0.5255
     }
    ],
    "signalen": [
@@ -159,9 +180,24 @@
      "kans": 0.8549
     },
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7789
+    },
+    {
      "naam": "Over 2.5 goals",
      "odd": 1.15,
      "kans": 0.6636
+    },
+    {
+     "naam": "Monaco over 1.5 goals",
+     "odd": null,
+     "kans": 0.5489
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": null,
+     "kans": 0.4584
     }
    ],
    "signalen": [
@@ -205,6 +241,16 @@
    ],
    "uitgekomen": [
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7647
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.4556
+    },
+    {
      "naam": "Gelijkspel",
      "odd": 4.6,
      "kans": 0.2204
@@ -246,6 +292,16 @@
      "naam": "Over 1.5",
      "odd": 1.13,
      "kans": 0.852
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.6527
+    },
+    {
+     "naam": "Lugano over 1.5 goals",
+     "odd": null,
+     "kans": 0.5599
     },
     {
      "naam": "Thuiswinst",
@@ -293,6 +349,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.8754
+    },
     {
      "naam": "Thuiswinst",
      "odd": 1.06,
@@ -343,6 +404,16 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.7475
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.4842
+    },
     {
      "naam": "Gelijkspel",
      "odd": 4.4,

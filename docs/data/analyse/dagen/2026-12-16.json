@@ -16,6 +16,7 @@
   "winst": -0.51,
   "roi": -0.255
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-16",
@@ -168,6 +169,11 @@
    ],
    "uitgekomen": [
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.6227
+    },
+    {
      "naam": "Thuiswinst",
      "odd": 2.5,
      "kans": 0.3565
@@ -233,6 +239,11 @@
      "naam": "Over 2.5 goals",
      "odd": 1.7,
      "kans": 0.5381
+    },
+    {
+     "naam": "Al Shabab over 1.5 goals",
+     "odd": 1.83,
+     "kans": 0.4831
     }
    ],
    "signalen": [
@@ -287,6 +298,11 @@
      "naam": "Uitwinst",
      "odd": 1.4,
      "kans": 0.5531
+    },
+    {
+     "naam": "AEK Athens over 1.5 goals",
+     "odd": 1.53,
+     "kans": 0.4984
     }
    ],
    "signalen": [

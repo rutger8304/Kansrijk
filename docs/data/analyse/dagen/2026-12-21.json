@@ -16,6 +16,7 @@
   "winst": 1.2,
   "roi": 0.6
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-21",
@@ -46,6 +47,16 @@
      "naam": "Over 1.5",
      "odd": 1.16,
      "kans": 0.8167
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.5603
+    },
+    {
+     "naam": "Aston Villa over 1.5 goals",
+     "odd": null,
+     "kans": 0.4714
     },
     {
      "naam": "Uitwinst",

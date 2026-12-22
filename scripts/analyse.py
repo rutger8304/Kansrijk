@@ -110,14 +110,14 @@ def uitgekomen(w, hg, ag, x):
     """Toegestane markten met odd die wél uitkwamen, gesorteerd op kans vooraf."""
     res = []
     for m in (w or {}).get("markten", []):
-        if not m.get("odd") or m["key"] not in TOEGESTAAN or m["key"] == x["markt"]:
+        if m["key"] not in TOEGESTAAN or m["key"] == x["markt"] or m["key"] == "over05":
             continue
         try:
             if won(m["key"], hg, ag):
                 res.append({"naam": m["naam"], "odd": m["odd"], "kans": m["kans"]})
         except KeyError:
             pass
-    return sorted(res, key=lambda m: -m["kans"])[:4]
+    return sorted(res, key=lambda m: -m["kans"])[:5]
 
 
 def signalen(w):
@@ -136,6 +136,67 @@ def signalen(w):
     if f:
         s.append(f"Odd favoriet: {f:.2f}")
     return s
+
+
+# ---------------------------------------------------------------- kansenscan over alle wedstrijden
+MNAAM = {"1": "Thuiswinst", "X": "Gelijkspel", "2": "Uitwinst", "1X": "Dubbele kans 1X", "X2": "Dubbele kans X2",
+         "12": "Dubbele kans 12", "over05": "Over 0.5", "over15": "Over 1.5", "over25": "Over 2.5", "over35": "Over 3.5",
+         "under15": "Under 1.5", "under25": "Under 2.5", "under35": "Under 3.5", "btts": "BTTS", "btts_nee": "BTTS nee",
+         "over25_btts": "Over 2.5 + BTTS", "thuis_over15": "Thuisploeg over 1.5", "thuis_over25": "Thuisploeg over 2.5",
+         "uit_over15": "Uitploeg over 1.5", "uit_over25": "Uitploeg over 2.5", "btts_thuiswin": "BTTS + thuiswinst",
+         "btts_uitwin": "BTTS + uitwinst"}
+BANDEN = [(0.8, "80%+"), (0.7, "70-80%"), (0.6, "60-70%"), (0.5, "50-60%"), (0.4, "40-50%"), (0.3, "30-40%"), (0.0, "<30%")]
+
+
+def band_van(k):
+    return next(n for lim, n in BANDEN if k >= lim)
+
+
+def kansenscan(picked):
+    """Meet elke markt over alle wedstrijden: hoe vaak raak tegenover de modelkans, en rendement tegen de echte odds."""
+    cel = defaultdict(lambda: {"n": 0, "raak": 0, "kans": 0.0, "n_odds": 0, "winst": 0.0, "raak_odds": 0, "impl": 0.0})
+    gemist = defaultdict(list)
+    for f in sorted((DATA / "markten").glob("*.json")):
+        datum = f.stem
+        for mid, e in json.loads(f.read_text()).items():
+            sc = score_tuple(e.get("s"))
+            if not sc:
+                continue
+            for key, (kans, odd) in e["m"].items():
+                if key not in MNAAM or kans is None:
+                    continue
+                try:
+                    ok = won(key, *sc)
+                except KeyError:
+                    continue
+                c = cel[(key, band_van(kans))]
+                c["n"] += 1
+                c["raak"] += ok
+                c["kans"] += kans
+                if odd:
+                    c["n_odds"] += 1
+                    c["raak_odds"] += ok
+                    c["winst"] += (odd - 1) if ok else -1
+                    c["impl"] += 1 / odd
+                if ok and key in TOEGESTAAN and key != "over05" and kans >= 0.55 and (datum, mid) not in picked:
+                    gemist[datum].append({"wedstrijd": f"{e['t']} – {e['u']}", "competitie": e["c"], "markt": MNAAM[key],
+                                          "kans": round(kans, 3), "odd": odd, "score": e["s"]})
+    rijen = []
+    for (key, band), c in cel.items():
+        if c["n"] < 5:
+            continue
+        r = {"markt": MNAAM[key], "key": key, "band": band, "n": c["n"], "raak": round(c["raak"] / c["n"], 3),
+             "verwacht": round(c["kans"] / c["n"], 3), "n_odds": c["n_odds"],
+             "roi": round(c["winst"] / c["n_odds"], 3) if c["n_odds"] else None,
+             "bookmaker": round(c["impl"] / c["n_odds"] / 1.05, 3) if c["n_odds"] else None}
+        r["verschil"] = round(r["raak"] - r["verwacht"], 3)
+        r["kans_signaal"] = bool(r["n"] >= 15 and (r["verschil"] >= 0.08 or (r["roi"] is not None and r["n_odds"] >= 15 and r["roi"] >= 0.08)))
+        rijen.append(r)
+    rijen.sort(key=lambda r: (-int(r["kans_signaal"]), -(r["roi"] if r["roi"] is not None else r["verschil"]), -r["n"]))
+    for d in gemist:
+        gemist[d] = sorted(gemist[d], key=lambda m: -m["kans"])[:10]
+    n_wed = sum(1 for f in (DATA / "markten").glob("*.json") for e in json.loads(f.read_text()).values() if e.get("s"))
+    return {"wedstrijden": n_wed, "rijen": rijen}, gemist
 
 
 # ---------------------------------------------------------------- hoofdprogramma
@@ -217,6 +278,10 @@ def main():
         "per_competitie": groep(lambda p: p.get("competitie") or "?"),
         "redenen": dict(sorted(tags.items(), key=lambda kv: -kv[1]["fout"])),
     }
+    picked = {(x["datum"], str(x["match_id"])) for x in history if not x.get("combi")}
+    picked |= {(x["datum"], str(b["match_id"])) for x in history if x.get("combi") for b in x.get("benen", [])}
+    scan, gemist = kansenscan(picked)
+    totaal["kansenscan"] = scan
     oud = json.loads((OUT / "totaal.json").read_text()) if (OUT / "totaal.json").exists() else {}
     totaal["lessen"] = oud.get("lessen", [])  # door Claude bijgehouden
     (OUT / "totaal.json").write_text(json.dumps(totaal, ensure_ascii=False, indent=1))
@@ -226,6 +291,7 @@ def main():
         oud = json.loads(p.read_text()) if p.exists() else {}
         s = [x for x in picks if not x.get("combi")]
         dag = {"datum": datum, "samenvatting": stats(s), "combis": stats([x for x in picks if x.get("combi")]),
+               "gemist": gemist.get(datum, []),
                "picks": sorted(picks, key=lambda x: (x.get("uitslag") != "verloren", x.get("aftrap") or "")),
                "verhaal": oud.get("verhaal"), "lessen": oud.get("lessen", [])}
         p.write_text(json.dumps(dag, ensure_ascii=False, indent=1))

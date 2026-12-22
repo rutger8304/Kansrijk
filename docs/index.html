@@ -115,6 +115,8 @@ main{max-width:720px;margin:0 auto;padding:16px 14px calc(env(safe-area-inset-bo
 .leg em{display:block;font-style:normal;font-weight:700;font-size:13px;margin-top:2px}
 .lo{background:var(--soft);border-radius:8px;padding:8px 10px;font-weight:800}
 .lb{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 10px;font-size:13px;font-weight:600;min-height:40px}
+.upg{border:1px dashed #d9c48f;background:#fffaf0;border-radius:12px;padding:9px 12px;margin:-2px 0 10px}
+.upg span{display:block;font-size:11px;color:var(--gold-d);font-weight:700;text-transform:none}.upg b{display:block;font-size:14px}.upg small{color:var(--muted);font-size:12px}
 .empty{text-align:center;color:var(--muted);padding:40px 12px}
 </style>
 <main id="main"><div class="empty">Laden…</div></main>
@@ -307,6 +309,7 @@ function pickCard(p, i, key) {
     <div class="vs">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
     <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
     <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans ${pct(p.kans, 1)} · fair ${(1 / p.kans).toFixed(2)} · value <span class="${p.value >= 0 ? "pos" : "neg"}">${sgn(p.value)}</span></small></div><div class="odd">${p.odd.toFixed(2)}</div></div>
+    ${p.upgrade ? `<div class="upg"><span>Hogere odd, lagere kans</span><b>${esc(p.upgrade.naam)}</b><small>Kans ${pct(p.upgrade.kans)} · ${p.upgrade.odd ? `odd ${p.upgrade.odd.toFixed(2)} · value <span class="${p.upgrade.value >= 0 ? "pos" : "neg"}">${sgn(p.upgrade.value)}</span>` : `fair odd ${p.upgrade.fair.toFixed(2)} (geen odds beschikbaar)`}</small></div>` : ""}
     <div>${p.h2h_ok ? `<span class="pill p-grey">H2H ${p.h2h_aantal}</span>` : `<span class="pill p-gold">H2H ${p.h2h_aantal} (&lt;5)</span>`}${
       p.blessures ? (n => `<span class="pill ${n ? "p-gold" : "p-grey"}">${n ? n + " afwezig" : "geen blessures"}</span>`)((p.blessures.thuis?.length || 0) + (p.blessures.uit?.length || 0)) : ""}${
       p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
@@ -578,7 +581,7 @@ function anPick(p) {
     <div class="vs" style="font-size:21px">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
     <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans vooraf ${pct(p.kans)} · value ${sgn(p.value)}${p.verwacht ? ` · verwacht ${p.verwacht[0]}–${p.verwacht[1]}` : ""}</small></div><div class="odd">${Number(p.odd).toFixed(2)}</div></div>
     ${red.length ? `<div class="sub">${fout ? "Waarom het waarschijnlijk misging" : "Kanttekeningen"}</div><ul class="ul">${red.map(r => `<li>${esc(r[1])}</li>`).join("")}</ul>` : ""}
-    ${fout && p.uitgekomen?.length ? `<div class="sub" style="margin-top:10px">Wat wel uitkwam</div><div>${p.uitgekomen.map(m => `<span class="pill p-green">${esc(m.naam)} @${Number(m.odd).toFixed(2)} · ${pct(m.kans)}</span>`).join("")}</div>` : ""}
+    ${fout && p.uitgekomen?.length ? `<div class="sub" style="margin-top:10px">Wat wel uitkwam</div><div>${p.uitgekomen.map(m => `<span class="pill p-green">${esc(m.naam)} ${m.odd ? "@" + Number(m.odd).toFixed(2) : "(geen odd)"} · ${pct(m.kans)}</span>`).join("")}</div>` : ""}
     ${p.signalen?.length ? `<details><summary class="muted">Signalen vooraf</summary><ul class="ul">${p.signalen.map(s => `<li>${esc(s)}</li>`).join("")}</ul></details>` : ""}
   </div>`;
 }
@@ -609,6 +612,16 @@ function viewAnalyse() {
   h += `<div class="ds"><b>${dag(ADAG + "T12:00:00")}</b><span class="pos">✓ ${S.goed ?? 0}</span><span class="neg">✗ ${(S.n ?? 0) - (S.goed ?? 0)}</span><span class="${S.winst >= 0 ? "pos" : "neg"}">${S.winst >= 0 ? "+" : ""}${(S.winst ?? 0).toFixed(2)} u</span></div>`;
   const picks = D?.picks || [];
   h += picks.filter(p => !p.combi).map(anPick).join("") + picks.filter(p => p.combi).map(anCombi).join("");
+  if (D?.gemist?.length) h += `<div class="card"><h3 class="ct">Gemiste kansen</h3><div class="muted" style="margin-bottom:8px">Markten die uitkwamen bij wedstrijden zonder pick, terwijl het model vooraf al 55%+ kans gaf.</div>
+    ${D.gemist.map(g => `<div class="res"><div>${esc(g.wedstrijd)} <span style="color:var(--muted)">(${esc(g.score)})</span><small>${esc(g.markt)} · kans ${pct(g.kans)} · ${g.odd ? "odd " + Number(g.odd).toFixed(2) : "geen odd"} · ${esc(g.competitie)}</small></div><span class="rd w">✓</span></div>`).join("")}</div>`;
+  const KS = T.kansenscan;
+  if (KS?.rijen?.length) {
+    const sig = KS.rijen.filter(r => r.kans_signaal);
+    h += `<div class="card tblc"><div style="padding:14px 14px 6px"><h3 class="ct" style="margin:0">Kansenscan</h3><div class="muted">Alle markten van ${KS.wedstrijden} afgelopen wedstrijden: hoe vaak raak tegenover de modelkans, en het rendement tegen de echte odds. ★ = vaker raak of winstgevender dan verwacht (minimaal 15 wedstrijden).</div></div>
+      <table class="ft"><thead><tr><th>Markt · kans</th><th>Aantal</th><th>Raak</th><th>Verw.</th><th>ROI</th></tr></thead><tbody>
+      ${(sig.length ? sig : []).concat(KS.rijen.filter(r => !r.kans_signaal && r.n >= 15).slice(0, 12)).map(r => `<tr><td>${r.kans_signaal ? "★ " : ""}${esc(r.markt)} · ${esc(r.band)}</td><td>${r.n}</td><td>${pct(r.raak)}</td><td>${pct(r.verwacht)}</td><td class="${r.roi > 0 ? "pos" : r.roi < 0 ? "neg" : ""}">${r.roi == null ? "—" : sgn(r.roi, 0)}</td></tr>`).join("")}
+      </tbody></table></div>`;
+  }
   h += `<h3 class="ct" style="margin:22px 2px 8px">Totaal tot nu toe</h3>
     <div class="card"><div class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0">
       <div><span>Losse picks</span><b>${L.goed}/${L.n}</b></div><div><span>Raak vs verwacht</span><b>${pct(L.raak)} / ${pct(L.verwacht)}</b></div>

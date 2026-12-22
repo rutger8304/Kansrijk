@@ -16,6 +16,7 @@
   "winst": 1.12,
   "roi": 0.56
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-20",
@@ -42,6 +43,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.717
+    },
     {
      "naam": "Thuiswinst",
      "odd": 2.02,
@@ -90,6 +96,11 @@
    ],
    "uitgekomen": [
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7222
+    },
+    {
      "naam": "Thuiswinst",
      "odd": 1.77,
      "kans": 0.4556
@@ -129,6 +140,16 @@
    ],
    "uitgekomen": [
     {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.7373
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.5195
+    },
+    {
      "naam": "Gelijkspel",
      "odd": 3.5,
      "kans": 0.2569
@@ -167,6 +188,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.69
+    },
     {
      "naam": "Thuiswinst",
      "odd": 2.3,

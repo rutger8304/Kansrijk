@@ -16,6 +16,7 @@
   "winst": 1.16,
   "roi": 0.58
  },
+ "gemist": [],
  "picks": [
   {
    "datum": "2026-12-18",
@@ -46,6 +47,16 @@
      "naam": "Over 1.5",
      "odd": 1.25,
      "kans": 0.767
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.6828
+    },
+    {
+     "naam": "Al Taawon over 1.5 goals",
+     "odd": null,
+     "kans": 0.441
     },
     {
      "naam": "Thuiswinst",
@@ -92,6 +103,16 @@
      "kans": 0.8449
     },
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7475
+    },
+    {
+     "naam": "Telstar over 1.5 goals",
+     "odd": null,
+     "kans": 0.594
+    },
+    {
      "naam": "Thuiswinst",
      "odd": 1.65,
      "kans": 0.5222
@@ -130,6 +151,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.657
+    },
     {
      "naam": "Thuiswinst",
      "odd": 2.2,
@@ -175,9 +201,19 @@
      "kans": 0.8034
     },
     {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.792
+    },
+    {
      "naam": "Thuiswinst",
      "odd": 1.51,
      "kans": 0.5788
+    },
+    {
+     "naam": "NAC Breda over 1.5 goals",
+     "odd": null,
+     "kans": 0.5684
     }
    ],
    "signalen": [
@@ -213,6 +249,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.6823
+    },
     {
      "naam": "Thuiswinst",
      "odd": 2.18,
@@ -264,6 +305,11 @@
     ]
    ],
    "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7113
+    },
     {
      "naam": "Thuiswinst",
      "odd": 3.46,

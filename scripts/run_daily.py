@@ -225,6 +225,32 @@ def make_combis(candidates, cfg, datum, prev=None, now_iso=""):
     return out
 
 
+def bewaar_markten(datum, wedstrijden, gestart, uitslagen):
+    mdir = DATA / "markten"
+    mdir.mkdir(parents=True, exist_ok=True)
+    path = mdir / f"{datum}.json"
+    store = json.loads(path.read_text()) if path.exists() else {}
+    for w in wedstrijden:
+        key = str(w["id"])
+        if w["id"] in gestart and key in store:
+            continue  # al begonnen: de waarden van vóór de aftrap houden
+        store[key] = {"c": w["competitie"], "t": w["thuis"]["naam"], "u": w["uit"]["naam"], "a": w["aftrap"],
+                      "v": w["verwacht"], "s": (store.get(key) or {}).get("s"),
+                      "m": {m["key"]: [m["kans"], m["odd"]] for m in w["markten"]}}
+    path.write_text(json.dumps(store, ensure_ascii=False, separators=(",", ":")))
+    # uitslagen invullen voor de afgelopen 14 dagen
+    for f in sorted(mdir.glob("*.json"))[-14:]:
+        d = json.loads(f.read_text())
+        changed = False
+        for key, e in d.items():
+            if e.get("s") is None and int(key) in uitslagen:
+                hg, ag = uitslagen[int(key)]
+                e["s"] = f"{hg}-{ag}"
+                changed = True
+        if changed:
+            f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+
+
 def team_card(t):
     k = t.get("kaart") or {}
     return {"naam": t["naam"], "positie": k.get("positie"), "van": k.get("van"), "punten": k.get("punten"), "doelsaldo": k.get("doelsaldo"),
@@ -437,6 +463,20 @@ def main():
 
     # 4. kandidaten en selectie
     candidates = []
+    UPGRADE = {"over15": ["over25", "over25_btts"], "over25": ["over25_btts"], "btts": ["over25_btts"],
+               "1": ["btts_thuiswin"], "2": ["btts_uitwin"], "1X": ["1"], "X2": ["2"],
+               "thuis_over15": ["thuis_over25"], "uit_over15": ["uit_over25"]}
+
+    def upgrade(a, k):
+        """Verwante markt met een hogere odd (bijv. over 2.5 → over 2.5 + BTTS)."""
+        for u in UPGRADE.get(k, []):
+            kans = (a.get("p") or {}).get(u)
+            if kans and kans >= 0.35:
+                odd = a["odds"].get(u)
+                return {"markt": u, "naam": naam(u, a), "kans": round(kans, 4), "fair": round(1 / kans, 2),
+                        "odd": round(odd, 2) if odd else None, "value": round(kans * odd - 1, 4) if odd else None}
+        return None
+
     for a in analysed:
         if a.get("gestart"):
             continue
@@ -448,6 +488,7 @@ def main():
                 competitie=leagues.get(a["sid"], "Competitie"),
                 aftrap=dt.datetime.fromtimestamp(ko, tz).isoformat() if ko else None,
                 verwacht=a["lam"], h2h_aantal=len(a["h2h"]), blessures=a["injuries"], url=match_url(m),
+                upgrade=upgrade(a, p["markt"]),
                 vorm=[(a["home"].get("kaart") or {}).get("vorm", [])[-5:], (a["away"].get("kaart") or {}).get("vorm", [])[-5:]],
             ))
     # picks van een eerdere run vandaag waarvan de wedstrijd al begonnen is, blijven staan
@@ -509,6 +550,12 @@ def main():
         if w["id"] in met_pick and not any(p.get("gestart") for L in lijsten.values() for p in L["picks"] if p["match_id"] == w["id"]):
             adir.mkdir(parents=True, exist_ok=True)
             (adir / f"{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, separators=(",", ":")))
+
+    # alle markten van alle wedstrijden bewaren (kans + odd vóór de aftrap) voor de kansenscan in de analyse
+    try:
+        bewaar_markten(datum, wedstrijden, {a["m"]["id"] for a in analysed if a.get("gestart")}, uitslagen)
+    except Exception as e:
+        log("Markten bewaren mislukt:", e)
 
     # 5. geschiedenis
     now_iso = now.isoformat()
