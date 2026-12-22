@@ -1,0 +1,543 @@
+{
+ "datum": "2026-12-16",
+ "samenvatting": {
+  "n": 7,
+  "goed": 3,
+  "raak": 0.429,
+  "verwacht": 0.598,
+  "winst": -1.97,
+  "roi": -0.281
+ },
+ "combis": {
+  "n": 2,
+  "goed": 1,
+  "raak": 0.5,
+  "verwacht": 0.572,
+  "winst": -0.51,
+  "roi": -0.255
+ },
+ "picks": [
+  {
+   "datum": "2026-12-16",
+   "lijst": "triple",
+   "odd": 1.8,
+   "kans": 0.5051,
+   "uitslag": "verloren",
+   "score": "1-2 · 0-3 · 1-0",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-16",
+     "lijst": "triple",
+     "thuis": "Al Fateh",
+     "uit": "Al Kholood",
+     "competitie": "Saudi Arabia Professional League",
+     "aftrap": "2026-12-16T15:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.807,
+     "value": -0.0316,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.64,
+      1.76
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 4 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.64 – 1.76",
+      "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
+      "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
+      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+      "Odd favoriet: 2.38"
+     ]
+    },
+    {
+     "datum": "2026-12-16",
+     "lijst": "triple",
+     "thuis": "Atromitos",
+     "uit": "AEK Athens",
+     "competitie": "Greece Super League",
+     "aftrap": "2026-12-16T18:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.24,
+     "kans": 0.7914,
+     "value": -0.0187,
+     "uitslag": "gewonnen",
+     "score": "0-3",
+     "verwacht": [
+      1.32,
+      1.67
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.32 – 1.67",
+      "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
+      "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
+      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+      "Odd favoriet: 1.40"
+     ]
+    },
+    {
+     "datum": "2026-12-16",
+     "lijst": "triple",
+     "thuis": "Jagiellonia Białystok",
+     "uit": "Pogoń Szczecin",
+     "competitie": "Poland Ekstraklasa",
+     "aftrap": "2026-12-16T20:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.7908,
+     "value": -0.0432,
+     "uitslag": "verloren",
+     "score": "1-0",
+     "verwacht": [
+      1.58,
+      1.32
+     ],
+     "redenen": [
+      [
+       "pech",
+       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans 1X",
+       "odd": 1.33,
+       "kans": 0.709
+      },
+      {
+       "naam": "Thuiswinst",
+       "odd": 2.05,
+       "kans": 0.4433
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.58 – 1.32",
+      "Jagiellonia Białystok thuis: 1.7 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
+      "Pogoń Szczecin uit: 1.3 voor / 1.1 tegen, O2.5 50%, BTTS 40%",
+      "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80%",
+      "Odd favoriet: 2.05"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Kashima Antlers",
+   "uit": "Machida Zelvia",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-16T11:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7465,
+   "value": -0.0295,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.31,
+    1.52
+   ],
+   "redenen": [
+    [
+     "sterke_defensie",
+     "Machida Zelvia kreeg uit maar 0.5 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.5,
+     "kans": 0.3565
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.31 – 1.52",
+    "Kashima Antlers thuis: 1.9 voor / 1.1 tegen, O2.5 50%, BTTS 70%",
+    "Machida Zelvia uit: 2.1 voor / 0.5 tegen, O2.5 50%, BTTS 40%",
+    "H2H 9: 4W 1G 4V, 2.78 goals p/w, O2.5 56%, BTTS 44%",
+    "Odd favoriet: 2.50"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Al Shabab",
+   "uit": "Neom SC",
+   "competitie": "Saudi Arabia Professional League",
+   "aftrap": "2026-12-16T15:45:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.8,
+   "kans": 0.5366,
+   "value": -0.0342,
+   "uitslag": "verloren",
+   "score": "4-2",
+   "verwacht": [
+    1.6,
+    1.25
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (54%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 2 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (6 goals) week sterk af van de verwachting (2.9)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.7724
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.3,
+     "kans": 0.7208
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.57,
+     "kans": 0.5623
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.7,
+     "kans": 0.5381
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.6 – 1.25",
+    "Al Shabab thuis: 2.1 voor / 1.7 tegen, O2.5 70%, BTTS 60%",
+    "Neom SC uit: 1.0 voor / 1.1 tegen, O2.5 30%, BTTS 40%",
+    "H2H 2: 1W 0G 1V, 4.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Odd favoriet: 2.06"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Atromitos",
+   "uit": "AEK Athens",
+   "competitie": "Greece Super League",
+   "aftrap": "2026-12-16T18:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.73,
+   "kans": 0.5633,
+   "value": -0.0254,
+   "uitslag": "verloren",
+   "score": "0-3",
+   "verwacht": [
+    1.32,
+    1.67
+   ],
+   "redenen": [
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.40)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.12,
+     "kans": 0.815
+    },
+    {
+     "naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.7945
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.66,
+     "kans": 0.5767
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 1.4,
+     "kans": 0.5531
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.32 – 1.67",
+    "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
+    "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
+    "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+    "Odd favoriet: 1.40"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Jagiellonia Białystok",
+   "uit": "Pogoń Szczecin",
+   "competitie": "Poland Ekstraklasa",
+   "aftrap": "2026-12-16T20:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.65,
+   "kans": 0.5801,
+   "value": -0.0429,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.58,
+    1.32
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.33,
+     "kans": 0.709
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.05,
+     "kans": 0.4433
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.58 – 1.32",
+    "Jagiellonia Białystok thuis: 1.7 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
+    "Pogoń Szczecin uit: 1.3 voor / 1.1 tegen, O2.5 50%, BTTS 40%",
+    "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80%",
+    "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "double",
+   "odd": 1.49,
+   "kans": 0.6387,
+   "uitslag": "gewonnen",
+   "score": "1-2 · 0-3",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-16",
+     "lijst": "double",
+     "thuis": "Al Fateh",
+     "uit": "Al Kholood",
+     "competitie": "Saudi Arabia Professional League",
+     "aftrap": "2026-12-16T15:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.807,
+     "value": -0.0316,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.64,
+      1.76
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 4 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.64 – 1.76",
+      "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
+      "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
+      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+      "Odd favoriet: 2.38"
+     ]
+    },
+    {
+     "datum": "2026-12-16",
+     "lijst": "double",
+     "thuis": "Atromitos",
+     "uit": "AEK Athens",
+     "competitie": "Greece Super League",
+     "aftrap": "2026-12-16T18:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.24,
+     "kans": 0.7914,
+     "value": -0.0187,
+     "uitslag": "gewonnen",
+     "score": "0-3",
+     "verwacht": [
+      1.32,
+      1.67
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.32 – 1.67",
+      "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
+      "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
+      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+      "Odd favoriet: 1.40"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Gamba Osaka",
+   "uit": "Kashiwa Reysol",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-16T11:00:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.8,
+   "kans": 0.5349,
+   "value": -0.0373,
+   "uitslag": "gewonnen",
+   "score": "1-0",
+   "verwacht": [
+    1.3,
+    1.62
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (53%): bijna een muntworp"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.3 – 1.62",
+    "Gamba Osaka thuis: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
+    "Kashiwa Reysol uit: 2.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
+    "H2H 10: 4W 3G 3V, 3.0 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 1.92"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Al Fateh",
+   "uit": "Al Kholood",
+   "competitie": "Saudi Arabia Professional League",
+   "aftrap": "2026-12-16T15:30:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.53,
+   "kans": 0.6227,
+   "value": -0.0473,
+   "uitslag": "gewonnen",
+   "score": "1-2",
+   "verwacht": [
+    1.64,
+    1.76
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 4 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.64 – 1.76",
+    "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
+    "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
+    "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+    "Odd favoriet: 2.38"
+   ]
+  },
+  {
+   "datum": "2026-12-16",
+   "lijst": "interessant",
+   "thuis": "Al Feiha",
+   "uit": "Al Nassr",
+   "competitie": "Saudi Arabia Professional League",
+   "aftrap": "2026-12-16T17:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.7,
+   "kans": 0.5988,
+   "value": 0.0179,
+   "uitslag": "gewonnen",
+   "score": "2-4",
+   "verwacht": [
+    1.23,
+    1.84
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (6 goals) week sterk af van de verwachting (3.1)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.32)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.23 – 1.84",
+    "Al Feiha thuis: 2.0 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
+    "Al Nassr uit: 2.1 voor / 1.4 tegen, O2.5 70%, BTTS 70%",
+    "H2H 10: 0W 1G 9V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+    "Odd favoriet: 1.32"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

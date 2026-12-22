@@ -1,0 +1,650 @@
+{
+ "datum": "2026-12-20",
+ "samenvatting": {
+  "n": 12,
+  "goed": 8,
+  "raak": 0.667,
+  "verwacht": 0.703,
+  "winst": -0.18,
+  "roi": -0.015
+ },
+ "combis": {
+  "n": 2,
+  "goed": 2,
+  "raak": 1.0,
+  "verwacht": 0.639,
+  "winst": 1.12,
+  "roi": 0.56
+ },
+ "picks": [
+  {
+   "datum": "2026-12-20",
+   "lijst": "value",
+   "thuis": "Torino",
+   "uit": "Cagliari",
+   "competitie": "Italy Serie A",
+   "aftrap": "2026-12-20T15:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 2.02,
+   "kans": 0.5575,
+   "value": 0.1261,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.62,
+    1.33
+   ],
+   "redenen": [
+    [
+     "tegen_bookmaker",
+     "Model (56%) veel positiever dan de bookmaker (47%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.02,
+     "kans": 0.4518
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.62 – 1.33",
+    "Torino thuis: 1.5 voor / 1.8 tegen, O2.5 80%, BTTS 90%",
+    "Cagliari uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
+    "H2H 10: 3W 2G 5V, 2.7 goals p/w, O2.5 60%, BTTS 70%",
+    "Odd favoriet: 2.02"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "OFI",
+   "uit": "Kalamata",
+   "competitie": "Greece Super League",
+   "aftrap": "2026-12-20T17:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.33,
+   "kans": 0.7784,
+   "value": 0.0353,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.45,
+    1.32
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 40%)"
+    ],
+    [
+     "sterke_defensie",
+     "OFI kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.77,
+     "kans": 0.4556
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.45 – 1.32",
+    "OFI thuis: 1.4 voor / 0.8 tegen, O2.5 30%, BTTS 30%",
+    "Kalamata uit: 1.17 voor / 2.0 tegen, O2.5 50%, BTTS 67%",
+    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Odd favoriet: 1.77"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Aris",
+   "uit": "AEK Athens",
+   "competitie": "Greece Super League",
+   "aftrap": "2026-12-20T18:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7541,
+   "value": -0.0197,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.34,
+    1.54
+   ],
+   "redenen": [
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (2.9)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.5,
+     "kans": 0.2569
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.34 – 1.54",
+    "Aris thuis: 2.0 voor / 1.1 tegen, O2.5 70%, BTTS 50%",
+    "AEK Athens uit: 1.0 voor / 1.4 tegen, O2.5 40%, BTTS 50%",
+    "H2H 10: 0W 4G 6V, 2.6 goals p/w, O2.5 40%, BTTS 40%",
+    "Odd favoriet: 1.73"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Getafe CF",
+   "uit": "Levante UD",
+   "competitie": "Spain La Liga",
+   "aftrap": "2026-12-20T18:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.34,
+   "kans": 0.7333,
+   "value": -0.0174,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.57,
+    1.32
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.3,
+     "kans": 0.4192
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.57 – 1.32",
+    "Getafe CF thuis: 1.3 voor / 1.7 tegen, O2.5 50%, BTTS 60%",
+    "Levante UD uit: 0.8 voor / 1.5 tegen, O2.5 60%, BTTS 60%",
+    "H2H 10: 3W 3G 4V, 2.2 goals p/w, O2.5 50%, BTTS 30%",
+    "Odd favoriet: 2.30"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "double",
+   "odd": 1.41,
+   "kans": 0.6958,
+   "uitslag": "gewonnen",
+   "score": "1-2 · 1-2",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-20",
+     "lijst": "double",
+     "thuis": "Cambuur",
+     "uit": "Groningen",
+     "competitie": "Netherlands Eredivisie",
+     "aftrap": "2026-12-20T14:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.13,
+     "kans": 0.8725,
+     "value": -0.0141,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.85,
+      1.79
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.85 – 1.79",
+      "Cambuur thuis: 1.9 voor / 2.4 tegen, O2.5 90%, BTTS 70%",
+      "Groningen uit: 2.0 voor / 2.1 tegen, O2.5 70%, BTTS 90%",
+      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+      "Odd favoriet: 2.28"
+     ]
+    },
+    {
+     "datum": "2026-12-20",
+     "lijst": "double",
+     "thuis": "Venezia",
+     "uit": "Monza",
+     "competitie": "Italy Serie A",
+     "aftrap": "2026-12-20T15:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.25,
+     "kans": 0.7975,
+     "value": -0.0031,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.58,
+      1.4
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.58 – 1.4",
+      "Venezia thuis: 1.1 voor / 1.2 tegen, O2.5 30%, BTTS 30%",
+      "Monza uit: 1.4 voor / 2.3 tegen, O2.5 80%, BTTS 80%",
+      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50%",
+      "Odd favoriet: 2.37"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "triple",
+   "odd": 1.71,
+   "kans": 0.5819,
+   "uitslag": "gewonnen",
+   "score": "1-2 · 3-2 · 1-2",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-20",
+     "lijst": "triple",
+     "thuis": "Cambuur",
+     "uit": "Groningen",
+     "competitie": "Netherlands Eredivisie",
+     "aftrap": "2026-12-20T14:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.13,
+     "kans": 0.8725,
+     "value": -0.0141,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.85,
+      1.79
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.85 – 1.79",
+      "Cambuur thuis: 1.9 voor / 2.4 tegen, O2.5 90%, BTTS 70%",
+      "Groningen uit: 2.0 voor / 2.1 tegen, O2.5 70%, BTTS 90%",
+      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+      "Odd favoriet: 2.28"
+     ]
+    },
+    {
+     "datum": "2026-12-20",
+     "lijst": "triple",
+     "thuis": "KVC Westerlo",
+     "uit": "KAA Gent",
+     "competitie": "Belgium Pro League",
+     "aftrap": "2026-12-20T19:15:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8363,
+     "value": 0.012,
+     "uitslag": "gewonnen",
+     "score": "3-2",
+     "verwacht": [
+      1.5,
+      1.82
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.5 – 1.82",
+      "KVC Westerlo thuis: 2.3 voor / 3.0 tegen, O2.5 90%, BTTS 90%",
+      "KAA Gent uit: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
+      "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70%",
+      "Odd favoriet: 2.30"
+     ]
+    },
+    {
+     "datum": "2026-12-20",
+     "lijst": "triple",
+     "thuis": "Venezia",
+     "uit": "Monza",
+     "competitie": "Italy Serie A",
+     "aftrap": "2026-12-20T15:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.25,
+     "kans": 0.7975,
+     "value": -0.0031,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "verwacht": [
+      1.58,
+      1.4
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.58 – 1.4",
+      "Venezia thuis: 1.1 voor / 1.2 tegen, O2.5 30%, BTTS 30%",
+      "Monza uit: 1.4 voor / 2.3 tegen, O2.5 80%, BTTS 80%",
+      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50%",
+      "Odd favoriet: 2.37"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "FC Vizela",
+   "uit": "FC Penafiel",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-20T12:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.34,
+   "kans": 0.7303,
+   "value": -0.0215,
+   "uitslag": "gewonnen",
+   "score": "3-2",
+   "verwacht": [
+    1.31,
+    1.44
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "sterke_defensie",
+     "FC Vizela kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.31 – 1.44",
+    "FC Vizela thuis: 0.8 voor / 0.8 tegen, O2.5 20%, BTTS 20%",
+    "FC Penafiel uit: 2.2 voor / 1.7 tegen, O2.5 90%, BTTS 90%",
+    "H2H 10: 4W 2G 4V, 2.8 goals p/w, O2.5 60%, BTTS 60%",
+    "Odd favoriet: 2.00"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Sunderland",
+   "uit": "Crystal Palace",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-20T15:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.31,
+   "kans": 0.7431,
+   "value": -0.0265,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "verwacht": [
+    1.51,
+    1.39
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.51 – 1.39",
+    "Sunderland thuis: 0.6 voor / 1.1 tegen, O2.5 10%, BTTS 20%",
+    "Crystal Palace uit: 1.5 voor / 2.4 tegen, O2.5 80%, BTTS 70%",
+    "H2H 10: 4W 3G 3V, 2.7 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 2.45"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Celta de Vigo",
+   "uit": "Atlético Madrid",
+   "competitie": "Spain La Liga",
+   "aftrap": "2026-12-20T16:15:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.4,
+   "kans": 0.7416,
+   "value": 0.0382,
+   "uitslag": "gewonnen",
+   "score": "0-2",
+   "verwacht": [
+    1.26,
+    1.53
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.26 – 1.53",
+    "Celta de Vigo thuis: 1.2 voor / 1.2 tegen, O2.5 60%, BTTS 60%",
+    "Atlético Madrid uit: 1.8 voor / 0.9 tegen, O2.5 60%, BTTS 60%",
+    "H2H 10: 1W 2G 7V, 2.1 goals p/w, O2.5 30%, BTTS 40%",
+    "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "CD Nacional",
+   "uit": "Moreirense FC",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-20T16:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.42,
+   "kans": 0.7335,
+   "value": 0.0416,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.39,
+    1.37
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.39 – 1.37",
+    "CD Nacional thuis: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 30%",
+    "Moreirense FC uit: 1.0 voor / 2.0 tegen, O2.5 50%, BTTS 60%",
+    "H2H 10: 2W 3G 5V, 2.7 goals p/w, O2.5 50%, BTTS 70%",
+    "Odd favoriet: 2.45"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Genoa",
+   "uit": "Udinese",
+   "competitie": "Italy Serie A",
+   "aftrap": "2026-12-20T18:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.42,
+   "kans": 0.7282,
+   "value": 0.034,
+   "uitslag": "gewonnen",
+   "score": "0-2",
+   "verwacht": [
+    1.45,
+    1.3
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.45 – 1.3",
+    "Genoa thuis: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 60%",
+    "Udinese uit: 1.4 voor / 2.0 tegen, O2.5 60%, BTTS 60%",
+    "H2H 10: 4W 4G 2V, 1.7 goals p/w, O2.5 20%, BTTS 30%",
+    "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "value",
+   "thuis": "Torreense",
+   "uit": "CD Feirense",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-20T19:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.91,
+   "kans": 0.5577,
+   "value": 0.0653,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.45,
+    1.43
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.45 – 1.43",
+    "Torreense thuis: 1.7 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
+    "CD Feirense uit: 0.8 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
+    "H2H 8: 2W 2G 4V, 3.25 goals p/w, O2.5 62%, BTTS 75%",
+    "Odd favoriet: 1.66"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "Dinamo Bucureşti",
+   "uit": "Rapid Bucureşti",
+   "competitie": "Romania Liga I",
+   "aftrap": "2026-12-20T19:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7433,
+   "value": -0.0337,
+   "uitslag": "gewonnen",
+   "score": "1-2",
+   "verwacht": [
+    1.55,
+    1.27
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "sterke_defensie",
+     "Dinamo Bucureşti kreeg thuis maar 0.6 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.55 – 1.27",
+    "Dinamo Bucureşti thuis: 2.5 voor / 0.6 tegen, O2.5 70%, BTTS 40%",
+    "Rapid Bucureşti uit: 1.6 voor / 1.2 tegen, O2.5 40%, BTTS 60%",
+    "H2H 10: 2W 3G 5V, 2.1 goals p/w, O2.5 40%, BTTS 50%",
+    "Odd favoriet: 1.95"
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "lijst": "interessant",
+   "thuis": "KVC Westerlo",
+   "uit": "KAA Gent",
+   "competitie": "Belgium Pro League",
+   "aftrap": "2026-12-20T19:15:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.72,
+   "kans": 0.6334,
+   "value": 0.0894,
+   "uitslag": "gewonnen",
+   "score": "3-2",
+   "verwacht": [
+    1.5,
+    1.82
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.5 – 1.82",
+    "KVC Westerlo thuis: 2.3 voor / 3.0 tegen, O2.5 90%, BTTS 90%",
+    "KAA Gent uit: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
+    "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70%",
+    "Odd favoriet: 2.30"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

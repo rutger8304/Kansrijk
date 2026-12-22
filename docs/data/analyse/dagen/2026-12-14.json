@@ -1,0 +1,110 @@
+{
+ "datum": "2026-12-14",
+ "samenvatting": {
+  "n": 2,
+  "goed": 1,
+  "raak": 0.5,
+  "verwacht": 0.666,
+  "winst": -0.67,
+  "roi": -0.335
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "picks": [
+  {
+   "datum": "2026-12-14",
+   "lijst": "interessant",
+   "thuis": "Benfica",
+   "uit": "Sporting Braga",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-14T21:15:00+01:00",
+   "markt": "under35",
+   "markt_naam": "Under 3.5",
+   "odd": 1.64,
+   "kans": 0.6177,
+   "value": 0.013,
+   "uitslag": "verloren",
+   "score": "3-2",
+   "verwacht": [
+    1.8,
+    1.28
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.11,
+     "kans": 0.7816
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.5,
+     "kans": 0.591
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.37,
+     "kans": 0.5899
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.75,
+     "kans": 0.5567
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.8 – 1.28",
+    "Benfica thuis: 3.0 voor / 0.8 tegen, O2.5 80%, BTTS 70%",
+    "Sporting Braga uit: 0.5 voor / 0.9 tegen, O2.5 30%, BTTS 30%",
+    "H2H 10: 5W 3G 2V, 3.1 goals p/w, O2.5 70%, BTTS 70%",
+    "Odd favoriet: 1.37"
+   ]
+  },
+  {
+   "datum": "2026-12-14",
+   "lijst": "interessant",
+   "thuis": "GD Chaves",
+   "uit": "Porto II",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-14T21:45:00+01:00",
+   "markt": "under35",
+   "markt_naam": "Under 3.5",
+   "odd": 1.33,
+   "kans": 0.7152,
+   "value": -0.0488,
+   "uitslag": "gewonnen",
+   "score": "0-1",
+   "verwacht": [
+    1.57,
+    1.27
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.57 – 1.27",
+    "GD Chaves thuis: 1.4 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
+    "Porto II uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
+    "H2H 10: 4W 4G 2V, 2.3 goals p/w, O2.5 50%, BTTS 60%",
+    "Odd favoriet: 1.76"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

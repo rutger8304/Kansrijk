@@ -1,0 +1,336 @@
+{
+ "datum": "2026-12-15",
+ "samenvatting": {
+  "n": 6,
+  "goed": 5,
+  "raak": 0.833,
+  "verwacht": 0.613,
+  "winst": 1.94,
+  "roi": 0.323
+ },
+ "combis": {
+  "n": 1,
+  "goed": 0,
+  "raak": 0.0,
+  "verwacht": 0.587,
+  "winst": -1,
+  "roi": -1.0
+ },
+ "picks": [
+  {
+   "datum": "2026-12-15",
+   "lijst": "double",
+   "odd": 1.64,
+   "kans": 0.587,
+   "uitslag": "verloren",
+   "score": "0-1 · 2-1",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-15",
+     "lijst": "double",
+     "thuis": "GD Chaves",
+     "uit": "Porto II",
+     "competitie": "Portugal LigaPro",
+     "aftrap": "2026-12-15T16:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.26,
+     "kans": 0.7736,
+     "value": -0.0253,
+     "uitslag": "verloren",
+     "score": "0-1",
+     "verwacht": [
+      1.57,
+      1.27
+     ],
+     "redenen": [
+      [
+       "pech",
+       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans X2",
+       "odd": 1.91,
+       "kans": 0.5074
+      },
+      {
+       "naam": "Uitwinst",
+       "odd": 4.5,
+       "kans": 0.2568
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.57 – 1.27",
+      "GD Chaves thuis: 1.4 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
+      "Porto II uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
+      "H2H 10: 4W 4G 2V, 2.3 goals p/w, O2.5 50%, BTTS 60%",
+      "Odd favoriet: 1.76"
+     ]
+    },
+    {
+     "datum": "2026-12-15",
+     "lijst": "double",
+     "thuis": "Colchester United",
+     "uit": "Port Vale",
+     "competitie": "England EFL League Two",
+     "aftrap": "2026-12-15T20:45:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.3,
+     "kans": 0.7588,
+     "value": -0.0136,
+     "uitslag": "gewonnen",
+     "score": "2-1",
+     "verwacht": [
+      1.31,
+      1.43
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "lage_score_context",
+       "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.31 – 1.43",
+      "Colchester United thuis: 1.2 voor / 0.9 tegen, O2.5 40%, BTTS 60%",
+      "Port Vale uit: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
+      "H2H 10: 4W 3G 3V, 2.2 goals p/w, O2.5 40%, BTTS 40%",
+      "Odd favoriet: 2.09"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "GD Chaves",
+   "uit": "Porto II",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-15T16:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.87,
+   "kans": 0.5359,
+   "value": 0.0021,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "verwacht": [
+    1.57,
+    1.27
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (54%): bijna een muntworp"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.91,
+     "kans": 0.5074
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 4.5,
+     "kans": 0.2568
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.57 – 1.27",
+    "GD Chaves thuis: 1.4 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
+    "Porto II uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
+    "H2H 10: 4W 4G 2V, 2.3 goals p/w, O2.5 50%, BTTS 60%",
+    "Odd favoriet: 1.76"
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "Adelaide United",
+   "uit": "Brisbane Roar",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-15T09:30:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.67,
+   "kans": 0.5985,
+   "value": -0.0005,
+   "uitslag": "gewonnen",
+   "score": "0-1",
+   "verwacht": [
+    1.35,
+    1.58
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.35 – 1.58",
+    "Adelaide United thuis: 1.6 voor / 1.4 tegen, O2.5 60%, BTTS 70%",
+    "Brisbane Roar uit: 1.2 voor / 1.4 tegen, O2.5 60%, BTTS 70%",
+    "H2H 10: 4W 3G 3V, 3.2 goals p/w, O2.5 50%, BTTS 80%",
+    "Odd favoriet: 2.12"
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "Colchester United",
+   "uit": "Port Vale",
+   "competitie": "England EFL League Two",
+   "aftrap": "2026-12-15T20:45:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7588,
+   "value": -0.0136,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "verwacht": [
+    1.31,
+    1.43
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.31 – 1.43",
+    "Colchester United thuis: 1.2 voor / 0.9 tegen, O2.5 40%, BTTS 60%",
+    "Port Vale uit: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
+    "H2H 10: 4W 3G 3V, 2.2 goals p/w, O2.5 40%, BTTS 40%",
+    "Odd favoriet: 2.09"
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "Doncaster Rovers",
+   "uit": "Oxford United",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-15T20:45:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.62,
+   "kans": 0.6074,
+   "value": -0.0159,
+   "uitslag": "gewonnen",
+   "score": "1-0",
+   "verwacht": [
+    1.19,
+    1.59
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.19 – 1.59",
+    "Doncaster Rovers thuis: 1.0 voor / 1.3 tegen, O2.5 20%, BTTS 50%",
+    "Oxford United uit: 1.4 voor / 1.3 tegen, O2.5 50%, BTTS 70%",
+    "H2H 10: 2W 3G 5V, 2.7 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 2.02"
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "Barnsley",
+   "uit": "Milton Keynes Dons",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-15T20:45:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.73,
+   "kans": 0.5818,
+   "value": 0.0065,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.35,
+    1.59
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.35 – 1.59",
+    "Barnsley thuis: 1.2 voor / 2.0 tegen, O2.5 70%, BTTS 90%",
+    "Milton Keynes Dons uit: 1.3 voor / 1.4 tegen, O2.5 40%, BTTS 70%",
+    "H2H 5: 2W 1G 2V, 5.2 goals p/w, O2.5 80%, BTTS 80%",
+    "Odd favoriet: 2.38"
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "lijst": "interessant",
+   "thuis": "Peterborough United",
+   "uit": "Notts County",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-15T20:45:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.62,
+   "kans": 0.597,
+   "value": -0.0328,
+   "uitslag": "gewonnen",
+   "score": "1-4",
+   "verwacht": [
+    1.22,
+    1.23
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (5 goals) week sterk af van de verwachting (2.5)"
+    ],
+    [
+     "h2h_tegen",
+     "Thuisploeg won 6 van 9 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.22 – 1.23",
+    "Peterborough United thuis: 0.8 voor / 1.5 tegen, O2.5 50%, BTTS 60%",
+    "Notts County uit: 0.8 voor / 1.2 tegen, O2.5 20%, BTTS 30%",
+    "H2H 9: 6W 2G 1V, 3.89 goals p/w, O2.5 67%, BTTS 67%",
+    "Odd favoriet: 2.20"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

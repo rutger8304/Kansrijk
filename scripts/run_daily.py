@@ -487,6 +487,14 @@ def main():
         f.unlink()
     for w in wedstrijden:
         (wdir / f"{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, separators=(",", ":")))
+    # archief: profielen van wedstrijden met een pick blijven bewaard voor de analyse achteraf
+    met_pick = {p["match_id"] for L in lijsten.values() for p in L["picks"]}
+    met_pick |= {b["match_id"] for c in combis.values() for b in c["benen"]}
+    adir = DATA / "archief" / datum
+    for w in wedstrijden:
+        if w["id"] in met_pick and not any(p.get("gestart") for L in lijsten.values() for p in L["picks"] if p["match_id"] == w["id"]):
+            adir.mkdir(parents=True, exist_ok=True)
+            (adir / f"{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, separators=(",", ":")))
 
     # 5. geschiedenis
     now_iso = now.isoformat()

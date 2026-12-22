@@ -50,6 +50,7 @@ nav button.on{color:var(--gold);border-color:var(--gold)}
   <button data-v="combi">Combi</button>
   <button data-v="alle">Wedstrijden</button>
   <button data-v="res">Resultaten</button>
+  <button data-v="an">Analyse</button>
 </nav>
 
 <style>
@@ -547,6 +548,78 @@ async function loadDetail(id) {
   return DETAIL[id];
 }
 
+const AN = {totaal: undefined, dagen: {}};
+let ADAG = null;
+
+async function loadAnalyse(datum) {
+  const t = "?t=" + Date.now();
+  if (AN.totaal === undefined) {
+    AN.totaal = window.__DATA__?.analyse?.totaal ?? await fetch("data/analyse/totaal.json" + t).then(r => r.ok ? r.json() : null).catch(() => null);
+  }
+  const d = datum || AN.totaal?.dagen?.[0];
+  if (d && AN.dagen[d] === undefined) {
+    AN.dagen[d] = window.__DATA__?.analyse?.dagen?.[d] ?? await fetch(`data/analyse/dagen/${d}.json` + t).then(r => r.ok ? r.json() : null).catch(() => null);
+  }
+  return d;
+}
+
+const RNAAM = {weinig_h2h: "Weinig onderlinge duels", verrassing: "Uitslag week sterk af", pech: "Geen waarschuwing (pech)",
+  lage_score_context: "Statistiek wees op weinig goals", sterke_defensie: "Sterke defensie tegenstander", btts_vs_favoriet: "BTTS tegen grote favoriet",
+  muntworp: "Kans onder 55%", tegen_bookmaker: "Tegen de bookmaker in", h2h_tegen: "H2H wees de andere kant op"};
+
+function anPick(p) {
+  const fout = p.uitslag === "verloren";
+  const red = (p.redenen || []).filter(r => r[0] !== "bevestigd");
+  return `<div class="card ${fout ? "lost" : "won"}">
+    <div class="rb ${fout ? "l" : "w"}">${fout ? "✗ Fout" : "✓ Goed"} · ${esc(p.score || "")}</div>
+    <div class="meta"><span>${esc(p.competitie || "")}</span><span>${LNAAM[p.lijst] || esc(p.lijst)}</span></div>
+    <div class="vs" style="font-size:21px">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
+    <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans vooraf ${pct(p.kans)} · value ${sgn(p.value)}${p.verwacht ? ` · verwacht ${p.verwacht[0]}–${p.verwacht[1]}` : ""}</small></div><div class="odd">${Number(p.odd).toFixed(2)}</div></div>
+    ${red.length ? `<div class="sub">${fout ? "Waarom het waarschijnlijk misging" : "Kanttekeningen"}</div><ul class="ul">${red.map(r => `<li>${esc(r[1])}</li>`).join("")}</ul>` : ""}
+    ${fout && p.uitgekomen?.length ? `<div class="sub" style="margin-top:10px">Wat wel uitkwam</div><div>${p.uitgekomen.map(m => `<span class="pill p-green">${esc(m.naam)} @${Number(m.odd).toFixed(2)} · ${pct(m.kans)}</span>`).join("")}</div>` : ""}
+    ${p.signalen?.length ? `<details><summary class="muted">Signalen vooraf</summary><ul class="ul">${p.signalen.map(s => `<li>${esc(s)}</li>`).join("")}</ul></details>` : ""}
+  </div>`;
+}
+
+function anCombi(c) {
+  const fout = c.uitslag === "verloren";
+  return `<div class="card ${fout ? "lost" : "won"}"><div class="rb ${fout ? "l" : "w"}">${fout ? "✗" : "✓"} ${LNAAM[c.lijst] || esc(c.lijst)} @ ${Number(c.odd).toFixed(2)} · kans vooraf ${pct(c.kans)}</div>
+    ${(c.benen || []).map(b => `<div class="leg"><div><b>${esc(b.thuis)} – ${esc(b.uit)}</b><span>${esc(b.markt_naam)} @${Number(b.odd).toFixed(2)} · ${pct(b.kans)}</span>
+      ${b.uitslag === "verloren" ? `<em class="neg">✗ ${esc(b.score || "")} · ${esc(((b.redenen || []).filter(r => r[0] !== "bevestigd").map(r => r[1])[0]) || "")}</em>` : b.uitslag === "gewonnen" ? `<em class="pos">✓ ${esc(b.score || "")}</em>` : ""}</div></div>`).join("")}</div>`;
+}
+
+function statRows(obj, min = 1) {
+  return Object.entries(obj || {}).filter(([, s]) => s.n >= min).map(([k, s]) => `<tr><td>${esc(k)}</td><td>${s.n}</td><td>${pct(s.raak)}</td><td>${pct(s.verwacht)}</td><td class="${s.roi > 0 ? "pos" : s.roi < 0 ? "neg" : ""}">${sgn(s.roi, 0)}</td></tr>`).join("");
+}
+
+function viewAnalyse() {
+  const T = AN.totaal;
+  if (T === undefined) { loadAnalyse().then(d => { ADAG = ADAG || d; render(); }); return `<div class="empty">Laden…</div>`; }
+  if (!T || !T.dagen?.length) return `<div class="empty">Nog geen analyse. Die verschijnt zodra de eerste picks zijn afgerekend.</div>`;
+  ADAG = ADAG || T.dagen[0];
+  const D = AN.dagen[ADAG];
+  if (D === undefined) { loadAnalyse(ADAG).then(render); return `<div class="empty">Laden…</div>`; }
+  const S = D?.samenvatting || {}, L = T.losse_picks || {};
+  let h = `<div class="chips">${T.dagen.map(d => `<button data-ad="${esc(d)}" class="${d === ADAG ? "on" : ""}">${dag(d + "T12:00:00")}</button>`).join("")}</div>`;
+  if (D?.verhaal) h += `<div class="card"><h3 class="ct">Analyse van de dag</h3>${String(D.verhaal).split(/\n\n+/).map(p => `<p style="margin:0 0 10px">${esc(p)}</p>`).join("")}
+    ${D.lessen?.length ? `<div class="sub">Lessen</div><ul class="ul">${D.lessen.map(l => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}</div>`;
+  else h += `<div class="note">Het geschreven dagverslag verschijnt elke nacht rond 01:00. Hieronder de automatische analyse.</div>`;
+  h += `<div class="ds"><b>${dag(ADAG + "T12:00:00")}</b><span class="pos">✓ ${S.goed ?? 0}</span><span class="neg">✗ ${(S.n ?? 0) - (S.goed ?? 0)}</span><span class="${S.winst >= 0 ? "pos" : "neg"}">${S.winst >= 0 ? "+" : ""}${(S.winst ?? 0).toFixed(2)} u</span></div>`;
+  const picks = D?.picks || [];
+  h += picks.filter(p => !p.combi).map(anPick).join("") + picks.filter(p => p.combi).map(anCombi).join("");
+  h += `<h3 class="ct" style="margin:22px 2px 8px">Totaal tot nu toe</h3>
+    <div class="card"><div class="tiles" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:0">
+      <div><span>Losse picks</span><b>${L.goed}/${L.n}</b></div><div><span>Raak vs verwacht</span><b>${pct(L.raak)} / ${pct(L.verwacht)}</b></div>
+      <div><span>ROI</span><b class="${L.roi > 0 ? "pos" : "neg"}">${sgn(L.roi, 0)}</b></div></div>
+      <div class="muted" style="margin-top:8px">"Verwacht" is de gemiddelde kans die het model gaf. Ligt "raak" lager, dan was het model te optimistisch.</div></div>`;
+  const tbl = (titel, obj, min) => `<div class="card tblc"><table class="ft"><thead><tr><th>${titel}</th><th>Aantal</th><th>Raak</th><th>Verw.</th><th>ROI</th></tr></thead><tbody>${statRows(obj, min)}</tbody></table></div>`;
+  h += tbl("Kansniveau", T.per_kans) + tbl("Markt", T.per_markt) + tbl("Lijst", T.per_lijst) + tbl("Competitie (3+)", T.per_competitie, 3);
+  h += `<div class="card"><h3 class="ct">Waarschuwingssignalen</h3><div class="muted" style="margin-bottom:8px">Hoe vaak een signaal voorkwam bij foute en goede picks. Komt een signaal vooral bij fouten voor, dan is het een les.</div>
+    <table><thead><tr><th>Signaal</th><th>Bij fout</th><th>Bij goed</th></tr></thead><tbody>${Object.entries(T.redenen || {}).filter(([k]) => k !== "bevestigd").map(([k, v]) => `<tr><td>${esc(RNAAM[k] || k)}</td><td>${v.fout}</td><td>${v.goed}</td></tr>`).join("")}</tbody></table></div>`;
+  if (T.lessen?.length) h += `<div class="card"><h3 class="ct">Lessen tot nu toe</h3><ul class="ul">${T.lessen.map(l => `<li>${esc(typeof l === "string" ? l : (l.datum ? l.datum + ": " : "") + l.tekst)}</li>`).join("")}</ul></div>`;
+  return h;
+}
+
 function viewRes() {
   const cut = new Date(Date.now() - PERIOD * 864e5).toISOString().slice(0, 10);
   const done = H.filter(h => h.datum >= cut && (h.uitslag === "gewonnen" || h.uitslag === "verloren"));
@@ -577,7 +650,7 @@ function viewRes() {
 function render() {
   const hash = location.hash.slice(1);
   const wid = hash.startsWith("w-") ? hash.slice(2) : null;
-  if (!wid && ["top10", "top5", "int", "combi", "alle", "res"].includes(hash)) VIEW = hash;
+  if (!wid && ["top10", "top5", "int", "combi", "alle", "res", "an"].includes(hash)) VIEW = hash;
   $("#back").hidden = !wid;
   $("#nav").style.display = wid ? "none" : "";
   document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === VIEW));
@@ -588,7 +661,7 @@ function render() {
     if (DETAIL[wid] === undefined) { html = `<div class="empty">Laden…</div>`; loadDetail(wid).then(() => { if (location.hash === "#w-" + wid) render(); }); }
     else html = viewMatch(DETAIL[wid]);
   }
-  else html = VIEW === "top10" ? viewList("veilig") : VIEW === "top5" ? viewList("value") : VIEW === "int" ? viewList("interessant") : VIEW === "combi" ? viewCombi() : VIEW === "alle" ? viewAll() : viewRes();
+  else html = VIEW === "top10" ? viewList("veilig") : VIEW === "top5" ? viewList("value") : VIEW === "int" ? viewList("interessant") : VIEW === "combi" ? viewCombi() : VIEW === "alle" ? viewAll() : VIEW === "an" ? viewAnalyse() : viewRes();
   $("#main").innerHTML = html + `<footer>${P ? `Bijgewerkt ${new Date(P.gegenereerd).toLocaleString("nl-NL", {dateStyle:"short", timeStyle:"short"})} · ${P.statistiek.geanalyseerd}/${P.statistiek.wedstrijden} wedstrijden<br>` : ""}Kansen zijn schattingen, geen garanties. Speel bewust · 18+ · loketkansspel.nl</footer>`;
 }
 
@@ -599,6 +672,7 @@ $("#main").addEventListener("click", e => {
   const dtb = e.target.closest("[data-dt]"), src = e.target.closest("[data-src]");
   if (dtb) { DTAB = dtb.dataset.dt; render(); const t = $(".mh"); if (t && scrollY > t.offsetHeight) scrollTo(0, t.offsetHeight); }
   else if (src) { SRCK = src.dataset.src; render(); }
+  else if (e.target.closest("[data-ad]")) { ADAG = e.target.closest("[data-ad]").dataset.ad; render(); }
   else if (e.target.closest("[data-tt]")) { TT = e.target.closest("[data-tt]").dataset.tt; render(); }
   else if (w) { DTAB = "ov"; TT = "thuis"; location.hash = "w-" + w.dataset.w; }
   else if (l) { LIGA = l.dataset.l; render(); }

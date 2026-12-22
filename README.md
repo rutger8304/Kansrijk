@@ -14,6 +14,7 @@ Een webapp voor je telefoon. Elke ochtend krijg je:
   - *Corners*: corners en kaarten voor/tegen/totaal, over-percentages en het competitiegemiddelde
   - *Markten*: goal-timing, kans dat elk team scoort en alle markten (kans, fair odd, odd, value)
   - Bij Goals en Corners kies je tussen thuis/uit, laatste 10 en dit seizoen
+- **Analyse**: per dag welke picks goed en fout waren, waarom een pick waarschijnlijk misging, welke markten wel uitkwamen, en een totaaloverzicht per kansniveau, markt, lijst en competitie. Elke nacht rond 01:00 schrijft Claude er een dagverslag met lessen bij.
 - **Resultaten**: hoe vaak de picks raak waren en wat het oplevert (ROI), automatisch bijgehouden
 
 Deze markten doen mee voor de picks: 1X2, dubbele kans (1X/X2), over 1.5, over 2.5, under 3.5, BTTS, over 2.5 + BTTS, teamgoals over 1.5/2.5 (thuis en uit) en BTTS + winst. Odds voor dubbele kans, teamgoals en BTTS + winst komen van API-Football.

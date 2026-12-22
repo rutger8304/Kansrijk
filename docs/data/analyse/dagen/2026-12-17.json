@@ -1,0 +1,722 @@
+{
+ "datum": "2026-12-17",
+ "samenvatting": {
+  "n": 11,
+  "goed": 4,
+  "raak": 0.364,
+  "verwacht": 0.597,
+  "winst": -4.2,
+  "roi": -0.382
+ },
+ "combis": {
+  "n": 2,
+  "goed": 2,
+  "raak": 1.0,
+  "verwacht": 0.644,
+  "winst": 1.15,
+  "roi": 0.575
+ },
+ "picks": [
+  {
+   "datum": "2026-12-17",
+   "lijst": "veilig",
+   "thuis": "Paphos",
+   "uit": "Hearts",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.57,
+   "kans": 0.6695,
+   "value": 0.0511,
+   "uitslag": "verloren",
+   "score": "0-2",
+   "verwacht": [
+    1.58,
+    2.16
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.16,
+     "kans": 0.8785
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 2.62,
+     "kans": 0.4428
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.58 – 2.16",
+    "Paphos thuis: 2.1 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
+    "Hearts uit: 2.4 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+    "Odd favoriet: 2.62"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "value",
+   "thuis": "Atalanta",
+   "uit": "Mjällby",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.91,
+   "kans": 0.5672,
+   "value": 0.0834,
+   "uitslag": "verloren",
+   "score": "4-0",
+   "verwacht": [
+    1.85,
+    1.22
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.18)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.05,
+     "kans": 0.83
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.18,
+     "kans": 0.6743
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.31,
+     "kans": 0.6314
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.85 – 1.22",
+    "Atalanta thuis: 2.2 voor / 1.7 tegen, O2.5 80%, BTTS 70%",
+    "Mjällby uit: 0.6 voor / 1.5 tegen, O2.5 40%, BTTS 50%",
+    "Odd favoriet: 1.18"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Monaco",
+   "uit": "Lincoln Red Imps",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 2.38,
+   "kans": 0.5351,
+   "value": 0.2735,
+   "uitslag": "verloren",
+   "score": "6-0",
+   "verwacht": [
+    1.67,
+    1.32
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (54%): bijna een muntworp"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (54%) veel positiever dan de bookmaker (40%)"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (6 goals) week sterk af van de verwachting (3.0)"
+    ],
+    [
+     "sterke_defensie",
+     "Monaco kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.02,
+     "kans": 0.8549
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.15,
+     "kans": 0.6636
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.67 – 1.32",
+    "Monaco thuis: 1.9 voor / 0.8 tegen, O2.5 50%, BTTS 60%",
+    "Lincoln Red Imps uit: 0.9 voor / 2.6 tegen, O2.5 80%, BTTS 60%",
+    "Odd favoriet: 25.00"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Midtjylland",
+   "uit": "Hajduk Split",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.78,
+   "kans": 0.6023,
+   "value": 0.0721,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.71,
+    1.44
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (3.1)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.47)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Gelijkspel",
+     "odd": 4.6,
+     "kans": 0.2204
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.71 – 1.44",
+    "Midtjylland thuis: 2.0 voor / 1.6 tegen, O2.5 70%, BTTS 70%",
+    "Hajduk Split uit: 1.5 voor / 1.88 tegen, O2.5 62%, BTTS 62%",
+    "Odd favoriet: 1.47"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Lugano",
+   "uit": "Sint-Truiden",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.47,
+   "kans": 0.6705,
+   "value": -0.0143,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "verwacht": [
+    1.61,
+    1.61
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.13,
+     "kans": 0.852
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.09,
+     "kans": 0.4119
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.61 – 1.61",
+    "Lugano thuis: 2.5 voor / 0.9 tegen, O2.5 90%, BTTS 70%",
+    "Sint-Truiden uit: 2.1 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+    "Odd favoriet: 2.09"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Twente",
+   "uit": "Kairat",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.89,
+   "kans": 0.5392,
+   "value": 0.0192,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.92,
+    1.01
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (54%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.06)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.06,
+     "kans": 0.7135
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.92 – 1.01",
+    "Twente thuis: 1.8 voor / 1.0 tegen, O2.5 60%, BTTS 60%",
+    "Kairat uit: 1.0 voor / 1.9 tegen, O2.5 50%, BTTS 60%",
+    "Odd favoriet: 1.06"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Inter Club d'Escaldes",
+   "uit": "AGF",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.75,
+   "kans": 0.5639,
+   "value": -0.0132,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.34,
+    1.47
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (2.8)"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 44%)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.49)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Gelijkspel",
+     "odd": 4.4,
+     "kans": 0.2317
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.34 – 1.47",
+    "Inter Club d'Escaldes thuis: 1.29 voor / 0.86 tegen, O2.5 29%, BTTS 57%",
+    "AGF uit: 1.3 voor / 1.6 tegen, O2.5 60%, BTTS 60%",
+    "Odd favoriet: 1.49"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "double",
+   "odd": 1.4,
+   "kans": 0.701,
+   "uitslag": "gewonnen",
+   "score": "4-1 · 1-1",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-17",
+     "lijst": "double",
+     "thuis": "CSKA Sofia",
+     "uit": "Thun",
+     "competitie": "Europe UEFA Europa Conference League",
+     "aftrap": "2026-12-17T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8564,
+     "value": 0.0019,
+     "uitslag": "gewonnen",
+     "score": "4-1",
+     "verwacht": [
+      2.03,
+      1.65
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 0 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 2.03 – 1.65",
+      "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
+      "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+      "Odd favoriet: 1.67"
+     ]
+    },
+    {
+     "datum": "2026-12-17",
+     "lijst": "double",
+     "thuis": "Crewe Alexandra",
+     "uit": "Salford City",
+     "competitie": "England EFL League Two",
+     "aftrap": "2026-12-17T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.8185,
+     "value": -0.0178,
+     "uitslag": "gewonnen",
+     "score": "1-1",
+     "verwacht": [
+      1.53,
+      1.62
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.53 – 1.62",
+      "Crewe Alexandra thuis: 1.6 voor / 1.3 tegen, O2.5 50%, BTTS 80%",
+      "Salford City uit: 1.8 voor / 1.7 tegen, O2.5 70%, BTTS 70%",
+      "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+      "Odd favoriet: 2.10"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "triple",
+   "odd": 1.75,
+   "kans": 0.5876,
+   "uitslag": "gewonnen",
+   "score": "0-2 · 4-1 · 0-3",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-17",
+     "lijst": "triple",
+     "thuis": "Paphos",
+     "uit": "Hearts",
+     "competitie": "Europe UEFA Europa Conference League",
+     "aftrap": "2026-12-17T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.16,
+     "kans": 0.8785,
+     "value": 0.0191,
+     "uitslag": "gewonnen",
+     "score": "0-2",
+     "verwacht": [
+      1.58,
+      2.16
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 0 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.58 – 2.16",
+      "Paphos thuis: 2.1 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
+      "Hearts uit: 2.4 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+      "Odd favoriet: 2.62"
+     ]
+    },
+    {
+     "datum": "2026-12-17",
+     "lijst": "triple",
+     "thuis": "CSKA Sofia",
+     "uit": "Thun",
+     "competitie": "Europe UEFA Europa Conference League",
+     "aftrap": "2026-12-17T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8564,
+     "value": 0.0019,
+     "uitslag": "gewonnen",
+     "score": "4-1",
+     "verwacht": [
+      2.03,
+      1.65
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 0 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 2.03 – 1.65",
+      "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
+      "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+      "Odd favoriet: 1.67"
+     ]
+    },
+    {
+     "datum": "2026-12-17",
+     "lijst": "triple",
+     "thuis": "CS U Craiova",
+     "uit": "København",
+     "competitie": "Europe UEFA Europa Conference League",
+     "aftrap": "2026-12-17T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.29,
+     "kans": 0.781,
+     "value": 0.0075,
+     "uitslag": "gewonnen",
+     "score": "0-3",
+     "verwacht": [
+      1.66,
+      1.05
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 0 onderlinge duels"
+      ],
+      [
+       "sterke_defensie",
+       "CS U Craiova kreeg thuis maar 0.6 goals per wedstrijd tegen"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.66 – 1.05",
+      "CS U Craiova thuis: 2.5 voor / 0.6 tegen, O2.5 60%, BTTS 60%",
+      "København uit: 1.3 voor / 1.7 tegen, O2.5 60%, BTTS 30%",
+      "Odd favoriet: 2.30"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "veilig",
+   "thuis": "CSKA Sofia",
+   "uit": "Thun",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.54,
+   "kans": 0.703,
+   "value": 0.0826,
+   "uitslag": "gewonnen",
+   "score": "4-1",
+   "verwacht": [
+    2.03,
+    1.65
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (70%) veel positiever dan de bookmaker (62%)"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 2.03 – 1.65",
+    "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
+    "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+    "Odd favoriet: 1.67"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Crewe Alexandra",
+   "uit": "Salford City",
+   "competitie": "England EFL League Two",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.6,
+   "kans": 0.6495,
+   "value": 0.0392,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.53,
+    1.62
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.53 – 1.62",
+    "Crewe Alexandra thuis: 1.6 voor / 1.3 tegen, O2.5 50%, BTTS 80%",
+    "Salford City uit: 1.8 voor / 1.7 tegen, O2.5 70%, BTTS 70%",
+    "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+    "Odd favoriet: 2.10"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "CS U Craiova",
+   "uit": "København",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.9,
+   "kans": 0.5255,
+   "value": -0.0016,
+   "uitslag": "gewonnen",
+   "score": "0-3",
+   "verwacht": [
+    1.66,
+    1.05
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (53%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "sterke_defensie",
+     "CS U Craiova kreeg thuis maar 0.6 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.66 – 1.05",
+    "CS U Craiova thuis: 2.5 voor / 0.6 tegen, O2.5 60%, BTTS 60%",
+    "København uit: 1.3 voor / 1.7 tegen, O2.5 60%, BTTS 30%",
+    "Odd favoriet: 2.30"
+   ]
+  },
+  {
+   "datum": "2026-12-17",
+   "lijst": "interessant",
+   "thuis": "Kauno Žalgiris",
+   "uit": "Freiburg",
+   "competitie": "Europe UEFA Europa Conference League",
+   "aftrap": "2026-12-17T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.76,
+   "kans": 0.546,
+   "value": -0.039,
+   "uitslag": "gewonnen",
+   "score": "0-3",
+   "verwacht": [
+    1.19,
+    1.65
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (55%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.19 – 1.65",
+    "Kauno Žalgiris thuis: 1.22 voor / 1.0 tegen, O2.5 33%, BTTS 44%",
+    "Freiburg uit: 1.7 voor / 1.3 tegen, O2.5 70%, BTTS 60%",
+    "Odd favoriet: 1.13"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

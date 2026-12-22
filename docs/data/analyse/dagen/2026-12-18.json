@@ -1,0 +1,708 @@
+{
+ "datum": "2026-12-18",
+ "samenvatting": {
+  "n": 12,
+  "goed": 6,
+  "raak": 0.5,
+  "verwacht": 0.678,
+  "winst": -2.97,
+  "roi": -0.247
+ },
+ "combis": {
+  "n": 2,
+  "goed": 2,
+  "raak": 1.0,
+  "verwacht": 0.639,
+  "winst": 1.16,
+  "roi": 0.58
+ },
+ "picks": [
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Al Taawon",
+   "uit": "Al Faisaly",
+   "competitie": "Saudi Arabia Professional League",
+   "aftrap": "2026-12-18T15:45:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.62,
+   "kans": 0.601,
+   "value": -0.0263,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "verwacht": [
+    1.53,
+    1.44
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.25,
+     "kans": 0.767
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.2,
+     "kans": 0.4135
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.53 – 1.44",
+    "Al Taawon thuis: 0.5 voor / 1.4 tegen, O2.5 30%, BTTS 40%",
+    "Al Faisaly uit: 1.14 voor / 2.14 tegen, O2.5 71%, BTTS 71%",
+    "H2H 10: 4W 4G 2V, 3.3 goals p/w, O2.5 80%, BTTS 80%",
+    "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "veilig",
+   "thuis": "Telstar",
+   "uit": "Willem II",
+   "competitie": "Netherlands Eredivisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.65,
+   "kans": 0.6832,
+   "value": 0.1273,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "verwacht": [
+    1.99,
+    1.58
+   ],
+   "redenen": [
+    [
+     "tegen_bookmaker",
+     "Model (68%) veel positiever dan de bookmaker (58%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8449
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.65,
+     "kans": 0.5222
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.99 – 1.58",
+    "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
+    "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
+    "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+    "Odd favoriet: 1.65"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Helmond Sport",
+   "uit": "AZ II",
+   "competitie": "Netherlands Eerste Divisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.33,
+   "kans": 0.7456,
+   "value": -0.0084,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    2.15,
+    1.89
+   ],
+   "redenen": [
+    [
+     "verrassing",
+     "Uitslag (1 goals) week sterk af van de verwachting (4.0)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.2,
+     "kans": 0.4292
+    }
+   ],
+   "signalen": [
+    "Verwacht 2.15 – 1.89",
+    "Helmond Sport thuis: 2.4 voor / 1.6 tegen, O2.5 70%, BTTS 90%",
+    "AZ II uit: 2.3 voor / 2.5 tegen, O2.5 90%, BTTS 70%",
+    "H2H 10: 5W 1G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+    "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "NAC Breda",
+   "uit": "Roda JC",
+   "competitie": "Netherlands Eerste Divisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.62,
+   "kans": 0.6033,
+   "value": -0.0226,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "verwacht": [
+    2.05,
+    1.27
+   ],
+   "redenen": [
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 40%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.15,
+     "kans": 0.8034
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.51,
+     "kans": 0.5788
+    }
+   ],
+   "signalen": [
+    "Verwacht 2.05 – 1.27",
+    "NAC Breda thuis: 2.3 voor / 1.5 tegen, O2.5 50%, BTTS 60%",
+    "Roda JC uit: 0.8 voor / 1.4 tegen, O2.5 30%, BTTS 40%",
+    "H2H 10: 4W 4G 2V, 4.1 goals p/w, O2.5 90%, BTTS 80%",
+    "Odd favoriet: 1.51"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Cambridge United",
+   "uit": "Stevenage",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-18T20:45:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.38,
+   "kans": 0.6937,
+   "value": -0.0427,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.33,
+    1.25
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.18,
+     "kans": 0.4042
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.33 – 1.25",
+    "Cambridge United thuis: 1.8 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
+    "Stevenage uit: 1.0 voor / 1.1 tegen, O2.5 20%, BTTS 40%",
+    "H2H 10: 2W 1G 7V, 1.8 goals p/w, O2.5 20%, BTTS 20%",
+    "Odd favoriet: 2.18"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "veilig",
+   "thuis": "Queen's Park",
+   "uit": "Cunupia",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "aftrap": "2026-12-18T23:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.6,
+   "kans": 0.7301,
+   "value": 0.1682,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    2.84,
+    0.78
+   ],
+   "redenen": [
+    [
+     "tegen_bookmaker",
+     "Model (73%) veel positiever dan de bookmaker (60%)"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (1 goals) week sterk af van de verwachting (3.6)"
+    ],
+    [
+     "sterke_defensie",
+     "Queen's Park kreeg thuis maar 0.0 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Thuiswinst",
+     "odd": 3.46,
+     "kans": 0.527
+    }
+   ],
+   "signalen": [
+    "Verwacht 2.84 – 0.78",
+    "Queen's Park thuis: 3.0 voor / 0.0 tegen, O2.5 100%, BTTS 0%",
+    "Cunupia uit: 2.0 voor / 2.4 tegen, O2.5 90%, BTTS 40%",
+    "Odd favoriet: 1.77"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "double",
+   "odd": 1.43,
+   "kans": 0.7083,
+   "uitslag": "gewonnen",
+   "score": "2-0 · 0-8",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-18",
+     "lijst": "double",
+     "thuis": "Telstar",
+     "uit": "Willem II",
+     "competitie": "Netherlands Eredivisie",
+     "aftrap": "2026-12-18T20:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8449,
+     "value": 0.0223,
+     "uitslag": "gewonnen",
+     "score": "2-0",
+     "verwacht": [
+      1.99,
+      1.58
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.99 – 1.58",
+      "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
+      "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
+      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+      "Odd favoriet: 1.65"
+     ]
+    },
+    {
+     "datum": "2026-12-18",
+     "lijst": "double",
+     "thuis": "Phoenix",
+     "uit": "San Juan Jabloteh",
+     "competitie": "Trinidad and Tobago TT Pro League",
+     "aftrap": "2026-12-18T23:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.18,
+     "kans": 0.8383,
+     "value": -0.0108,
+     "uitslag": "gewonnen",
+     "score": "0-8",
+     "verwacht": [
+      1.19,
+      1.97
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 4 onderlinge duels"
+      ],
+      [
+       "verrassing",
+       "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.19 – 1.97",
+      "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
+      "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
+      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+      "Odd favoriet: 1.80"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "triple",
+   "odd": 1.73,
+   "kans": 0.5707,
+   "uitslag": "gewonnen",
+   "score": "2-0 · 0-8 · 3-0",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-18",
+     "lijst": "triple",
+     "thuis": "Telstar",
+     "uit": "Willem II",
+     "competitie": "Netherlands Eredivisie",
+     "aftrap": "2026-12-18T20:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8449,
+     "value": 0.0223,
+     "uitslag": "gewonnen",
+     "score": "2-0",
+     "verwacht": [
+      1.99,
+      1.58
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.99 – 1.58",
+      "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
+      "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
+      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+      "Odd favoriet: 1.65"
+     ]
+    },
+    {
+     "datum": "2026-12-18",
+     "lijst": "triple",
+     "thuis": "Phoenix",
+     "uit": "San Juan Jabloteh",
+     "competitie": "Trinidad and Tobago TT Pro League",
+     "aftrap": "2026-12-18T23:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.18,
+     "kans": 0.8383,
+     "value": -0.0108,
+     "uitslag": "gewonnen",
+     "score": "0-8",
+     "verwacht": [
+      1.19,
+      1.97
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 4 onderlinge duels"
+      ],
+      [
+       "verrassing",
+       "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.19 – 1.97",
+      "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
+      "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
+      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+      "Odd favoriet: 1.80"
+     ]
+    },
+    {
+     "datum": "2026-12-18",
+     "lijst": "triple",
+     "thuis": "Amed",
+     "uit": "Göztepe",
+     "competitie": "Turkey Süper Lig",
+     "aftrap": "2026-12-18T18:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8058,
+     "value": -0.025,
+     "uitslag": "gewonnen",
+     "score": "3-0",
+     "verwacht": [
+      1.59,
+      1.39
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 2 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.59 – 1.39",
+      "Amed thuis: 2.5 voor / 0.88 tegen, O2.5 62%, BTTS 50%",
+      "Göztepe uit: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
+      "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0%",
+      "Odd favoriet: 2.20"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Amed",
+   "uit": "Göztepe",
+   "competitie": "Turkey Süper Lig",
+   "aftrap": "2026-12-18T18:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.88,
+   "kans": 0.5794,
+   "value": 0.0893,
+   "uitslag": "gewonnen",
+   "score": "3-0",
+   "verwacht": [
+    1.59,
+    1.39
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 2 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.59 – 1.39",
+    "Amed thuis: 2.5 voor / 0.88 tegen, O2.5 62%, BTTS 50%",
+    "Göztepe uit: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
+    "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0%",
+    "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "De Graafschap",
+   "uit": "Heracles",
+   "competitie": "Netherlands Eerste Divisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.33,
+   "kans": 0.7199,
+   "value": -0.0426,
+   "uitslag": "gewonnen",
+   "score": "0-3",
+   "verwacht": [
+    1.51,
+    2.14
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.51 – 2.14",
+    "De Graafschap thuis: 1.7 voor / 1.6 tegen, O2.5 70%, BTTS 70%",
+    "Heracles uit: 2.7 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
+    "H2H 10: 1W 0G 9V, 4.0 goals p/w, O2.5 80%, BTTS 50%",
+    "Odd favoriet: 1.67"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "RKC Waalwijk",
+   "uit": "Ajax II",
+   "competitie": "Netherlands Eerste Divisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.36,
+   "kans": 0.7062,
+   "value": -0.0396,
+   "uitslag": "gewonnen",
+   "score": "6-1",
+   "verwacht": [
+    2.1,
+    1.54
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (7 goals) week sterk af van de verwachting (3.6)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 2.1 – 1.54",
+    "RKC Waalwijk thuis: 2.9 voor / 1.2 tegen, O2.5 80%, BTTS 80%",
+    "Ajax II uit: 1.7 voor / 1.8 tegen, O2.5 70%, BTTS 70%",
+    "H2H 10: 5W 2G 3V, 3.3 goals p/w, O2.5 60%, BTTS 70%",
+    "Odd favoriet: 1.53"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Dordrecht",
+   "uit": "Den Bosch",
+   "competitie": "Netherlands Eerste Divisie",
+   "aftrap": "2026-12-18T20:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.43,
+   "kans": 0.6815,
+   "value": -0.0254,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "verwacht": [
+    1.9,
+    1.53
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.9 – 1.53",
+    "Dordrecht thuis: 1.4 voor / 2.2 tegen, O2.5 80%, BTTS 70%",
+    "Den Bosch uit: 1.3 voor / 2.6 tegen, O2.5 70%, BTTS 40%",
+    "H2H 10: 7W 2G 1V, 4.0 goals p/w, O2.5 80%, BTTS 70%",
+    "Odd favoriet: 2.32"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "West Bromwich Albion",
+   "uit": "Sheffield United",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-18T21:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.36,
+   "kans": 0.7497,
+   "value": 0.0196,
+   "uitslag": "gewonnen",
+   "score": "2-0",
+   "verwacht": [
+    1.43,
+    1.26
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "sterke_defensie",
+     "West Bromwich Albion kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.43 – 1.26",
+    "West Bromwich Albion thuis: 1.5 voor / 0.8 tegen, O2.5 30%, BTTS 60%",
+    "Sheffield United uit: 1.5 voor / 1.5 tegen, O2.5 70%, BTTS 80%",
+    "H2H 10: 3W 3G 4V, 2.4 goals p/w, O2.5 30%, BTTS 40%",
+    "Odd favoriet: 2.15"
+   ]
+  },
+  {
+   "datum": "2026-12-18",
+   "lijst": "interessant",
+   "thuis": "Phoenix",
+   "uit": "San Juan Jabloteh",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "aftrap": "2026-12-18T23:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.67,
+   "kans": 0.6381,
+   "value": 0.0656,
+   "uitslag": "gewonnen",
+   "score": "0-8",
+   "verwacht": [
+    1.19,
+    1.97
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 4 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.19 – 1.97",
+    "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
+    "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
+    "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+    "Odd favoriet: 1.80"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

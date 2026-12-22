@@ -1,0 +1,389 @@
+{
+ "datum": "2026-12-21",
+ "samenvatting": {
+  "n": 4,
+  "goed": 3,
+  "raak": 0.75,
+  "verwacht": 0.593,
+  "winst": 1.67,
+  "roi": 0.417
+ },
+ "combis": {
+  "n": 2,
+  "goed": 2,
+  "raak": 1.0,
+  "verwacht": 0.583,
+  "winst": 1.2,
+  "roi": 0.6
+ },
+ "picks": [
+  {
+   "datum": "2026-12-21",
+   "lijst": "interessant",
+   "thuis": "Chelsea",
+   "uit": "Aston Villa",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-21T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.54,
+   "kans": 0.641,
+   "value": -0.0129,
+   "uitslag": "verloren",
+   "score": "0-2",
+   "verwacht": [
+    1.7,
+    1.56
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.16,
+     "kans": 0.8167
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 3.35,
+     "kans": 0.3193
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.7 – 1.56",
+    "Chelsea thuis: 2.2 voor / 1.7 tegen, O2.5 80%, BTTS 70%",
+    "Aston Villa uit: 1.9 voor / 1.8 tegen, O2.5 70%, BTTS 40%",
+    "H2H 10: 3W 2G 5V, 2.6 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-21",
+   "lijst": "double",
+   "odd": 1.45,
+   "kans": 0.6546,
+   "uitslag": "gewonnen",
+   "score": "2-3 · 3-4",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-21",
+     "lijst": "double",
+     "thuis": "Macarthur",
+     "uit": "Central Coast Mariners",
+     "competitie": "Australia A-League",
+     "aftrap": "2026-12-21T09:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.14,
+     "kans": 0.8405,
+     "value": -0.0418,
+     "uitslag": "gewonnen",
+     "score": "2-3",
+     "verwacht": [
+      1.75,
+      1.38
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.75 – 1.38",
+      "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
+      "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+      "Odd favoriet: 1.80"
+     ]
+    },
+    {
+     "datum": "2026-12-21",
+     "lijst": "double",
+     "thuis": "Famalicão",
+     "uit": "Porto",
+     "competitie": "Portugal Liga NOS",
+     "aftrap": "2026-12-21T21:45:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.27,
+     "kans": 0.7788,
+     "value": -0.0109,
+     "uitslag": "gewonnen",
+     "score": "3-4",
+     "verwacht": [
+      1.27,
+      1.78
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "verrassing",
+       "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.27 – 1.78",
+      "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
+      "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
+      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Odd favoriet: 1.37"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-21",
+   "lijst": "triple",
+   "odd": 1.75,
+   "kans": 0.5116,
+   "uitslag": "gewonnen",
+   "score": "2-3 · 2-1 · 3-4",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-21",
+     "lijst": "triple",
+     "thuis": "Macarthur",
+     "uit": "Central Coast Mariners",
+     "competitie": "Australia A-League",
+     "aftrap": "2026-12-21T09:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.14,
+     "kans": 0.8405,
+     "value": -0.0418,
+     "uitslag": "gewonnen",
+     "score": "2-3",
+     "verwacht": [
+      1.75,
+      1.38
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.75 – 1.38",
+      "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
+      "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+      "Odd favoriet: 1.80"
+     ]
+    },
+    {
+     "datum": "2026-12-21",
+     "lijst": "triple",
+     "thuis": "Athletic Club Bilbao",
+     "uit": "Real Betis",
+     "competitie": "Spain La Liga",
+     "aftrap": "2026-12-21T21:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.7816,
+     "value": -0.0543,
+     "uitslag": "gewonnen",
+     "score": "2-1",
+     "verwacht": [
+      1.66,
+      1.38
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "lage_score_context",
+       "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.66 – 1.38",
+      "Athletic Club Bilbao thuis: 1.3 voor / 0.9 tegen, O2.5 40%, BTTS 50%",
+      "Real Betis uit: 2.0 voor / 1.7 tegen, O2.5 50%, BTTS 70%",
+      "H2H 10: 4W 3G 3V, 2.9 goals p/w, O2.5 60%, BTTS 70%",
+      "Odd favoriet: 1.87"
+     ]
+    },
+    {
+     "datum": "2026-12-21",
+     "lijst": "triple",
+     "thuis": "Famalicão",
+     "uit": "Porto",
+     "competitie": "Portugal Liga NOS",
+     "aftrap": "2026-12-21T21:45:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.27,
+     "kans": 0.7788,
+     "value": -0.0109,
+     "uitslag": "gewonnen",
+     "score": "3-4",
+     "verwacht": [
+      1.27,
+      1.78
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "verrassing",
+       "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.27 – 1.78",
+      "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
+      "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
+      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Odd favoriet: 1.37"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-21",
+   "lijst": "interessant",
+   "thuis": "Macarthur",
+   "uit": "Central Coast Mariners",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-21T09:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.61,
+   "kans": 0.6376,
+   "value": 0.0265,
+   "uitslag": "gewonnen",
+   "score": "2-3",
+   "verwacht": [
+    1.75,
+    1.38
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.75 – 1.38",
+    "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
+    "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+    "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+    "Odd favoriet: 1.80"
+   ]
+  },
+  {
+   "datum": "2026-12-21",
+   "lijst": "interessant",
+   "thuis": "Rio Ave FC",
+   "uit": "Benfica",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-21T19:45:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.95,
+   "kans": 0.5263,
+   "value": 0.0263,
+   "uitslag": "gewonnen",
+   "score": "2-5",
+   "verwacht": [
+    1.07,
+    2.13
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (53%): bijna een muntworp"
+    ],
+    [
+     "verrassing",
+     "Uitslag (7 goals) week sterk af van de verwachting (3.2)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.03)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.07 – 2.13",
+    "Rio Ave FC thuis: 1.1 voor / 2.4 tegen, O2.5 70%, BTTS 50%",
+    "Benfica uit: 2.6 voor / 1.2 tegen, O2.5 90%, BTTS 50%",
+    "H2H 10: 0W 2G 8V, 3.3 goals p/w, O2.5 50%, BTTS 50%",
+    "Odd favoriet: 1.03"
+   ]
+  },
+  {
+   "datum": "2026-12-21",
+   "lijst": "value",
+   "thuis": "Famalicão",
+   "uit": "Porto",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-21T21:45:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 2.11,
+   "kans": 0.5674,
+   "value": 0.1972,
+   "uitslag": "gewonnen",
+   "score": "3-4",
+   "verwacht": [
+    1.27,
+    1.78
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (57%) veel positiever dan de bookmaker (45%)"
+    ],
+    [
+     "verrassing",
+     "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.37)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.27 – 1.78",
+    "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
+    "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
+    "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+    "Odd favoriet: 1.37"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

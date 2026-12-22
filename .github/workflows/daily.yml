@@ -45,6 +45,10 @@ jobs:
         run: |
           if [ -n "$DATUM" ]; then python scripts/run_daily.py --datum "$DATUM"; else python scripts/run_daily.py; fi
 
+      - name: Analyse bijwerken
+        if: always()
+        run: python scripts/analyse.py || echo "analyse mislukt"
+
       - name: Resultaat opslaan
         if: always()   # ook bij een fout het runverslag opslaan
         run: |

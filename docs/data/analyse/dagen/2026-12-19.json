@@ -1,0 +1,748 @@
+{
+ "datum": "2026-12-19",
+ "samenvatting": {
+  "n": 15,
+  "goed": 11,
+  "raak": 0.733,
+  "verwacht": 0.698,
+  "winst": 1.54,
+  "roi": 0.103
+ },
+ "combis": {
+  "n": 2,
+  "goed": 1,
+  "raak": 0.5,
+  "verwacht": 0.643,
+  "winst": -0.6,
+  "roi": -0.3
+ },
+ "picks": [
+  {
+   "datum": "2026-12-19",
+   "lijst": "triple",
+   "odd": 1.74,
+   "kans": 0.5752,
+   "uitslag": "verloren",
+   "score": "? · ? · 1-0",
+   "combi": true,
+   "benen": [
+    {
+     "thuis": "Elversberg",
+     "uit": "Hamburger SV",
+     "markt_naam": "Over 1.5",
+     "odd": 1.16,
+     "kans": 0.854,
+     "uitslag": null,
+     "score": null
+    },
+    {
+     "thuis": "Cercle Brugge",
+     "uit": "Zulte-Waregem",
+     "markt_naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.827,
+     "uitslag": null,
+     "score": null
+    },
+    {
+     "datum": "2026-12-19",
+     "lijst": "triple",
+     "thuis": "Vancouver Whitecaps",
+     "uit": "New England Revolution",
+     "competitie": "USA MLS",
+     "aftrap": "2026-12-19T03:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.23,
+     "kans": 0.8145,
+     "value": 0.0018,
+     "uitslag": "verloren",
+     "score": "1-0",
+     "verwacht": [
+      1.84,
+      1.34
+     ],
+     "redenen": [
+      [
+       "pech",
+       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Thuiswinst",
+       "odd": 1.5,
+       "kans": 0.553
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.84 – 1.34",
+      "Vancouver Whitecaps thuis: 3.0 voor / 1.2 tegen, O2.5 80%, BTTS 60%",
+      "New England Revolution uit: 1.6 voor / 1.3 tegen, O2.5 80%, BTTS 60%",
+      "H2H 10: 2W 3G 5V, 3.4 goals p/w, O2.5 70%, BTTS 60%",
+      "Odd favoriet: 1.50"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Mito Hollyhock",
+   "uit": "Tokyo",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-19T06:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7411,
+   "value": -0.0366,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    0.91,
+    1.86
+   ],
+   "redenen": [
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (2.8)"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 46%)"
+    ],
+    [
+     "sterke_defensie",
+     "Tokyo kreeg uit maar 0.5 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Gelijkspel",
+     "odd": 4.4,
+     "kans": 0.2148
+    }
+   ],
+   "signalen": [
+    "Verwacht 0.91 – 1.86",
+    "Mito Hollyhock thuis: 1.0 voor / 1.22 tegen, O2.5 33%, BTTS 44%",
+    "Tokyo uit: 2.3 voor / 0.5 tegen, O2.5 60%, BTTS 40%",
+    "H2H 6: 1W 1G 4V, 3.17 goals p/w, O2.5 33%, BTTS 33%",
+    "Odd favoriet: 1.38"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Vicenza",
+   "uit": "Südtirol",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-19T15:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.38,
+   "kans": 0.7155,
+   "value": -0.0126,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "verwacht": [
+    1.31,
+    1.49
+   ],
+   "redenen": [
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Uitwinst",
+     "odd": 2.75,
+     "kans": 0.3739
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.31 – 1.49",
+    "Vicenza thuis: 0.8 voor / 1.8 tegen, O2.5 50%, BTTS 60%",
+    "Südtirol uit: 1.1 voor / 1.5 tegen, O2.5 40%, BTTS 50%",
+    "H2H 7: 2W 1G 4V, 2.57 goals p/w, O2.5 43%, BTTS 43%",
+    "Odd favoriet: 2.48"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "veilig",
+   "thuis": "Elversberg",
+   "uit": "Hamburger SV",
+   "competitie": "Germany Bundesliga",
+   "aftrap": "2026-12-19T15:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.52,
+   "kans": 0.6787,
+   "value": 0.0316,
+   "uitslag": "verloren",
+   "score": "1-1",
+   "verwacht": [
+    1.93,
+    1.45
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 4 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8536
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.49,
+     "kans": 0.6444
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 4.2,
+     "kans": 0.223
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.93 – 1.45",
+    "Elversberg thuis: 2.9 voor / 1.4 tegen, O2.5 90%, BTTS 70%",
+    "Hamburger SV uit: 1.0 voor / 2.3 tegen, O2.5 70%, BTTS 60%",
+    "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50%",
+    "Odd favoriet: 1.72"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Utrecht",
+   "uit": "Heerenveen",
+   "competitie": "Netherlands Eredivisie",
+   "aftrap": "2026-12-19T21:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.63,
+   "kans": 0.6426,
+   "value": 0.0474,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.53,
+    1.98
+   ],
+   "redenen": [
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (3.5)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.85,
+     "kans": 0.2321
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.53 – 1.98",
+    "Utrecht thuis: 1.9 voor / 2.3 tegen, O2.5 70%, BTTS 80%",
+    "Heerenveen uit: 2.0 voor / 1.5 tegen, O2.5 70%, BTTS 60%",
+    "H2H 10: 6W 3G 1V, 2.9 goals p/w, O2.5 50%, BTTS 70%",
+    "Odd favoriet: 2.30"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "double",
+   "odd": 1.4,
+   "kans": 0.711,
+   "uitslag": "gewonnen",
+   "score": "1-1 · 1-3",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-19",
+     "lijst": "double",
+     "thuis": "Elversberg",
+     "uit": "Hamburger SV",
+     "competitie": "Germany Bundesliga",
+     "aftrap": "2026-12-19T15:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8536,
+     "value": -0.0013,
+     "uitslag": "gewonnen",
+     "score": "1-1",
+     "verwacht": [
+      1.93,
+      1.45
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 4 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.93 – 1.45",
+      "Elversberg thuis: 2.9 voor / 1.4 tegen, O2.5 90%, BTTS 70%",
+      "Hamburger SV uit: 1.0 voor / 2.3 tegen, O2.5 70%, BTTS 60%",
+      "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50%",
+      "Odd favoriet: 1.72"
+     ]
+    },
+    {
+     "datum": "2026-12-19",
+     "lijst": "double",
+     "thuis": "Excelsior",
+     "uit": "AZ",
+     "competitie": "Netherlands Eredivisie",
+     "aftrap": "2026-12-19T16:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.8329,
+     "value": -0.0006,
+     "uitslag": "gewonnen",
+     "score": "1-3",
+     "verwacht": [
+      1.33,
+      1.95
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.33 – 1.95",
+      "Excelsior thuis: 1.2 voor / 2.3 tegen, O2.5 60%, BTTS 50%",
+      "AZ uit: 2.1 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
+      "H2H 10: 2W 2G 6V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Odd favoriet: 1.80"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "value",
+   "thuis": "Wellington Phoenix",
+   "uit": "Auckland",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-19T05:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.91,
+   "kans": 0.5829,
+   "value": 0.1133,
+   "uitslag": "gewonnen",
+   "score": "1-3",
+   "verwacht": [
+    1.38,
+    1.57
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (58%) veel positiever dan de bookmaker (50%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.38 – 1.57",
+    "Wellington Phoenix thuis: 1.5 voor / 1.6 tegen, O2.5 70%, BTTS 60%",
+    "Auckland uit: 2.1 voor / 1.5 tegen, O2.5 70%, BTTS 80%",
+    "H2H 7: 0W 1G 6V, 3.43 goals p/w, O2.5 71%, BTTS 57%",
+    "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Kyoto Sanga",
+   "uit": "Fagiano Okayama",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-19T05:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.35,
+   "kans": 0.7696,
+   "value": 0.039,
+   "uitslag": "gewonnen",
+   "score": "5-1",
+   "verwacht": [
+    1.53,
+    1.2
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (6 goals) week sterk af van de verwachting (2.7)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.53 – 1.2",
+    "Kyoto Sanga thuis: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
+    "Fagiano Okayama uit: 1.2 voor / 1.3 tegen, O2.5 60%, BTTS 90%",
+    "H2H 10: 5W 2G 3V, 2.7 goals p/w, O2.5 50%, BTTS 40%",
+    "Odd favoriet: 2.44"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "veilig",
+   "thuis": "Avispa Fukuoka",
+   "uit": "Shimizu S-Pulse",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-19T06:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.52,
+   "kans": 0.7118,
+   "value": 0.082,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.36,
+    1.37
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (71%) veel positiever dan de bookmaker (63%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.36 – 1.37",
+    "Avispa Fukuoka thuis: 1.2 voor / 1.5 tegen, O2.5 60%, BTTS 70%",
+    "Shimizu S-Pulse uit: 0.7 voor / 1.7 tegen, O2.5 40%, BTTS 40%",
+    "H2H 10: 1W 4G 5V, 2.6 goals p/w, O2.5 50%, BTTS 70%",
+    "Odd favoriet: 2.65"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Kashima Antlers",
+   "uit": "Tokyo Verdy",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-19T07:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.33,
+   "kans": 0.7448,
+   "value": -0.0094,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "verwacht": [
+    1.68,
+    1.15
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.68 – 1.15",
+    "Kashima Antlers thuis: 1.8 voor / 1.0 tegen, O2.5 40%, BTTS 60%",
+    "Tokyo Verdy uit: 0.8 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
+    "H2H 7: 4W 1G 2V, 3.0 goals p/w, O2.5 57%, BTTS 43%",
+    "Odd favoriet: 1.58"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Kawasaki Frontale",
+   "uit": "Kashiwa Reysol",
+   "competitie": "Japan J1 League",
+   "aftrap": "2026-12-19T08:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.62,
+   "kans": 0.6495,
+   "value": 0.0522,
+   "uitslag": "gewonnen",
+   "score": "4-0",
+   "verwacht": [
+    1.55,
+    1.76
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.55 – 1.76",
+    "Kawasaki Frontale thuis: 2.0 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
+    "Kashiwa Reysol uit: 1.7 voor / 1.1 tegen, O2.5 50%, BTTS 50%",
+    "H2H 10: 3W 2G 5V, 4.8 goals p/w, O2.5 80%, BTTS 90%",
+    "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Sepsi",
+   "uit": "Csikszereda",
+   "competitie": "Romania Liga I",
+   "aftrap": "2026-12-19T12:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.31,
+   "kans": 0.7452,
+   "value": -0.0238,
+   "uitslag": "gewonnen",
+   "score": "4-1",
+   "verwacht": [
+    1.49,
+    1.3
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 2 onderlinge duels"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 37%)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.49 – 1.3",
+    "Sepsi thuis: 0.89 voor / 1.67 tegen, O2.5 44%, BTTS 44%",
+    "Csikszereda uit: 0.4 voor / 2.1 tegen, O2.5 30%, BTTS 30%",
+    "H2H 2: 0W 2G 0V, 0.0 goals p/w, O2.5 0%, BTTS 0%",
+    "Odd favoriet: 1.74"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "veilig",
+   "thuis": "Karlsruher SC",
+   "uit": "Dynamo Dresden",
+   "competitie": "Germany 2. Bundesliga",
+   "aftrap": "2026-12-19T13:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.55,
+   "kans": 0.6566,
+   "value": 0.0177,
+   "uitslag": "gewonnen",
+   "score": "3-4",
+   "verwacht": [
+    1.59,
+    1.66
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (7 goals) week sterk af van de verwachting (3.2)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.59 – 1.66",
+    "Karlsruher SC thuis: 1.3 voor / 1.5 tegen, O2.5 70%, BTTS 50%",
+    "Dynamo Dresden uit: 1.1 voor / 2.3 tegen, O2.5 80%, BTTS 70%",
+    "H2H 10: 2W 5G 3V, 4.1 goals p/w, O2.5 80%, BTTS 70%",
+    "Odd favoriet: 2.30"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Amarante",
+   "uit": "GD Chaves",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-19T15:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.35,
+   "kans": 0.754,
+   "value": 0.0179,
+   "uitslag": "gewonnen",
+   "score": "0-2",
+   "verwacht": [
+    1.62,
+    1.26
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.62 – 1.26",
+    "Amarante thuis: 1.14 voor / 1.14 tegen, O2.5 43%, BTTS 71%",
+    "GD Chaves uit: 1.5 voor / 2.3 tegen, O2.5 70%, BTTS 70%",
+    "Odd favoriet: 2.32"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "value",
+   "thuis": "Manchester City",
+   "uit": "Hull City",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-19T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.92,
+   "kans": 0.5797,
+   "value": 0.113,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "verwacht": [
+    1.85,
+    1.31
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "tegen_bookmaker",
+     "Model (58%) veel positiever dan de bookmaker (50%)"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.22)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.85 – 1.31",
+    "Manchester City thuis: 2.4 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
+    "Hull City uit: 1.4 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
+    "H2H 10: 7W 2G 1V, 3.5 goals p/w, O2.5 60%, BTTS 70%",
+    "Odd favoriet: 1.22"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Derby County",
+   "uit": "Lincoln City",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-19T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.35,
+   "kans": 0.7419,
+   "value": 0.0016,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.43,
+    1.43
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.43 – 1.43",
+    "Derby County thuis: 1.0 voor / 1.5 tegen, O2.5 60%, BTTS 40%",
+    "Lincoln City uit: 0.9 voor / 1.7 tegen, O2.5 60%, BTTS 40%",
+    "H2H 6: 2W 2G 2V, 2.17 goals p/w, O2.5 33%, BTTS 50%",
+    "Odd favoriet: 2.40"
+   ]
+  },
+  {
+   "datum": "2026-12-19",
+   "lijst": "interessant",
+   "thuis": "Valencia CF",
+   "uit": "RCD Espanyol",
+   "competitie": "Spain La Liga",
+   "aftrap": "2026-12-19T16:15:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.33,
+   "kans": 0.7515,
+   "value": -0.0004,
+   "uitslag": "gewonnen",
+   "score": "0-2",
+   "verwacht": [
+    1.38,
+    1.33
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.38 – 1.33",
+    "Valencia CF thuis: 0.8 voor / 1.7 tegen, O2.5 50%, BTTS 50%",
+    "RCD Espanyol uit: 1.3 voor / 1.2 tegen, O2.5 60%, BTTS 70%",
+    "H2H 10: 3W 6G 1V, 3.0 goals p/w, O2.5 60%, BTTS 90%",
+    "Odd favoriet: 2.20"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
