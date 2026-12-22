@@ -463,19 +463,23 @@ def main():
 
     # 4. kandidaten en selectie
     candidates = []
-    UPGRADE = {"over15": ["over25", "over25_btts"], "over25": ["over25_btts"], "btts": ["over25_btts"],
+    UPGRADE = {"over15": ["over25", "over25_btts"], "over25": ["over25_btts", "btts_fav"], "btts": ["over25_btts", "btts_fav"],
                "1": ["btts_thuiswin"], "2": ["btts_uitwin"], "1X": ["1"], "X2": ["2"],
                "thuis_over15": ["thuis_over25"], "uit_over15": ["uit_over25"]}
 
     def upgrade(a, k):
-        """Verwante markt met een hogere odd (bijv. over 2.5 → over 2.5 + BTTS)."""
+        """Tot 2 verwante markten met een hogere odd (bijv. BTTS → over 2.5 + BTTS of favoriet wint + BTTS)."""
+        pp = a.get("p") or {}
+        out = []
         for u in UPGRADE.get(k, []):
-            kans = (a.get("p") or {}).get(u)
-            if kans and kans >= 0.35:
+            if u == "btts_fav":
+                u = "btts_thuiswin" if pp.get("1", 0) >= pp.get("2", 0) else "btts_uitwin"
+            kans = pp.get(u)
+            if kans and kans >= 0.28:
                 odd = a["odds"].get(u)
-                return {"markt": u, "naam": naam(u, a), "kans": round(kans, 4), "fair": round(1 / kans, 2),
-                        "odd": round(odd, 2) if odd else None, "value": round(kans * odd - 1, 4) if odd else None}
-        return None
+                out.append({"markt": u, "naam": naam(u, a), "kans": round(kans, 4), "fair": round(1 / kans, 2),
+                            "odd": round(odd, 2) if odd else None, "value": round(kans * odd - 1, 4) if odd else None})
+        return out[:2] or None
 
     for a in analysed:
         if a.get("gestart"):

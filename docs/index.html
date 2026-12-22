@@ -309,7 +309,7 @@ function pickCard(p, i, key) {
     <div class="vs">${esc(p.thuis)}<i>v</i>${esc(p.uit)}</div>
     <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
     <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans ${pct(p.kans, 1)} · fair ${(1 / p.kans).toFixed(2)} · value <span class="${p.value >= 0 ? "pos" : "neg"}">${sgn(p.value)}</span></small></div><div class="odd">${p.odd.toFixed(2)}</div></div>
-    ${p.upgrade ? `<div class="upg"><span>Hogere odd, lagere kans</span><b>${esc(p.upgrade.naam)}</b><small>Kans ${pct(p.upgrade.kans)} · ${p.upgrade.odd ? `odd ${p.upgrade.odd.toFixed(2)} · value <span class="${p.upgrade.value >= 0 ? "pos" : "neg"}">${sgn(p.upgrade.value)}</span>` : `fair odd ${p.upgrade.fair.toFixed(2)} (geen odds beschikbaar)`}</small></div>` : ""}
+    ${[].concat(p.upgrade || []).map(u => `<div class="upg"><span>Hogere odd, lagere kans</span><b>${esc(u.naam)}</b><small>Kans ${pct(u.kans)} · ${u.odd ? `odd ${u.odd.toFixed(2)} · value <span class="${u.value >= 0 ? "pos" : "neg"}">${sgn(u.value)}</span>` : `fair odd ${u.fair.toFixed(2)} (geen odds beschikbaar)`}</small></div>`).join("")}
     <div>${p.h2h_ok ? `<span class="pill p-grey">H2H ${p.h2h_aantal}</span>` : `<span class="pill p-gold">H2H ${p.h2h_aantal} (&lt;5)</span>`}${
       p.blessures ? (n => `<span class="pill ${n ? "p-gold" : "p-grey"}">${n ? n + " afwezig" : "geen blessures"}</span>`)((p.blessures.thuis?.length || 0) + (p.blessures.uit?.length || 0)) : ""}${
       p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
