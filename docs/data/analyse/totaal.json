@@ -1,6 +1,7 @@
 {
- "bijgewerkt": "2026-12-21",
+ "bijgewerkt": "2026-12-22",
  "dagen": [
+  "2026-12-22",
   "2026-12-21",
   "2026-12-20",
   "2026-12-19",
@@ -11,12 +12,12 @@
   "2026-12-14"
  ],
  "losse_picks": {
-  "n": 69,
-  "goed": 41,
-  "raak": 0.594,
-  "verwacht": 0.655,
-  "winst": -4.84,
-  "roi": -0.07
+  "n": 70,
+  "goed": 42,
+  "raak": 0.6,
+  "verwacht": 0.653,
+  "winst": -4.01,
+  "roi": -0.057
  },
  "combis": {
   "n": 13,
@@ -28,12 +29,12 @@
  },
  "per_lijst": {
   "interessant": {
-   "n": 56,
-   "goed": 34,
-   "raak": 0.607,
-   "verwacht": 0.659,
-   "winst": -4.3,
-   "roi": -0.077
+   "n": 57,
+   "goed": 35,
+   "raak": 0.614,
+   "verwacht": 0.657,
+   "winst": -3.47,
+   "roi": -0.061
   },
   "veilig": {
    "n": 7,
@@ -70,12 +71,12 @@
    "roi": -0.073
   },
   "Beide teams scoren": {
-   "n": 16,
-   "goed": 7,
-   "raak": 0.438,
-   "verwacht": 0.589,
-   "winst": -3.28,
-   "roi": -0.205
+   "n": 17,
+   "goed": 8,
+   "raak": 0.471,
+   "verwacht": 0.585,
+   "winst": -2.45,
+   "roi": -0.144
   },
   "Dubbele kans X2": {
    "n": 3,
@@ -128,12 +129,12 @@
    "roi": 0.175
   },
   "<55%": {
-   "n": 8,
-   "goed": 4,
-   "raak": 0.5,
-   "verwacht": 0.535,
-   "winst": -0.59,
-   "roi": -0.074
+   "n": 9,
+   "goed": 5,
+   "raak": 0.556,
+   "verwacht": 0.534,
+   "winst": 0.24,
+   "roi": 0.027
   }
  },
  "per_competitie": {
@@ -153,6 +154,14 @@
    "winst": 0.62,
    "roi": 0.089
   },
+  "Portugal Liga NOS": {
+   "n": 5,
+   "goed": 4,
+   "raak": 0.8,
+   "verwacht": 0.595,
+   "winst": 2.31,
+   "roi": 0.462
+  },
   "Portugal LigaPro": {
    "n": 5,
    "goed": 4,
@@ -168,14 +177,6 @@
    "verwacht": 0.691,
    "winst": -0.88,
    "roi": -0.176
-  },
-  "Portugal Liga NOS": {
-   "n": 4,
-   "goed": 3,
-   "raak": 0.75,
-   "verwacht": 0.611,
-   "winst": 1.48,
-   "roi": 0.37
   },
   "England EFL League One": {
    "n": 4,
@@ -345,11 +346,11 @@
   },
   "btts_vs_favoriet": {
    "fout": 5,
-   "goed": 4
+   "goed": 5
   },
   "muntworp": {
    "fout": 4,
-   "goed": 4
+   "goed": 5
   },
   "tegen_bookmaker": {
    "fout": 4,
@@ -357,7 +358,7 @@
   },
   "bevestigd": {
    "fout": 0,
-   "goed": 41
+   "goed": 42
   },
   "h2h_tegen": {
    "fout": 0,

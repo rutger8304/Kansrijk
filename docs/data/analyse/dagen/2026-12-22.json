@@ -1,0 +1,64 @@
+{
+ "datum": "2026-12-22",
+ "samenvatting": {
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.529,
+  "winst": 0.83,
+  "roi": 0.83
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "picks": [
+  {
+   "datum": "2026-12-22",
+   "lijst": "interessant",
+   "thuis": "Sporting CP",
+   "uit": "GD Estoril Praia",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-22T21:45:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.83,
+   "kans": 0.5295,
+   "value": -0.0311,
+   "uitslag": "gewonnen",
+   "score": "3-1",
+   "verwacht": [
+    2.01,
+    0.99
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (53%): bijna een muntworp"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.13)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 2.01 – 0.99",
+    "Sporting CP thuis: 2.2 voor / 1.5 tegen, O2.5 80%, BTTS 80%",
+    "GD Estoril Praia uit: 0.7 voor / 2.1 tegen, O2.5 50%, BTTS 60%",
+    "H2H 10: 10W 0G 0V, 2.6 goals p/w, O2.5 50%, BTTS 20%",
+    "Odd favoriet: 1.13"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
