@@ -16,7 +16,88 @@
   "winst": 1.16,
   "roi": 0.58
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Volendam – Emmen",
+   "competitie": "Netherlands Eerste Divisie",
+   "markt": "Over 1.5",
+   "kans": 0.897,
+   "odd": 1.05,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Bayern München – Werder Bremen",
+   "competitie": "Germany Bundesliga",
+   "markt": "Over 1.5",
+   "kans": 0.864,
+   "odd": 1.05,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "La Horquetta Rangers – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.848,
+   "odd": null,
+   "score": "0-7"
+  },
+  {
+   "wedstrijd": "Frosinone – Lazio",
+   "competitie": "Italy Serie A",
+   "markt": "Over 1.5",
+   "kans": 0.842,
+   "odd": 1.1,
+   "score": "2-6"
+  },
+  {
+   "wedstrijd": "PSV II – Eindhoven",
+   "competitie": "Netherlands Eerste Divisie",
+   "markt": "Over 1.5",
+   "kans": 0.841,
+   "odd": 1.06,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Lecce – Inter Milan",
+   "competitie": "Italy Serie A",
+   "markt": "Over 1.5",
+   "kans": 0.833,
+   "odd": 1.1,
+   "score": "1-5"
+  },
+  {
+   "wedstrijd": "Lecce – Inter Milan",
+   "competitie": "Italy Serie A",
+   "markt": "Dubbele kans X2",
+   "kans": 0.831,
+   "odd": null,
+   "score": "1-5"
+  },
+  {
+   "wedstrijd": "Aarau – Winterthur",
+   "competitie": "Switzerland Challenge League",
+   "markt": "Over 1.5",
+   "kans": 0.826,
+   "odd": 1.16,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Bayern München – Werder Bremen",
+   "competitie": "Germany Bundesliga",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.825,
+   "odd": null,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "La Horquetta Rangers – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.823,
+   "odd": null,
+   "score": "0-7"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-18",

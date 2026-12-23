@@ -16,7 +16,88 @@
   "winst": 0,
   "roi": null
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Sporting Braga – Academico Viseu",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.812,
+   "odd": null,
+   "score": "3-2"
+  },
+  {
+   "wedstrijd": "Sporting Braga – Academico Viseu",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Over 1.5",
+   "kans": 0.782,
+   "odd": 1.14,
+   "score": "3-2"
+  },
+  {
+   "wedstrijd": "Porto II – Sporting CP II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.779,
+   "odd": 1.21,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Mansfield Town – Leyton Orient",
+   "competitie": "England EFL League One",
+   "markt": "Over 1.5",
+   "kans": 0.75,
+   "odd": 1.21,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Porto II – Sporting CP II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Dubbele kans X2",
+   "kans": 0.709,
+   "odd": null,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Mansfield Town – Leyton Orient",
+   "competitie": "England EFL League One",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.662,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Mansfield Town – Leyton Orient",
+   "competitie": "England EFL League One",
+   "markt": "Dubbele kans X2",
+   "kans": 0.597,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Sporting Braga – Academico Viseu",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Thuiswinst",
+   "kans": 0.587,
+   "odd": 1.44,
+   "score": "3-2"
+  },
+  {
+   "wedstrijd": "Sporting Braga – Academico Viseu",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Over 2.5",
+   "kans": 0.565,
+   "odd": 1.57,
+   "score": "3-2"
+  },
+  {
+   "wedstrijd": "Porto II – Sporting CP II",
+   "competitie": "Portugal LigaPro",
+   "markt": "BTTS",
+   "kans": 0.554,
+   "odd": 1.57,
+   "score": "1-2"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-22",

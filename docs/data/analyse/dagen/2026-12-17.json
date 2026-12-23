@@ -16,7 +16,88 @@
   "winst": 1.15,
   "roi": 0.575
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Al Hilal – Abha",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.902,
+   "odd": null,
+   "score": "1-0"
+  },
+  {
+   "wedstrijd": "Nordsjælland – KuPS",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.886,
+   "odd": null,
+   "score": "5-1"
+  },
+  {
+   "wedstrijd": "Sporting Braga – Egnatia Rrogozhinë",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.824,
+   "odd": null,
+   "score": "4-2"
+  },
+  {
+   "wedstrijd": "Borac Banja Luka – Riga",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Over 1.5",
+   "kans": 0.804,
+   "odd": 1.17,
+   "score": "0-6"
+  },
+  {
+   "wedstrijd": "Al Riyadh – Al Ittihad",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 1.5",
+   "kans": 0.803,
+   "odd": 1.17,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Red Star Belgrade – Trabzonspor",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Over 1.5",
+   "kans": 0.803,
+   "odd": 1.17,
+   "score": "2-1"
+  },
+  {
+   "wedstrijd": "Sporting Braga – Egnatia Rrogozhinë",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Over 1.5",
+   "kans": 0.801,
+   "odd": 1.13,
+   "score": "4-2"
+  },
+  {
+   "wedstrijd": "Al Riyadh – Al Ittihad",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.8,
+   "odd": null,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Ajax – Getafe CF",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Over 1.5",
+   "kans": 0.8,
+   "odd": 1.14,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "KAA Gent – Brann",
+   "competitie": "Europe UEFA Europa Conference League",
+   "markt": "Over 1.5",
+   "kans": 0.799,
+   "odd": 1.14,
+   "score": "2-0"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-17",

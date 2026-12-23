@@ -16,7 +16,32 @@
   "winst": -0.51,
   "roi": -0.255
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Central – Carnbee/Mt. Pleasant",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.664,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Central – Carnbee/Mt. Pleasant",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.633,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Central – Carnbee/Mt. Pleasant",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.612,
+   "odd": null,
+   "score": "1-1"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-16",

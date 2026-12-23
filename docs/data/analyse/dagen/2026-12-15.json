@@ -16,7 +16,88 @@
   "winst": -1,
   "roi": -1.0
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Al Ahli – Al Ittifaq",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.84,
+   "odd": 1.07,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Al Hazm – Al Quadisiya",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.831,
+   "odd": 1.11,
+   "score": "1-6"
+  },
+  {
+   "wedstrijd": "Al Hazm – Al Quadisiya",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 1.5",
+   "kans": 0.83,
+   "odd": 1.07,
+   "score": "1-6"
+  },
+  {
+   "wedstrijd": "Al Ahli – Al Ittifaq",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 1.5",
+   "kans": 0.808,
+   "odd": 1.08,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Al Ahli – Al Ittifaq",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 2.5",
+   "kans": 0.641,
+   "odd": 1.4,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Al Hazm – Al Quadisiya",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Uitploeg over 1.5",
+   "kans": 0.607,
+   "odd": 1.33,
+   "score": "1-6"
+  },
+  {
+   "wedstrijd": "Al Hazm – Al Quadisiya",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Uitwinst",
+   "kans": 0.604,
+   "odd": 1.35,
+   "score": "1-6"
+  },
+  {
+   "wedstrijd": "Al Hazm – Al Quadisiya",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 2.5",
+   "kans": 0.603,
+   "odd": 1.34,
+   "score": "1-6"
+  },
+  {
+   "wedstrijd": "Al Ahli – Al Ittifaq",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Thuisploeg over 1.5",
+   "kans": 0.6,
+   "odd": 1.3,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Al Ahli – Al Ittifaq",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Thuiswinst",
+   "kans": 0.587,
+   "odd": 1.3,
+   "score": "3-1"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-15",

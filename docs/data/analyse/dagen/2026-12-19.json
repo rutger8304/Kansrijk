@@ -16,7 +16,88 @@
   "winst": -0.6,
   "roi": -0.3
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Grasshopper – Luzern",
+   "competitie": "Switzerland Super League",
+   "markt": "Over 1.5",
+   "kans": 0.908,
+   "odd": 1.05,
+   "score": "3-2"
+  },
+  {
+   "wedstrijd": "Bayer Leverkusen – Eintracht Frankfurt",
+   "competitie": "Germany Bundesliga",
+   "markt": "Over 1.5",
+   "kans": 0.902,
+   "odd": 1.02,
+   "score": "4-1"
+  },
+  {
+   "wedstrijd": "FC Barcelona – Real Sociedad",
+   "competitie": "Spain La Liga",
+   "markt": "Over 1.5",
+   "kans": 0.882,
+   "odd": 1.02,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "VVV – Utrecht II",
+   "competitie": "Netherlands Eerste Divisie",
+   "markt": "Over 1.5",
+   "kans": 0.88,
+   "odd": 1.05,
+   "score": "2-3"
+  },
+  {
+   "wedstrijd": "Coleraine – Bangor",
+   "competitie": "Northern Ireland NIFL Premiership",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.873,
+   "odd": null,
+   "score": "4-0"
+  },
+  {
+   "wedstrijd": "Galatasaray – Alanyaspor",
+   "competitie": "Turkey Süper Lig",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.87,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "FC Barcelona – Real Sociedad",
+   "competitie": "Spain La Liga",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.866,
+   "odd": null,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Sevilla FC – Racing Santander",
+   "competitie": "Spain La Liga",
+   "markt": "Over 1.5",
+   "kans": 0.852,
+   "odd": 1.13,
+   "score": "4-0"
+  },
+  {
+   "wedstrijd": "RB Leipzig – Borussia Dortmund",
+   "competitie": "Germany Bundesliga",
+   "markt": "Over 1.5",
+   "kans": 0.852,
+   "odd": 1.04,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "Konyaspor – Eyüpspor",
+   "competitie": "Turkey Süper Lig",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.85,
+   "odd": null,
+   "score": "1-0"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-19",

@@ -16,7 +16,88 @@
   "winst": 1.12,
   "roi": 0.56
  },
- "gemist": [],
+ "gemist": [
+  {
+   "wedstrijd": "Olympiakos Piraeus – Panaitolikos",
+   "competitie": "Greece Super League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.901,
+   "odd": null,
+   "score": "4-0"
+  },
+  {
+   "wedstrijd": "Panathinaikos – Iraklis Thessaloniki",
+   "competitie": "Greece Super League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.885,
+   "odd": null,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "PSV – PEC Zwolle",
+   "competitie": "Netherlands Eredivisie",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.883,
+   "odd": null,
+   "score": "1-0"
+  },
+  {
+   "wedstrijd": "Deportivo La Coruña – Real Madrid",
+   "competitie": "Spain La Liga",
+   "markt": "Over 1.5",
+   "kans": 0.881,
+   "odd": 1.08,
+   "score": "0-3"
+  },
+  {
+   "wedstrijd": "Vaduz – Lugano",
+   "competitie": "Switzerland Super League",
+   "markt": "Over 1.5",
+   "kans": 0.869,
+   "odd": 1.04,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Atalanta – Napoli",
+   "competitie": "Italy Serie A",
+   "markt": "Over 1.5",
+   "kans": 0.868,
+   "odd": 1.07,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Deportivo La Coruña – Real Madrid",
+   "competitie": "Spain La Liga",
+   "markt": "Dubbele kans X2",
+   "kans": 0.867,
+   "odd": null,
+   "score": "0-3"
+  },
+  {
+   "wedstrijd": "Beşiktaş – Rizespor",
+   "competitie": "Turkey Süper Lig",
+   "markt": "Over 1.5",
+   "kans": 0.867,
+   "odd": 1.1,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Feyenoord – Twente",
+   "competitie": "Netherlands Eredivisie",
+   "markt": "Over 1.5",
+   "kans": 0.847,
+   "odd": 1.08,
+   "score": "1-4"
+  },
+  {
+   "wedstrijd": "Arsenal – Manchester United",
+   "competitie": "England Premier League",
+   "markt": "Over 1.5",
+   "kans": 0.847,
+   "odd": 1.09,
+   "score": "3-2"
+  }
+ ],
  "picks": [
   {
    "datum": "2026-12-20",
