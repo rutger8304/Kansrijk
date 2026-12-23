@@ -1,0 +1,116 @@
+{
+ "datum": "2026-12-23",
+ "samenvatting": {
+  "n": 1,
+  "goed": 0,
+  "raak": 0.0,
+  "verwacht": 0.521,
+  "winst": -1,
+  "roi": -1.0
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "gemist": [
+  {
+   "wedstrijd": "CD Tondela – Benfica II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.768,
+   "odd": 1.14,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "CD Tondela – Benfica II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.694,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Portimonense – Lusitania Lourosa",
+   "competitie": "Portugal LigaPro",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.671,
+   "odd": null,
+   "score": "1-0"
+  },
+  {
+   "wedstrijd": "CD Tondela – Benfica II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Dubbele kans X2",
+   "kans": 0.562,
+   "odd": null,
+   "score": "2-2"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2026-12-23",
+   "lijst": "interessant",
+   "thuis": "Olympiakos Piraeus",
+   "uit": "AEK Athens",
+   "competitie": "Greece Super League",
+   "aftrap": "2026-12-23T19:00:00+01:00",
+   "markt": "1",
+   "markt_naam": "Thuiswinst",
+   "odd": 1.83,
+   "kans": 0.5211,
+   "value": -0.0464,
+   "uitslag": "verloren",
+   "score": "1-1",
+   "verwacht": [
+    1.86,
+    1.21
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (52%): bijna een muntworp"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7639
+    },
+    {
+     "naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.7588
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.7,
+     "kans": 0.5304
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.4789
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.65,
+     "kans": 0.2428
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.86 – 1.21",
+    "Olympiakos Piraeus thuis: 2.3 voor / 0.9 tegen, O2.5 50%, BTTS 40%",
+    "AEK Athens uit: 1.0 voor / 1.4 tegen, O2.5 40%, BTTS 50%",
+    "H2H 10: 6W 2G 2V, 2.4 goals p/w, O2.5 20%, BTTS 30%",
+    "Odd favoriet: 1.83"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
