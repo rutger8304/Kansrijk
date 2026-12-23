@@ -60,6 +60,9 @@
    ]
   }
  ],
- "verhaal": null,
- "lessen": []
+ "verhaal": "Een rustige dag met maar één pick: Sporting CP – Estoril, beide teams scoren, werd 3-1 en dus goed. Dat leverde 0,83 unit op. Het model gaf deze pick maar 53% kans, dus dit was vooraf bijna een muntworp en de winst zegt weinig over hoe goed het model is.\n\nDe signalen vooraf waren tegenstrijdig. Sporting scoort thuis veel (2,2 per wedstrijd, BTTS 80%) en Estoril krijgt uit veel tegen, maar Sporting was met een odd van 1,13 een zware favoriet en in de laatste tien onderlinge duels scoorden beide teams maar in 20%. Het model zag zelf ook een licht negatieve value (-3%). Dat Estoril toch scoorde, viel mee.\n\nOver alle dagen samen blijft beide teams scoren de zwakste markt: 8 van 17 goed (47%), terwijl het model gemiddeld 59% verwachtte, goed voor -2,45 unit. Het waarschuwingssignaal 'BTTS tegen een grote favoriet' kwam in totaal 5 keer bij goede en 5 keer bij foute picks voor, dus daar valt nog geen onderscheid uit te halen.\n\nIn totaal staat het model nu op 42 van 70 losse picks goed (60%) tegen 65% verwacht, en -4,01 unit. Het model is dus nog steeds iets te optimistisch, maar het aantal picks is te klein om dat hard te maken.",
+ "lessen": [
+  "Eén winnende pick rond 53% kans zegt weinig; beide teams scoren blijft over 17 picks achter (47% raak tegen 59% verwacht).",
+  "Het signaal 'BTTS tegen een grote favoriet' maakt nog geen verschil (5 goed, 5 fout); bij de evaluatie na 100 picks bekijken of het wel iets voorspelt."
+ ]
 }

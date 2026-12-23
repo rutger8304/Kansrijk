@@ -671,6 +671,11 @@
    ]
   }
  ],
- "verhaal": null,
- "lessen": []
+ "verhaal": "Een drukke dag met 12 losse picks: 8 goed en 4 fout, samen -0,18 unit. Het model verwachtte gemiddeld 70% raak, dus ongeveer 8 of 9 goede picks. Het resultaat past daarmee bij de kansen. Beide combi's kwamen uit (+1,12 unit).\n\nAlle vier de fouten eindigden met 0 of 1 goal. OFI – Kalamata (over 1.5, 78%, 1-0) had de meeste waarschuwingen: OFI kreeg thuis weinig tegen (0,8) en had thuis maar 30% over 2.5, en de onderlinge vergelijking bestond uit één wedstrijd met 7 goals. Die ene uitschieter heeft de verwachting waarschijnlijk omhoog getrokken. Aris – AEK (over 1.5, 75%, 0-0) en Getafe – Levante (over 1.5, 73%, 1-0) hadden geen sterke waarschuwing; bij Getafe wezen de onderlinge duels (2,2 goals, BTTS 30%) wel op een gesloten wedstrijd. Torino – Cagliari (over 2.5, value-pick, 1-0) was een pick waarbij het model (56%) duidelijk positiever was dan de bookmaker. Bij alle vier kwam dubbele kans 1X of X2 wel uit.\n\nWat goed ging: 7 van de 10 over 1.5-picks en de over 2.5 bij Westerlo – Gent (3-2) kwamen uit, net als de BTTS-value-pick bij Torreense – Feirense (1-1). Drie fouten uit tien over 1.5-picks rond 75% is precies wat je bij die kansen mag verwachten.\n\nPatronen in het totaal: picks met weinig onderlinge duels (H2H) gingen 11 keer fout en 8 keer goed, en Griekse wedstrijden staan op 0 van 3. De kansband 60-70% blijft het zwakst: 9 van 20 goed (45%) tegen 64% verwacht. Opvallend is dat de kansenscan juist under-markten en 'BTTS nee' vaker ziet uitkomen dan het model verwacht; dat sluit aan bij de fouten van vandaag.",
+ "lessen": [
+  "Bij OFI – Kalamata bestond de H2H uit één wedstrijd met 7 goals; 'weinig H2H' staat in totaal vaker bij fouten (11) dan bij goede picks (8). Bij de evaluatie na 100 picks bekijken of een korte H2H minder mee moet tellen.",
+  "Drie fouten uit tien over 1.5-picks rond 75% is normale spreiding, geen modelfout.",
+  "De kansband 60-70% blijft achter (45% raak tegen 64% verwacht, 20 picks) en de kansenscan ziet under- en BTTS-nee-markten boven verwachting; meenemen bij de evaluatie na 100 picks.",
+  "Griekse wedstrijden staan op 0 van 3; nog veel te weinig voor een conclusie."
+ ]
 }
