@@ -1,11 +1,11 @@
 {
- "tijd": "2026-12-24T17:54+01:00",
- "datum": "2026-12-24",
+ "tijd": "2026-12-25T00:22+01:00",
+ "datum": "2026-12-25",
  "log": [
   "Competities in je pakket: 48 (735 seizoenen)",
   "Competitiedata: 1035 teams",
   "Afgerekend: 0 picks",
-  "0 wedstrijden op 2026-12-24",
+  "0 wedstrijden op 2026-12-25",
   "API-Football: 0 verzoeken deze run, 0 vandaag",
   "Klaar: {'veilig': 0, 'value': 0, 'specials': 0, 'interessant': 0} {} 0 wedstrijdprofielen"
  ],
@@ -8097,7 +8097,7 @@
   {
    "pad": "todays-matches",
    "params": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "timezone": "Europe/Amsterdam",
     "page": 1
    },
