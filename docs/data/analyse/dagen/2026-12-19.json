@@ -865,6 +865,10 @@
    ]
   }
  ],
- "verhaal": null,
- "lessen": []
+ "verhaal": "Op 19 december gingen 11 van de 15 losse picks goed (73%), terwijl het model gemiddeld 70% verwachtte. Dat leverde +1,54 units op. Van de twee combi's ging de dubbele goed en de triple fout, samen −0,6 units. Dit past netjes bij de kansen die het model gaf.\n\nTwee over 1.5-picks gingen fout. Mito Hollyhock – Tokyo eindigde 0-0, terwijl er 2,8 goals verwacht werden. Vooraf waren er wel waarschuwingen: de thuis/uit-cijfers wezen op weinig goals (over 2.5 gemiddeld 46%) en Tokyo kreeg uit maar 0,5 goals per wedstrijd tegen. Dubbele kans X2 (84%) was wel uitgekomen. Vicenza – Südtirol (0-1) had hetzelfde signaal (over 2.5 gemiddeld 45%), en daar kwam X2 (65%) uit. Bij beide wedstrijden had het model de lage-score-waarschuwing dus zwaarder mogen laten wegen.\n\nTwee over 2.5-picks gingen ook fout. Elversberg – Hamburger SV (1-1, lijst 'veilig') rustte op maar 4 onderlinge duels; over 1.5 en beide teams scoren kwamen daar wel uit. Utrecht – Heerenveen werd 0-0 bij 3,5 verwachte goals, zonder duidelijke waarschuwing vooraf: dat is pech. De triple-combi viel om door Vancouver – New England (1-0) bij een over 1.5 van 81%.\n\nWat goed ging: de Japanse over 1.5- en over 2.5-picks gingen allemaal goed (4 van 4 deze dag), net als de twee value-picks (Wellington – Auckland over 2.5 en Manchester City – Hull beide teams scoren). In het totaal blijft het model wel iets te optimistisch: 59% raak tegen 65% verwacht over 71 picks. De picks met 60-70% kans blijven het meest achter (45% raak tegen 64% verwacht, 20 picks), en twee van de vier fouten van vandaag zaten in die band. 'Lage score-context' staat in totaal 5 keer bij fouten en 4 keer bij goede picks; dat is nog geen duidelijk verschil.",
+ "lessen": [
+  "Beide over 1.5-fouten (Mito – Tokyo, Vicenza – Südtirol) hadden vooraf thuis/uit-cijfers die op weinig goals wezen (over 2.5 rond 45%); bij de evaluatie na 100 picks bekijken of dat signaal zwaarder moet tellen. Nu nog maar 9 picks met dit signaal.",
+  "Een dag met 11 van 15 goed bij 70% verwacht is gewoon in lijn met het model; het verandert niets aan de achterstand op het totaal (59% raak tegen 65% verwacht).",
+  "Japanse J1-picks staan op 5 van 7 goed (71% bij 70% verwacht): die competitie gedraagt zich zoals het model verwacht, maar op weinig wedstrijden."
+ ]
 }

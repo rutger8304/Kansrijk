@@ -111,6 +111,9 @@
    ]
   }
  ],
- "verhaal": null,
- "lessen": []
+ "verhaal": "Op 23 december stond er maar één pick: thuiswinst voor Olympiakos tegen AEK Athens (odd 1,83, kans 52%). Die ging fout, want het werd 1-1. Resultaat: 0 van 1 goed en −1 unit. Bij een kans van 52% is één fout niet vreemd; het model gaf deze uitkomst zelf bijna even waarschijnlijk.\n\nVooraf waren er duidelijke tekenen van twijfel. Het model zag de pick als een muntworp (52%) en de value was zelfs negatief (−4,6%): volgens het eigen model was de odd van 1,83 net te laag. Olympiakos is thuis sterk (2,3 voor, 0,9 tegen) en won 6 van de laatste 10 onderlinge duels, maar AEK houdt het uit redelijk dicht (1,4 tegen). Een gelijkspel paste dus prima in de verwachting. Dubbele kans 1X (76%) en over 1.5 (76%, odd 1,22) waren wel uitgekomen, en beide teams scoren (53%) ook.\n\nEr ging deze dag niets goed om op te noemen; met één pick valt er weinig te leren over het model als geheel.\n\nIn het totaal staan nu 71 losse picks, waarvan 42 goed (59%), terwijl het model 65% verwachtte. Dat is −5,01 units. Griekse wedstrijden staan op 0 van 4, terwijl er ruim 2,5 goed verwacht werden. Het signaal 'muntworp' staat in totaal 5 keer bij fouten en 5 keer bij goede picks, precies wat je bij picks rond 50% mag verwachten. Het blijft een waarschuwing dat zulke picks weinig zekerheid geven, niet dat het model ernaast zit.",
+ "lessen": [
+  "Een pick met 52% kans en negatieve value (−4,6%) is in feite een muntworp; bij de evaluatie na 100 picks bekijken of zulke picks nog in de lijst 'interessant' horen.",
+  "Bij Olympiakos – AEK kwam dubbele kans 1X (76%) wel uit; bij een thuisfavoriet rond 50% is een gelijkspel een reëel risico. Rust op één wedstrijd, dus alleen meenemen als het vaker voorkomt."
+ ]
 }
