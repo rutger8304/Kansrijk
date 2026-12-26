@@ -1,0 +1,889 @@
+{
+ "datum": "2026-12-26",
+ "samenvatting": {
+  "n": 12,
+  "goed": 5,
+  "raak": 0.417,
+  "verwacht": 0.627,
+  "winst": -4.3,
+  "roi": -0.358
+ },
+ "combis": {
+  "n": 2,
+  "goed": 0,
+  "raak": 0.0,
+  "verwacht": 0.62,
+  "winst": -2,
+  "roi": -1.0
+ },
+ "gemist": [
+  {
+   "wedstrijd": "Celtic – Motherwell",
+   "competitie": "Scotland Premiership",
+   "markt": "Over 1.5",
+   "kans": 0.864,
+   "odd": 1.05,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Celtic – Motherwell",
+   "competitie": "Scotland Premiership",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.859,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Western Sydney Wanderers – Newcastle Jets FC",
+   "competitie": "Australia A-League",
+   "markt": "Over 1.5",
+   "kans": 0.851,
+   "odd": 1.06,
+   "score": "4-2"
+  },
+  {
+   "wedstrijd": "Leicester City – AFC Wimbledon",
+   "competitie": "England EFL League One",
+   "markt": "Over 1.5",
+   "kans": 0.845,
+   "odd": 1.08,
+   "score": "4-1"
+  },
+  {
+   "wedstrijd": "Leicester City – AFC Wimbledon",
+   "competitie": "England EFL League One",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.839,
+   "odd": null,
+   "score": "4-1"
+  },
+  {
+   "wedstrijd": "Club Brugge – Sporting Charleroi",
+   "competitie": "Belgium Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.831,
+   "odd": 1.05,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Huddersfield Town – Blackpool",
+   "competitie": "England EFL League One",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.825,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Coleraine – Ballymena United",
+   "competitie": "Northern Ireland NIFL Premiership",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.82,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Larne – Carrick Rangers",
+   "competitie": "Northern Ireland NIFL Premiership",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.82,
+   "odd": null,
+   "score": "2-1"
+  },
+  {
+   "wedstrijd": "Oxford United – Plymouth Argyle",
+   "competitie": "England EFL League One",
+   "markt": "Over 1.5",
+   "kans": 0.816,
+   "odd": 1.13,
+   "score": "0-2"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2026-12-26",
+   "lijst": "double",
+   "odd": 1.4,
+   "kans": 0.683,
+   "uitslag": "verloren",
+   "score": "0-1 · 0-1",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-26",
+     "lijst": "double",
+     "thuis": "Cardiff City",
+     "uit": "Millwall",
+     "competitie": "England Championship",
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.12,
+     "kans": 0.8601,
+     "value": -0.0367,
+     "uitslag": "verloren",
+     "score": "0-1",
+     "verwacht": [
+      1.94,
+      1.55
+     ],
+     "redenen": [
+      [
+       "pech",
+       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans X2",
+       "odd": null,
+       "kans": 0.5445
+      },
+      {
+       "naam": "Uitwinst",
+       "odd": 2.75,
+       "kans": 0.3181
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.94 – 1.55",
+      "Cardiff City thuis: 2.7 voor / 1.9 tegen, O2.5 80%, BTTS 80%",
+      "Millwall uit: 1.0 voor / 2.2 tegen, O2.5 80%, BTTS 70%",
+      "H2H 10: 3W 3G 4V, 2.4 goals p/w, O2.5 40%, BTTS 60%",
+      "Odd favoriet: 2.03"
+     ]
+    },
+    {
+     "datum": "2026-12-26",
+     "lijst": "double",
+     "thuis": "RAAL La Louvière",
+     "uit": "Waasland-Beveren",
+     "competitie": "Belgium Pro League",
+     "aftrap": "2026-12-26T20:45:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.25,
+     "kans": 0.7941,
+     "value": -0.0074,
+     "uitslag": "verloren",
+     "score": "0-1",
+     "verwacht": [
+      1.61,
+      1.56
+     ],
+     "redenen": [
+      [
+       "weinig_h2h",
+       "Maar 2 onderlinge duels"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans X2",
+       "odd": null,
+       "kans": 0.6381
+      },
+      {
+       "naam": "Uitwinst",
+       "odd": 2.45,
+       "kans": 0.3793
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.61 – 1.56",
+      "RAAL La Louvière thuis: 1.6 voor / 1.5 tegen, O2.5 70%, BTTS 50%",
+      "Waasland-Beveren uit: 0.71 voor / 2.57 tegen, O2.5 71%, BTTS 29%",
+      "H2H 2: 1W 1G 0V, 1.0 goals p/w, O2.5 0%, BTTS 0%",
+      "Odd favoriet: 2.45"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "triple",
+   "odd": 1.73,
+   "kans": 0.5579,
+   "uitslag": "verloren",
+   "score": "0-0 · 1-1 · 3-0",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-26",
+     "lijst": "triple",
+     "thuis": "Ipswich Town",
+     "uit": "Brentford",
+     "competitie": "England Premier League",
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.15,
+     "kans": 0.8364,
+     "value": -0.0381,
+     "uitslag": "verloren",
+     "score": "0-0",
+     "verwacht": [
+      1.28,
+      1.67
+     ],
+     "redenen": [
+      [
+       "verrassing",
+       "Uitslag (0 goals) week sterk af van de verwachting (3.0)"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans X2",
+       "odd": null,
+       "kans": 0.7453
+      },
+      {
+       "naam": "Dubbele kans 1X",
+       "odd": null,
+       "kans": 0.4939
+      },
+      {
+       "naam": "Gelijkspel",
+       "odd": 4.0,
+       "kans": 0.2392
+      }
+     ],
+     "signalen": [
+      "Verwacht 1.28 – 1.67",
+      "Ipswich Town thuis: 1.5 voor / 1.5 tegen, O2.5 80%, BTTS 70%",
+      "Brentford uit: 1.4 voor / 1.4 tegen, O2.5 50%, BTTS 60%",
+      "H2H 10: 1W 3G 6V, 2.7 goals p/w, O2.5 30%, BTTS 50%",
+      "Odd favoriet: 1.75"
+     ]
+    },
+    {
+     "datum": "2026-12-26",
+     "lijst": "triple",
+     "thuis": "West Ham United",
+     "uit": "Norwich City",
+     "competitie": "England Championship",
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.21,
+     "kans": 0.8193,
+     "value": -0.0086,
+     "uitslag": "gewonnen",
+     "score": "1-1",
+     "verwacht": [
+      1.68,
+      1.38
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.68 – 1.38",
+      "West Ham United thuis: 2.1 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
+      "Norwich City uit: 2.4 voor / 1.4 tegen, O2.5 80%, BTTS 70%",
+      "H2H 10: 6W 3G 1V, 2.9 goals p/w, O2.5 60%, BTTS 40%",
+      "Odd favoriet: 1.72"
+     ]
+    },
+    {
+     "datum": "2026-12-26",
+     "lijst": "triple",
+     "thuis": "Tranmere Rovers",
+     "uit": "Accrington Stanley",
+     "competitie": "England EFL League Two",
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.24,
+     "kans": 0.8141,
+     "value": 0.0095,
+     "uitslag": "gewonnen",
+     "score": "3-0",
+     "verwacht": [
+      1.59,
+      1.32
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.59 – 1.32",
+      "Tranmere Rovers thuis: 1.9 voor / 1.0 tegen, O2.5 60%, BTTS 80%",
+      "Accrington Stanley uit: 1.5 voor / 1.4 tegen, O2.5 40%, BTTS 60%",
+      "H2H 10: 4W 3G 3V, 3.0 goals p/w, O2.5 60%, BTTS 50%",
+      "Odd favoriet: 1.95"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "value",
+   "thuis": "Everton",
+   "uit": "Sunderland",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.95,
+   "kans": 0.5508,
+   "value": 0.074,
+   "uitslag": "verloren",
+   "score": "0-2",
+   "verwacht": [
+    1.54,
+    1.32
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.41,
+     "kans": 0.7726
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.5462
+    },
+    {
+     "naam": "Sunderland over 1.5 goals",
+     "odd": null,
+     "kans": 0.3844
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 4.1,
+     "kans": 0.2785
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.54 – 1.32",
+    "Everton thuis: 1.6 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
+    "Sunderland uit: 1.0 voor / 1.8 tegen, O2.5 50%, BTTS 60%",
+    "H2H 10: 4W 3G 3V, 3.1 goals p/w, O2.5 50%, BTTS 50%",
+    "Odd favoriet: 1.97"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "specials",
+   "thuis": "Peterborough United",
+   "uit": "Wycombe Wanderers",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "2",
+   "markt_naam": "Uitwinst",
+   "odd": 2.47,
+   "kans": 0.408,
+   "value": 0.0079,
+   "uitslag": "verloren",
+   "score": "2-1",
+   "verwacht": [
+    1.33,
+    1.61
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (41%): bijna een muntworp"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.11,
+     "kans": 0.8111
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.44,
+     "kans": 0.6367
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.592
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.6,
+     "kans": 0.5659
+    },
+    {
+     "naam": "Over 2.5 + BTTS",
+     "odd": null,
+     "kans": 0.4806
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.33 – 1.61",
+    "Peterborough United thuis: 0.8 voor / 1.6 tegen, O2.5 50%, BTTS 60%",
+    "Wycombe Wanderers uit: 1.6 voor / 1.8 tegen, O2.5 50%, BTTS 80%",
+    "H2H 10: 3W 3G 4V, 3.4 goals p/w, O2.5 70%, BTTS 80%",
+    "Odd favoriet: 2.47"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Lincoln City",
+   "uit": "West Bromwich Albion",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.4,
+   "kans": 0.7221,
+   "value": 0.0109,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.12,
+    1.63
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (2.8)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.7496
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.5182
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.3,
+     "kans": 0.2679
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.12 – 1.63",
+    "Lincoln City thuis: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
+    "West Bromwich Albion uit: 1.5 voor / 1.1 tegen, O2.5 50%, BTTS 60%",
+    "Odd favoriet: 2.03"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Luton Town",
+   "uit": "Bromley",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.79,
+   "kans": 0.5982,
+   "value": 0.0708,
+   "uitslag": "verloren",
+   "score": "5-0",
+   "verwacht": [
+    1.87,
+    1.12
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.24)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.841
+    },
+    {
+     "naam": "Over 1.5",
+     "odd": 1.08,
+     "kans": 0.8107
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.24,
+     "kans": 0.6516
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.44,
+     "kans": 0.6157
+    },
+    {
+     "naam": "Luton Town over 1.5 goals",
+     "odd": null,
+     "kans": 0.5807
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.87 – 1.12",
+    "Luton Town thuis: 1.7 voor / 1.3 tegen, O2.5 70%, BTTS 80%",
+    "Bromley uit: 1.3 voor / 2.2 tegen, O2.5 60%, BTTS 70%",
+    "Odd favoriet: 1.24"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Cheltenham Town",
+   "uit": "Port Vale",
+   "competitie": "England EFL League Two",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.84,
+   "kans": 0.5795,
+   "value": 0.0662,
+   "uitslag": "verloren",
+   "score": "1-1",
+   "verwacht": [
+    1.43,
+    1.67
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.8034
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.7176
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.65,
+     "kans": 0.6017
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.5391
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.35,
+     "kans": 0.2567
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.43 – 1.67",
+    "Cheltenham Town thuis: 1.9 voor / 1.7 tegen, O2.5 80%, BTTS 70%",
+    "Port Vale uit: 1.0 voor / 1.7 tegen, O2.5 50%, BTTS 50%",
+    "H2H 10: 3W 6G 1V, 2.4 goals p/w, O2.5 50%, BTTS 70%",
+    "Odd favoriet: 1.90"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Cardiff City",
+   "uit": "Millwall",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.42,
+   "kans": 0.6722,
+   "value": -0.0455,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "verwacht": [
+    1.94,
+    1.55
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.5445
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 2.75,
+     "kans": 0.3181
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.94 – 1.55",
+    "Cardiff City thuis: 2.7 voor / 1.9 tegen, O2.5 80%, BTTS 80%",
+    "Millwall uit: 1.0 voor / 2.2 tegen, O2.5 80%, BTTS 70%",
+    "H2H 10: 3W 3G 4V, 2.4 goals p/w, O2.5 40%, BTTS 60%",
+    "Odd favoriet: 2.03"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "RAAL La Louvière",
+   "uit": "Waasland-Beveren",
+   "competitie": "Belgium Pro League",
+   "aftrap": "2026-12-26T20:45:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.72,
+   "kans": 0.6238,
+   "value": 0.073,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "verwacht": [
+    1.61,
+    1.56
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 2 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.6381
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 2.45,
+     "kans": 0.3793
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.61 – 1.56",
+    "RAAL La Louvière thuis: 1.6 voor / 1.5 tegen, O2.5 70%, BTTS 50%",
+    "Waasland-Beveren uit: 0.71 voor / 2.57 tegen, O2.5 71%, BTTS 29%",
+    "H2H 2: 1W 1G 0V, 1.0 goals p/w, O2.5 0%, BTTS 0%",
+    "Odd favoriet: 2.45"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Notts County",
+   "uit": "Cambridge United",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.38,
+   "kans": 0.7512,
+   "value": 0.0367,
+   "uitslag": "gewonnen",
+   "score": "2-0",
+   "verwacht": [
+    1.45,
+    1.31
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "sterke_defensie",
+     "Notts County kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.45 – 1.31",
+    "Notts County thuis: 1.2 voor / 0.8 tegen, O2.5 30%, BTTS 50%",
+    "Cambridge United uit: 1.2 voor / 1.5 tegen, O2.5 60%, BTTS 80%",
+    "H2H 10: 1W 1G 8V, 3.1 goals p/w, O2.5 60%, BTTS 40%",
+    "Odd favoriet: 2.18"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Portsmouth",
+   "uit": "Watford",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.34,
+   "kans": 0.7296,
+   "value": -0.0224,
+   "uitslag": "gewonnen",
+   "score": "4-4",
+   "verwacht": [
+    1.38,
+    1.19
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "verrassing",
+     "Uitslag (8 goals) week sterk af van de verwachting (2.6)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.38 – 1.19",
+    "Portsmouth thuis: 1.4 voor / 1.3 tegen, O2.5 50%, BTTS 50%",
+    "Watford uit: 0.8 voor / 2.3 tegen, O2.5 50%, BTTS 40%",
+    "H2H 8: 3W 2G 3V, 2.75 goals p/w, O2.5 50%, BTTS 50%",
+    "Odd favoriet: 1.95"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Wolverhampton Wanderers",
+   "uit": "Swansea City",
+   "competitie": "England Championship",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.63,
+   "kans": 0.6356,
+   "value": 0.036,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "verwacht": [
+    1.78,
+    1.38
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "sterke_defensie",
+     "Wolverhampton Wanderers kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.78 – 1.38",
+    "Wolverhampton Wanderers thuis: 2.1 voor / 0.8 tegen, O2.5 60%, BTTS 60%",
+    "Swansea City uit: 1.5 voor / 1.9 tegen, O2.5 80%, BTTS 70%",
+    "H2H 6: 1W 3G 2V, 3.67 goals p/w, O2.5 83%, BTTS 83%",
+    "Odd favoriet: 1.55"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Burton Albion",
+   "uit": "Sheffield Wednesday",
+   "competitie": "England EFL League One",
+   "aftrap": "2026-12-26T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.6,
+   "kans": 0.6336,
+   "value": 0.0137,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.55,
+    1.45
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.55 – 1.45",
+    "Burton Albion thuis: 1.6 voor / 1.8 tegen, O2.5 70%, BTTS 90%",
+    "Sheffield Wednesday uit: 1.1 voor / 1.4 tegen, O2.5 60%, BTTS 60%",
+    "H2H 9: 4W 2G 3V, 4.0 goals p/w, O2.5 67%, BTTS 78%",
+    "Odd favoriet: 1.93"
+   ]
+  },
+  {
+   "datum": "2026-12-26",
+   "lijst": "interessant",
+   "thuis": "Kilmarnock",
+   "uit": "Rangers",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-26T18:45:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.75,
+   "kans": 0.6168,
+   "value": 0.0794,
+   "uitslag": "gewonnen",
+   "score": "1-4",
+   "verwacht": [
+    1.31,
+    2.17
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.27)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.31 – 2.17",
+    "Kilmarnock thuis: 1.6 voor / 2.3 tegen, O2.5 80%, BTTS 80%",
+    "Rangers uit: 1.5 voor / 1.0 tegen, O2.5 60%, BTTS 60%",
+    "H2H 10: 1W 0G 9V, 4.2 goals p/w, O2.5 90%, BTTS 70%",
+    "Odd favoriet: 1.27"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
