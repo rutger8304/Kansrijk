@@ -111,6 +111,9 @@
    ]
   }
  ],
- "verhaal": null,
- "lessen": []
+ "verhaal": "Op 14 december stonden er twee picks op het programma, allebei under 3.5 in Portugal. Eén ging goed en één fout, met een verlies van 0,67 unit. Het model gaf de picks samen zo'n 67% kans, dus één uit twee is wat minder dan verwacht, maar met twee picks zegt dat weinig.\n\nBenfica – Sporting Braga (under 3.5 op 62%, odd 1,64) eindigde 3-2, dus vijf goals. Het systeem noemt dit pech zonder duidelijke waarschuwing, en de verwachte goals (1,8 – 1,28, ruim 3 samen) maken een wedstrijd met vier of meer goals inderdaad geen uitzondering. Toch wezen een paar signalen vooraf de andere kant op: Benfica thuis scoorde 3,0 per wedstrijd met over 2.5 in 80%, en de onderlinge historie gaf 3,1 goals per duel met over 2.5 in 70%. Alleen de zwakke uitcijfers van Braga (0,5 voor) pleitten voor weinig goals. De value was ook dun (+1,3%). Over 2.5 (59%, odd 1,50), beide teams scoren (56%) en thuiswinst (59%) kwamen wél uit.\n\nGD Chaves – Porto II (under 3.5 op 72%, odd 1,33) eindigde 0-1 en ging dus goed. De verwachte goals (1,57 – 1,27) en de onderlinge historie (2,3 goals per duel) pasten bij een rustige wedstrijd. Wel had deze pick negatieve value (−4,9%): het model was voorzichtiger dan de bookmaker.\n\nTen opzichte van het totaal: under 3.5 kwam alleen op deze dag voor (1 van 2), veel te weinig om iets over die markt te zeggen. De Benfica-pick viel in de kansband 60-70%, die over alle picks het meest achterblijft (45% raak tegen 64% verwacht, 20 picks). In totaal raakt het model 59% van de losse picks tegen 65% verwacht, dus het is nog steeds iets te optimistisch. De waarschuwing 'pech' staat alleen bij fouten (6 keer), wat logisch is omdat het label pas achteraf wordt gegeven.",
+ "lessen": [
+  "Bij Benfica – Braga (under 3.5, 3-2) wezen de thuiscijfers van Benfica (over 2.5 in 80%) en de onderlinge historie (3,1 goals per duel) op veel goals, terwijl de value maar +1,3% was. Bij de evaluatie na 100 picks bekijken of under-picks overgeslagen moeten worden als thuis- en H2H-cijfers op veel goals wijzen. Rust op één wedstrijd.",
+  "Under 3.5 is tot nu toe maar twee keer gekozen (1 goed); te weinig om iets over de markt te zeggen, terwijl de kansenscan under-markten juist boven verwachting ziet uitkomen."
+ ]
 }
