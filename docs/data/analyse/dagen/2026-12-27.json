@@ -1,0 +1,82 @@
+{
+ "datum": "2026-12-27",
+ "samenvatting": {
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.593,
+  "winst": 0.8,
+  "roi": 0.8
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "gemist": [
+  {
+   "wedstrijd": "Adelaide United – Central Coast Mariners",
+   "competitie": "Australia A-League",
+   "markt": "Over 1.5",
+   "kans": 0.834,
+   "odd": 1.1,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Adelaide United – Central Coast Mariners",
+   "competitie": "Australia A-League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.7,
+   "odd": null,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Adelaide United – Central Coast Mariners",
+   "competitie": "Australia A-League",
+   "markt": "Over 2.5",
+   "kans": 0.599,
+   "odd": 1.43,
+   "score": "3-0"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Melbourne City FC",
+   "uit": "Auckland",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-27T08:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.8,
+   "kans": 0.5926,
+   "value": 0.0667,
+   "uitslag": "gewonnen",
+   "score": "3-0",
+   "verwacht": [
+    1.39,
+    1.55
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.39 – 1.55",
+    "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
+    "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
+    "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+    "Odd favoriet: 2.00"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
