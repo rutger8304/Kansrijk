@@ -181,47 +181,92 @@ def select(candidates, cfg, locked=None):
     return out
 
 
-def make_combis(candidates, cfg, datum, prev=None, now_iso=""):
-    """Double en triple van de dag: zekerste benen uit verschillende wedstrijden.
+def make_combis(candidates, cfg, datum, prev=None, now_iso="", bezet=None):
+    """Double en triple van de dag.
+    - elke wedstrijd komt maar in één combi voor, en niet in een combi als hij al een losse pick is;
+    - binnen een combi bij voorkeur elke markt anders (dus niet drie keer over 1.5);
+    - de totaalodd ligt rond een doel (double ~2, triple ~3); binnen die marge wint de hoogste kans.
     Een combi waarvan een been al begonnen is, blijft staan."""
     from itertools import combinations
     cc = cfg.get("combi") or {}
-    best = {}
+    bezet = set(bezet or ())
+    max_odd_been = cc.get("max_odd_been")
+    pool = []
     for c in candidates:
+        if c["match_id"] in bezet and cc.get("niet_in_losse_picks", True):
+            continue
         if c["kans"] < cc.get("min_kans_been", 0.75) or c["odd"] < cc.get("min_odd_been", 1.12):
+            continue
+        if max_odd_been and c["odd"] > max_odd_been:
             continue
         if c["value"] < cc.get("min_value_been", -0.06):
             continue
-        if c["match_id"] not in best or c["kans"] > best[c["match_id"]]["kans"]:
-            best[c["match_id"]] = c
-    pool = sorted(best.values(), key=lambda c: c["kans"], reverse=True)[:15]
-    out = {}
-    for naam in ("double", "triple"):
-        C = cc.get(naam)
-        if not C:
-            continue
-        oud = (prev or {}).get(naam)
-        if oud and any(b.get("aftrap") and b["aftrap"] <= now_iso for b in oud.get("benen", [])):
-            out[naam] = dict(oud, gestart=True)
-            continue
+        pool.append(c)
+    # per wedstrijd hooguit de 3 kansrijkste markten, en in totaal de 30 kansrijkste benen
+    per = {}
+    for c in sorted(pool, key=lambda c: c["kans"], reverse=True):
+        if len(per.setdefault(c["match_id"], [])) < 3:
+            per[c["match_id"]].append(c)
+    pool = sorted((c for L in per.values() for c in L), key=lambda c: c["kans"], reverse=True)[:30]
+
+    def beste(C, verboden, uniek=None):
+        if uniek is None:
+            # eerst met verschillende markten; lukt dat niet (rustige dag), dan mag een markt dubbel
+            return (beste(C, verboden, True) if cc.get("verschillende_markten", True) else None) or beste(C, verboden, False)
         top = None
-        for combo in combinations(pool, C["benen"]):
+        doel = C.get("doel_odd")
+        for combo in combinations([c for c in pool if c["match_id"] not in verboden], C["benen"]):
+            if len({b["match_id"] for b in combo}) < len(combo):
+                continue
+            if uniek and len({b["markt"] for b in combo}) < len(combo):
+                continue
             odd = kans = 1.0
             for b in combo:
                 odd *= b["odd"]
                 kans *= b["kans"]
-            if odd < C["min_odd"]:
+            if odd < C["min_odd"] or (C.get("max_odd") and odd > C["max_odd"]):
                 continue
-            if top is None or kans > top[0]:
-                top = (kans, odd, combo)
+            sleutel = (round(kans, 3), -abs(odd - doel) if doel else 0)
+            if top is None or sleutel > top[0]:
+                top = (sleutel, kans, odd, combo)
+        return top
+
+    def maak(naam, C, top):
+        _, kans, odd, combo = top
+        return {
+            "titel": C["titel"], "id": f"{naam}-{datum}", "odd": round(odd, 2), "kans": round(kans, 4),
+            "value": round(kans * odd - 1, 4),
+            "benen": [{k: b.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
+                                             "markt_naam", "odd", "kans", "value", "url")} for b in combo],
+        }
+
+    out = {}
+    namen = [n for n in ("double", "triple") if cc.get(n)]
+    vast = set()
+    for naam in namen:
+        oud = (prev or {}).get(naam)
+        if oud and any(b.get("aftrap") and b["aftrap"] <= now_iso for b in oud.get("benen", [])):
+            out[naam] = dict(oud, gestart=True)
+            vast |= {b["match_id"] for b in oud.get("benen", [])}
+    open_ = [n for n in namen if n not in out]
+    if len(open_) == 1:
+        top = beste(cc[open_[0]], bezet | vast)
         if top:
-            kans, odd, combo = top
-            out[naam] = {
-                "titel": C["titel"], "id": f"{naam}-{datum}", "odd": round(odd, 2), "kans": round(kans, 4),
-                "value": round(kans * odd - 1, 4),
-                "benen": [{k: b.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
-                                                 "markt_naam", "odd", "kans", "value", "url")} for b in combo],
-            }
+            out[open_[0]] = maak(open_[0], cc[open_[0]], top)
+    elif len(open_) == 2:
+        # beide volgordes proberen en de combinatie met de hoogste gezamenlijke kans nemen
+        keuzes = []
+        for eerst, dan in (open_, open_[::-1]):
+            t1 = beste(cc[eerst], bezet | vast)
+            if not t1:
+                continue
+            t2 = beste(cc[dan], bezet | vast | {b["match_id"] for b in t1[3]})
+            keuzes.append((t1[1] * (t2[1] if t2 else 0.0), bool(t2), eerst, t1, dan, t2))
+        if keuzes:
+            _, _, eerst, t1, dan, t2 = max(keuzes, key=lambda k: (k[1], k[0]))
+            out[eerst] = maak(eerst, cc[eerst], t1)
+            if t2:
+                out[dan] = maak(dan, cc[dan], t2)
     return out
 
 
@@ -515,7 +560,8 @@ def main():
             prev_combis = prev.get("combis") if prev.get("datum") == datum else None
         except (ValueError, OSError):
             pass
-    combis = make_combis(candidates, cfg, datum, prev_combis, now.isoformat())
+    losse = {p["match_id"] for L in lijsten.values() for p in L["picks"]}
+    combis = make_combis(candidates, cfg, datum, prev_combis, now.isoformat(), bezet=losse)
     picks_by_match = {}
     for lnaam, L in lijsten.items():
         for p in L["picks"]:

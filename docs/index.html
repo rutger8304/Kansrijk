@@ -332,7 +332,7 @@ function viewList(key) {
 function combiCard(naam) {
   const c = P.combis?.[naam];
   const titel = naam === "double" ? "Double van de dag" : "Triple van de dag";
-  if (!c) return `<div class="card"><h3 class="ct">${titel}</h3><div class="muted">Vandaag geen combinatie gevonden waarvan elk onderdeel minimaal 75% kans heeft.</div></div>`;
+  if (!c) return `<div class="card"><h3 class="ct">${titel}</h3><div class="muted">Vandaag geen combinatie gevonden met de juiste totaalodd (double rond 2, triple rond 3) uit wedstrijden die nog niet als losse pick staan.</div></div>`;
   const r = H.find(h => h.combi && h.lijst === naam && h.datum === P.datum);
   const legR = (b, i) => r?.benen?.[i];
   const badge = r?.uitslag === "gewonnen" ? `<div class="rb w">✓ Goed · alle onderdelen raak</div>` : r?.uitslag === "verloren" ? `<div class="rb l">✗ Fout · niet alle onderdelen raak</div>` : "";
@@ -348,7 +348,7 @@ function combiCard(naam) {
 }
 
 function viewCombi() {
-  return hero() + notes() + `<div class="note">Elk onderdeel heeft minimaal 75% kans. Let op: de totale kans is altijd lager dan die van één onderdeel, want alles moet raak zijn.</div>` + combiCard("double") + combiCard("triple");
+  return hero() + notes() + `<div class="note">De double (odd rond 2) en triple (odd rond 3) gebruiken elk andere wedstrijden, geen wedstrijden uit de losse picks, en waar mogelijk per combi verschillende markten. Elk onderdeel heeft minimaal 60% kans. Let op: de totale kans is altijd lager dan die van één onderdeel, want alles moet raak zijn.</div>` + combiCard("double") + combiCard("triple");
 }
 
 function wCard(w) {

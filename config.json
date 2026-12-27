@@ -92,18 +92,25 @@
     "max_verzoeken_per_dag": 95
   },
   "combi": {
-    "min_kans_been": 0.75,
-    "min_odd_been": 1.12,
+    "min_kans_been": 0.6,
+    "min_odd_been": 1.25,
+    "max_odd_been": 1.8,
     "min_value_been": -0.06,
+    "verschillende_markten": true,
+    "niet_in_losse_picks": true,
     "double": {
       "titel": "Double van de dag",
       "benen": 2,
-      "min_odd": 1.4
+      "min_odd": 1.85,
+      "max_odd": 2.25,
+      "doel_odd": 2.0
     },
     "triple": {
       "titel": "Triple van de dag",
       "benen": 3,
-      "min_odd": 1.7
+      "min_odd": 2.7,
+      "max_odd": 3.4,
+      "doel_odd": 3.0
     }
   }
 }
