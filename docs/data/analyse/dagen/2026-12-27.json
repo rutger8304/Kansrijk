@@ -1,20 +1,20 @@
 {
  "datum": "2026-12-27",
  "samenvatting": {
-  "n": 7,
-  "goed": 4,
-  "raak": 0.571,
-  "verwacht": 0.622,
-  "winst": -0.36,
-  "roi": -0.051
+  "n": 13,
+  "goed": 8,
+  "raak": 0.615,
+  "verwacht": 0.637,
+  "winst": -0.11,
+  "roi": -0.008
  },
  "combis": {
-  "n": 1,
-  "goed": 0,
-  "raak": 0.0,
-  "verwacht": 0.57,
-  "winst": -1,
-  "roi": -1.0
+  "n": 2,
+  "goed": 1,
+  "raak": 0.5,
+  "verwacht": 0.627,
+  "winst": -0.51,
+  "roi": -0.255
  },
  "gemist": [
   {
@@ -42,6 +42,14 @@
    "score": "1-1"
   },
   {
+   "wedstrijd": "KAA Gent – Royal Antwerp FC",
+   "competitie": "Belgium Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.771,
+   "odd": 1.18,
+   "score": "3-0"
+  },
+  {
    "wedstrijd": "GD Chaves – Torreense",
    "competitie": "Portugal LigaPro",
    "markt": "Over 1.5",
@@ -58,6 +66,22 @@
    "score": "2-3"
   },
   {
+   "wedstrijd": "Cesena – Pisa",
+   "competitie": "Italy Serie B",
+   "markt": "Over 1.5",
+   "kans": 0.747,
+   "odd": 1.22,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "KAA Gent – Royal Antwerp FC",
+   "competitie": "Belgium Pro League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.742,
+   "odd": null,
+   "score": "3-0"
+  },
+  {
    "wedstrijd": "Cremonese – Ascoli",
    "competitie": "Italy Serie B",
    "markt": "Over 1.5",
@@ -72,30 +96,6 @@
    "kans": 0.727,
    "odd": null,
    "score": "2-2"
-  },
-  {
-   "wedstrijd": "Adelaide United – Central Coast Mariners",
-   "competitie": "Australia A-League",
-   "markt": "Dubbele kans 1X",
-   "kans": 0.7,
-   "odd": null,
-   "score": "3-0"
-  },
-  {
-   "wedstrijd": "Cremonese – Ascoli",
-   "competitie": "Italy Serie B",
-   "markt": "Dubbele kans 1X",
-   "kans": 0.699,
-   "odd": null,
-   "score": "1-1"
-  },
-  {
-   "wedstrijd": "Modena – Palermo",
-   "competitie": "Italy Serie B",
-   "markt": "Dubbele kans 1X",
-   "kans": 0.662,
-   "odd": null,
-   "score": "1-1"
   }
  ],
  "picks": [
@@ -339,6 +339,200 @@
   },
   {
    "datum": "2026-12-27",
+   "lijst": "value",
+   "thuis": "Santa Clara",
+   "uit": "Estrela Amadora",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-27T16:30:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.9,
+   "kans": 0.5824,
+   "value": 0.1066,
+   "uitslag": "verloren",
+   "score": "4-0",
+   "verwacht": [
+    1.56,
+    1.25
+   ],
+   "redenen": [
+    [
+     "tegen_bookmaker",
+     "Model (58%) veel positiever dan de bookmaker (50%)"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 4 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.28,
+     "kans": 0.7583
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7353
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 2.03,
+     "kans": 0.5385
+    },
+    {
+     "naam": "Santa Clara over 1.5 goals",
+     "odd": null,
+     "kans": 0.4956
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.82,
+     "kans": 0.4754
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.56 – 1.25",
+    "Santa Clara thuis: 1.6 voor / 1.0 tegen, O2.5 60%, BTTS 60%",
+    "Estrela Amadora uit: 1.6 voor / 2.0 tegen, O2.5 70%, BTTS 80%",
+    "H2H 4: 1W 2G 1V, 0.5 goals p/w, O2.5 0%, BTTS 0%",
+    "Odd favoriet: 1.82"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Manchester United",
+   "uit": "Nottingham Forest",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-27T17:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.61,
+   "kans": 0.6149,
+   "value": -0.01,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "verwacht": [
+    1.73,
+    1.55
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8476
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.6813
+    },
+    {
+     "naam": "Manchester United over 1.5 goals",
+     "odd": null,
+     "kans": 0.5361
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.05,
+     "kans": 0.4385
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.73 – 1.55",
+    "Manchester United thuis: 2.1 voor / 1.9 tegen, O2.5 70%, BTTS 60%",
+    "Nottingham Forest uit: 1.1 voor / 2.1 tegen, O2.5 60%, BTTS 70%",
+    "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "double",
+   "odd": 1.49,
+   "kans": 0.6831,
+   "uitslag": "gewonnen",
+   "score": "2-0 · 3-0",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2026-12-27",
+     "lijst": "double",
+     "thuis": "Manchester United",
+     "uit": "Nottingham Forest",
+     "competitie": "England Premier League",
+     "aftrap": "2026-12-27T17:30:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8447,
+     "value": -0.0117,
+     "uitslag": "gewonnen",
+     "score": "2-0",
+     "verwacht": [
+      1.73,
+      1.55
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.73 – 1.55",
+      "Manchester United thuis: 2.1 voor / 1.9 tegen, O2.5 70%, BTTS 60%",
+      "Nottingham Forest uit: 1.1 voor / 2.1 tegen, O2.5 60%, BTTS 70%",
+      "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50%",
+      "Odd favoriet: 2.05"
+     ]
+    },
+    {
+     "datum": "2026-12-27",
+     "lijst": "double",
+     "thuis": "Melbourne City FC",
+     "uit": "Auckland",
+     "competitie": "Australia A-League",
+     "aftrap": "2026-12-27T08:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.27,
+     "kans": 0.8087,
+     "value": 0.027,
+     "uitslag": "gewonnen",
+     "score": "3-0",
+     "verwacht": [
+      1.39,
+      1.55
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.39 – 1.55",
+      "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
+      "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
+      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+      "Odd favoriet: 2.00"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-27",
    "lijst": "interessant",
    "thuis": "Melbourne City FC",
    "uit": "Auckland",
@@ -482,6 +676,146 @@
     "Coventry City thuis: 2.0 voor / 1.9 tegen, O2.5 70%, BTTS 50%",
     "Chelsea uit: 1.3 voor / 2.0 tegen, O2.5 70%, BTTS 60%",
     "Odd favoriet: 1.66"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Felgueiras 1932",
+   "uit": "Associação Académica de Coimbra OAF",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-27T19:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.31,
+   "kans": 0.792,
+   "value": 0.0375,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "verwacht": [
+    1.5,
+    1.47
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 2 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.5 – 1.47",
+    "Felgueiras 1932 thuis: 1.6 voor / 1.5 tegen, O2.5 60%, BTTS 90%",
+    "Associação Académica de Coimbra OAF uit: 2.0 voor / 1.38 tegen, O2.5 62%, BTTS 62%",
+    "H2H 2: 0W 2G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100%",
+    "Odd favoriet: 2.13"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "KV Mechelen",
+   "uit": "Zulte-Waregem",
+   "competitie": "Belgium Pro League",
+   "aftrap": "2026-12-27T19:15:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.8,
+   "kans": 0.6011,
+   "value": 0.0821,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "verwacht": [
+    1.56,
+    1.63
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.56 – 1.63",
+    "KV Mechelen thuis: 1.3 voor / 2.6 tegen, O2.5 70%, BTTS 50%",
+    "Zulte-Waregem uit: 1.4 voor / 1.7 tegen, O2.5 60%, BTTS 40%",
+    "H2H 10: 5W 3G 2V, 3.3 goals p/w, O2.5 70%, BTTS 80%",
+    "Odd favoriet: 2.19"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Sampdoria",
+   "uit": "Hellas Verona",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-27T19:30:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.33,
+   "kans": 0.7378,
+   "value": -0.0188,
+   "uitslag": "gewonnen",
+   "score": "2-3",
+   "verwacht": [
+    1.35,
+    1.27
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.35 – 1.27",
+    "Sampdoria thuis: 1.4 voor / 1.2 tegen, O2.5 70%, BTTS 60%",
+    "Hellas Verona uit: 1.0 voor / 1.4 tegen, O2.5 40%, BTTS 70%",
+    "H2H 10: 6W 2G 2V, 2.7 goals p/w, O2.5 60%, BTTS 70%",
+    "Odd favoriet: 2.50"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Crystal Palace",
+   "uit": "Arsenal",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-27T20:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.81,
+   "kans": 0.6002,
+   "value": 0.0863,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.41,
+    1.89
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.40)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.41 – 1.89",
+    "Crystal Palace thuis: 1.8 voor / 1.9 tegen, O2.5 80%, BTTS 80%",
+    "Arsenal uit: 1.3 voor / 1.0 tegen, O2.5 40%, BTTS 50%",
+    "H2H 10: 0W 2G 8V, 3.4 goals p/w, O2.5 60%, BTTS 60%",
+    "Odd favoriet: 1.40"
    ]
   }
  ],
