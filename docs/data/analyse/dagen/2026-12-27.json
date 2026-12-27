@@ -1,20 +1,20 @@
 {
  "datum": "2026-12-27",
  "samenvatting": {
-  "n": 1,
-  "goed": 1,
-  "raak": 1.0,
-  "verwacht": 0.593,
-  "winst": 0.8,
-  "roi": 0.8
+  "n": 7,
+  "goed": 4,
+  "raak": 0.571,
+  "verwacht": 0.622,
+  "winst": -0.36,
+  "roi": -0.051
  },
  "combis": {
-  "n": 0,
+  "n": 1,
   "goed": 0,
-  "raak": null,
-  "verwacht": null,
-  "winst": 0,
-  "roi": null
+  "raak": 0.0,
+  "verwacht": 0.57,
+  "winst": -1,
+  "roi": -1.0
  },
  "gemist": [
   {
@@ -26,6 +26,54 @@
    "score": "3-0"
   },
   {
+   "wedstrijd": "RSC Anderlecht – Sint-Truiden",
+   "competitie": "Belgium Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.812,
+   "odd": 1.13,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Modena – Palermo",
+   "competitie": "Italy Serie B",
+   "markt": "Over 1.5",
+   "kans": 0.784,
+   "odd": 1.25,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "GD Chaves – Torreense",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.765,
+   "odd": 1.27,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "AVS – Porto II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.756,
+   "odd": 1.24,
+   "score": "2-3"
+  },
+  {
+   "wedstrijd": "Cremonese – Ascoli",
+   "competitie": "Italy Serie B",
+   "markt": "Over 1.5",
+   "kans": 0.739,
+   "odd": 1.16,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "RSC Anderlecht – Sint-Truiden",
+   "competitie": "Belgium Pro League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.727,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
    "wedstrijd": "Adelaide United – Central Coast Mariners",
    "competitie": "Australia A-League",
    "markt": "Dubbele kans 1X",
@@ -34,15 +82,261 @@
    "score": "3-0"
   },
   {
-   "wedstrijd": "Adelaide United – Central Coast Mariners",
-   "competitie": "Australia A-League",
-   "markt": "Over 2.5",
-   "kans": 0.599,
-   "odd": 1.43,
-   "score": "3-0"
+   "wedstrijd": "Cremonese – Ascoli",
+   "competitie": "Italy Serie B",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.699,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Modena – Palermo",
+   "competitie": "Italy Serie B",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.662,
+   "odd": null,
+   "score": "1-1"
   }
  ],
  "picks": [
+  {
+   "datum": "2026-12-27",
+   "lijst": "triple",
+   "odd": 1.71,
+   "kans": 0.5702,
+   "uitslag": "verloren",
+   "score": "? · 1-0 · 3-0",
+   "combi": true,
+   "benen": [
+    {
+     "thuis": "Manchester United",
+     "uit": "Nottingham Forest",
+     "markt_naam": "Over 1.5",
+     "odd": 1.17,
+     "kans": 0.8447,
+     "uitslag": null,
+     "score": null
+    },
+    {
+     "datum": "2026-12-27",
+     "lijst": "triple",
+     "thuis": "Hearts",
+     "uit": "Hibernian",
+     "competitie": "Scotland Premiership",
+     "aftrap": "2026-12-27T13:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.15,
+     "kans": 0.8347,
+     "value": -0.0401,
+     "uitslag": "verloren",
+     "score": "1-0",
+     "verwacht": [
+      2.01,
+      1.32
+     ],
+     "redenen": [
+      [
+       "pech",
+       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+      ]
+     ],
+     "uitgekomen": [
+      {
+       "naam": "Dubbele kans 1X",
+       "odd": null,
+       "kans": 0.7903
+      },
+      {
+       "naam": "Thuiswinst",
+       "odd": 1.53,
+       "kans": 0.5756
+      }
+     ],
+     "signalen": [
+      "Verwacht 2.01 – 1.32",
+      "Hearts thuis: 2.5 voor / 1.4 tegen, O2.5 80%, BTTS 70%",
+      "Hibernian uit: 1.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
+      "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80%",
+      "Odd favoriet: 1.53"
+     ]
+    },
+    {
+     "datum": "2026-12-27",
+     "lijst": "triple",
+     "thuis": "Melbourne City FC",
+     "uit": "Auckland",
+     "competitie": "Australia A-League",
+     "aftrap": "2026-12-27T08:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.27,
+     "kans": 0.8087,
+     "value": 0.027,
+     "uitslag": "gewonnen",
+     "score": "3-0",
+     "verwacht": [
+      1.39,
+      1.55
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.39 – 1.55",
+      "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
+      "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
+      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+      "Odd favoriet: 2.00"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "veilig",
+   "thuis": "Hearts",
+   "uit": "Hibernian",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-27T13:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.57,
+   "kans": 0.6502,
+   "value": 0.0208,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    2.01,
+    1.32
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7903
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.53,
+     "kans": 0.5756
+    }
+   ],
+   "signalen": [
+    "Verwacht 2.01 – 1.32",
+    "Hearts thuis: 2.5 voor / 1.4 tegen, O2.5 80%, BTTS 70%",
+    "Hibernian uit: 1.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
+    "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80%",
+    "Odd favoriet: 1.53"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Catanzaro",
+   "uit": "Empoli",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-27T15:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.62,
+   "kans": 0.6374,
+   "value": 0.0326,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "verwacht": [
+    1.79,
+    1.29
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 3 onderlinge duels"
+    ],
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (3.1)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.741
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.5025
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.6,
+     "kans": 0.2435
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.79 – 1.29",
+    "Catanzaro thuis: 1.6 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
+    "Empoli uit: 1.3 voor / 2.2 tegen, O2.5 70%, BTTS 80%",
+    "H2H 3: 1W 0G 2V, 3.67 goals p/w, O2.5 67%, BTTS 67%",
+    "Odd favoriet: 1.83"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Mantova",
+   "uit": "Calcio Padova",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-27T15:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.69,
+   "kans": 0.573,
+   "value": -0.0316,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "verwacht": [
+    1.79,
+    1.2
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": null,
+     "kans": 0.7906
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.51,
+     "kans": 0.5657
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.79 – 1.2",
+    "Mantova thuis: 1.6 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
+    "Calcio Padova uit: 1.2 voor / 1.8 tegen, O2.5 60%, BTTS 70%",
+    "H2H 10: 3W 3G 4V, 3.0 goals p/w, O2.5 50%, BTTS 60%",
+    "Odd favoriet: 1.51"
+   ]
+  },
   {
    "datum": "2026-12-27",
    "lijst": "interessant",
@@ -74,6 +368,120 @@
     "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
     "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
     "Odd favoriet: 2.00"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "value",
+   "thuis": "Arezzo",
+   "uit": "Vicenza",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-27T15:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.91,
+   "kans": 0.5777,
+   "value": 0.1035,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.63,
+    1.24
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.63 – 1.24",
+    "Arezzo thuis: 1.2 voor / 1.5 tegen, O2.5 50%, BTTS 60%",
+    "Vicenza uit: 1.5 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
+    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Odd favoriet: 2.10"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Südtirol",
+   "uit": "Carrarese",
+   "competitie": "Italy Serie B",
+   "aftrap": "2026-12-27T15:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.4,
+   "kans": 0.6862,
+   "value": -0.0393,
+   "uitslag": "gewonnen",
+   "score": "0-3",
+   "verwacht": [
+    1.18,
+    1.3
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 25%)"
+    ],
+    [
+     "sterke_defensie",
+     "Südtirol kreeg thuis maar 0.5 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.18 – 1.3",
+    "Südtirol thuis: 0.8 voor / 0.5 tegen, O2.5 0%, BTTS 30%",
+    "Carrarese uit: 1.0 voor / 1.4 tegen, O2.5 50%, BTTS 40%",
+    "H2H 8: 1W 5G 2V, 2.0 goals p/w, O2.5 25%, BTTS 62%",
+    "Odd favoriet: 2.65"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "interessant",
+   "thuis": "Coventry City",
+   "uit": "Chelsea",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-27T15:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.53,
+   "kans": 0.6342,
+   "value": -0.0297,
+   "uitslag": "gewonnen",
+   "score": "1-3",
+   "verwacht": [
+    1.51,
+    1.72
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.51 – 1.72",
+    "Coventry City thuis: 2.0 voor / 1.9 tegen, O2.5 70%, BTTS 50%",
+    "Chelsea uit: 1.3 voor / 2.0 tegen, O2.5 70%, BTTS 60%",
+    "Odd favoriet: 1.66"
    ]
   }
  ],
