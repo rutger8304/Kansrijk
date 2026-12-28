@@ -1,12 +1,12 @@
 {
  "datum": "2026-12-28",
  "samenvatting": {
-  "n": 1,
+  "n": 2,
   "goed": 1,
-  "raak": 1.0,
-  "verwacht": 0.587,
-  "winst": 0.62,
-  "roi": 0.62
+  "raak": 0.5,
+  "verwacht": 0.57,
+  "winst": -0.38,
+  "roi": -0.19
  },
  "combis": {
   "n": 0,
@@ -18,12 +18,28 @@
  },
  "gemist": [
   {
+   "wedstrijd": "Porto – CD Nacional",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.874,
+   "odd": null,
+   "score": "3-1"
+  },
+  {
    "wedstrijd": "Carnbee/Mt. Pleasant – Phoenix",
    "competitie": "Trinidad and Tobago TT Pro League",
    "markt": "Dubbele kans 1X",
    "kans": 0.828,
    "odd": null,
    "score": "1-1"
+  },
+  {
+   "wedstrijd": "Porto – CD Nacional",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Over 1.5",
+   "kans": 0.807,
+   "odd": 1.13,
+   "score": "3-1"
   },
   {
    "wedstrijd": "Defence Force – Police",
@@ -42,6 +58,30 @@
    "score": "1-1"
   },
   {
+   "wedstrijd": "Porto – CD Nacional",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Thuiswinst",
+   "kans": 0.715,
+   "odd": 1.12,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Gil Vicente – FC Arouca",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Over 1.5",
+   "kans": 0.692,
+   "odd": 1.33,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Gil Vicente – FC Arouca",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.687,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
    "wedstrijd": "Defence Force – Police",
    "competitie": "Trinidad and Tobago TT Pro League",
    "markt": "Dubbele kans 1X",
@@ -50,23 +90,69 @@
    "score": "2-2"
   },
   {
-   "wedstrijd": "Defence Force – Police",
-   "competitie": "Trinidad and Tobago TT Pro League",
-   "markt": "Dubbele kans X2",
-   "kans": 0.59,
+   "wedstrijd": "Porto – CD Nacional",
+   "competitie": "Portugal Liga NOS",
+   "markt": "Thuisploeg over 1.5",
+   "kans": 0.603,
    "odd": null,
-   "score": "2-2"
-  },
-  {
-   "wedstrijd": "Defence Force – Police",
-   "competitie": "Trinidad and Tobago TT Pro League",
-   "markt": "Over 2.5",
-   "kans": 0.577,
-   "odd": 1.57,
-   "score": "2-2"
+   "score": "3-1"
   }
  ],
  "picks": [
+  {
+   "datum": "2026-12-28",
+   "lijst": "interessant",
+   "thuis": "CS Marítimo",
+   "uit": "Sporting Braga",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-28T19:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.73,
+   "kans": 0.5539,
+   "value": -0.0417,
+   "uitslag": "verloren",
+   "score": "0-2",
+   "verwacht": [
+    1.19,
+    1.72
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.7772
+    },
+    {
+     "naam": "Over 1.5",
+     "odd": 1.28,
+     "kans": 0.7522
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 1.62,
+     "kans": 0.5404
+    },
+    {
+     "naam": "Sporting Braga over 1.5 goals",
+     "odd": null,
+     "kans": 0.5099
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.19 – 1.72",
+    "CS Marítimo thuis: 1.1 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+    "Sporting Braga uit: 0.7 voor / 1.2 tegen, O2.5 40%, BTTS 40%",
+    "H2H 10: 3W 1G 6V, 2.6 goals p/w, O2.5 60%, BTTS 50%",
+    "Odd favoriet: 1.62"
+   ]
+  },
   {
    "datum": "2026-12-28",
    "lijst": "interessant",
