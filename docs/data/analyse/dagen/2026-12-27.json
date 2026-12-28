@@ -1,12 +1,12 @@
 {
  "datum": "2026-12-27",
  "samenvatting": {
-  "n": 13,
+  "n": 14,
   "goed": 8,
-  "raak": 0.615,
-  "verwacht": 0.637,
-  "winst": -0.11,
-  "roi": -0.008
+  "raak": 0.571,
+  "verwacht": 0.641,
+  "winst": -1.11,
+  "roi": -0.079
  },
  "combis": {
   "n": 2,
@@ -452,6 +452,50 @@
     "Nottingham Forest uit: 1.1 voor / 2.1 tegen, O2.5 60%, BTTS 70%",
     "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50%",
     "Odd favoriet: 2.05"
+   ]
+  },
+  {
+   "datum": "2026-12-27",
+   "lijst": "veilig",
+   "thuis": "Central",
+   "uit": "La Horquetta Rangers",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "aftrap": "2026-12-27T23:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.53,
+   "kans": 0.6901,
+   "value": 0.0559,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "verwacht": [
+    1.71,
+    1.92
+   ],
+   "redenen": [
+    [
+     "verrassing",
+     "Uitslag (1 goals) week sterk af van de verwachting (3.6)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": null,
+     "kans": 0.5518
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 3.9,
+     "kans": 0.3297
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.71 – 1.92",
+    "Central thuis: 1.6 voor / 2.3 tegen, O2.5 70%, BTTS 100%",
+    "La Horquetta Rangers uit: 1.1 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+    "H2H 10: 2W 2G 6V, 6.4 goals p/w, O2.5 90%, BTTS 80%",
+    "Odd favoriet: 1.62"
    ]
   },
   {
