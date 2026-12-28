@@ -1,0 +1,106 @@
+{
+ "datum": "2026-12-28",
+ "samenvatting": {
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.587,
+  "winst": 0.62,
+  "roi": 0.62
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "gemist": [
+  {
+   "wedstrijd": "Carnbee/Mt. Pleasant – Phoenix",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.828,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Defence Force – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.758,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Carnbee/Mt. Pleasant – Phoenix",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.726,
+   "odd": null,
+   "score": "1-1"
+  },
+  {
+   "wedstrijd": "Defence Force – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.664,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Defence Force – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.59,
+   "odd": null,
+   "score": "2-2"
+  },
+  {
+   "wedstrijd": "Defence Force – Police",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 2.5",
+   "kans": 0.577,
+   "odd": 1.57,
+   "score": "2-2"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2026-12-28",
+   "lijst": "interessant",
+   "thuis": "Sydney FC",
+   "uit": "Macarthur",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-28T09:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.62,
+   "kans": 0.5869,
+   "value": -0.0492,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "verwacht": [
+    1.55,
+    1.26
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.55 – 1.26",
+    "Sydney FC thuis: 1.4 voor / 1.1 tegen, O2.5 60%, BTTS 70%",
+    "Macarthur uit: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 80%",
+    "H2H 10: 5W 1G 4V, 2.9 goals p/w, O2.5 60%, BTTS 30%",
+    "Odd favoriet: 1.85"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
