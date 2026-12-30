@@ -418,6 +418,22 @@
    "goed": 1
   }
  },
+ "kanshebbers": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "nieuw_model": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
  "kansenscan": {
   "wedstrijden": 405,
   "rijen": [

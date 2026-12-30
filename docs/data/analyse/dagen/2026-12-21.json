@@ -113,6 +113,8 @@
    "value": -0.0129,
    "uitslag": "verloren",
    "score": "0-2",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.7,
     1.56
@@ -177,6 +179,8 @@
      "value": -0.0418,
      "uitslag": "gewonnen",
      "score": "2-3",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.75,
       1.38
@@ -219,6 +223,8 @@
      "value": -0.0109,
      "uitslag": "gewonnen",
      "score": "3-4",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.27,
       1.78
@@ -272,6 +278,8 @@
      "value": -0.0418,
      "uitslag": "gewonnen",
      "score": "2-3",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.75,
       1.38
@@ -314,6 +322,8 @@
      "value": -0.0543,
      "uitslag": "gewonnen",
      "score": "2-1",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.66,
       1.38
@@ -356,6 +366,8 @@
      "value": -0.0109,
      "uitslag": "gewonnen",
      "score": "3-4",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.27,
       1.78
@@ -400,6 +412,8 @@
    "value": 0.0265,
    "uitslag": "gewonnen",
    "score": "2-3",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.75,
     1.38
@@ -442,6 +456,8 @@
    "value": 0.0263,
    "uitslag": "gewonnen",
    "score": "2-5",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.07,
     2.13
@@ -492,6 +508,8 @@
    "value": 0.1972,
    "uitslag": "gewonnen",
    "score": "3-4",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.27,
     1.78

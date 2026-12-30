@@ -274,7 +274,7 @@ def analyse_pick(x):
     sc = score_tuple(x.get("score"))
     w = profiel(x["match_id"], x["datum"])
     item = {k: x.get(k) for k in ("datum", "lijst", "thuis", "uit", "competitie", "aftrap", "markt", "markt_naam",
-                                  "odd", "kans", "value", "uitslag", "score")}
+                                  "odd", "kans", "value", "uitslag", "score", "patroon", "label")}
     item["verwacht"] = (w or {}).get("verwacht")
     item["redenen"] = redenen(x, w, *sc) if sc else []
     item["uitgekomen"] = uitgekomen(w, *sc, x) if sc and x["uitslag"] == "verloren" else []
@@ -339,6 +339,8 @@ def main():
         "per_kans": groep(band),
         "per_competitie": groep(lambda p: p.get("competitie") or "?"),
         "redenen": dict(sorted(tags.items(), key=lambda kv: -kv[1]["fout"])),
+        "kanshebbers": stats([p for p in singles if p.get("patroon")]),
+        "nieuw_model": stats([p for p in singles if (p.get("datum") or "") >= "2026-12-30"]),
     }
     picked = {(x["datum"], str(x["match_id"])) for x in history if not x.get("combi")}
     picked |= {(x["datum"], str(b["match_id"])) for x in history if x.get("combi") for b in x.get("benen", [])}

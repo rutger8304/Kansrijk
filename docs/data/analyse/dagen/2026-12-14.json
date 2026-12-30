@@ -32,6 +32,8 @@
    "value": 0.013,
    "uitslag": "verloren",
    "score": "3-2",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.8,
     1.28
@@ -92,6 +94,8 @@
    "value": -0.0488,
    "uitslag": "gewonnen",
    "score": "0-1",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.57,
     1.27

@@ -256,6 +256,56 @@ def stat_probs(hv, av, h2h=None, min_h2h=5, potentials=None, gewenst_h2h=5, l5=N
     return out
 
 
+def patronen(home, away, h2h, cfg=None):
+    """Kanshebbers: markten waar de laatste 5, de thuis/uit-reeks (laatste 10) en de recente H2H allemaal dezelfde
+    kant op wijzen. Geeft {markt: reden}. Werkt met percentages (0-100) uit de teamprofielen."""
+    pc = (cfg or {}).get("patronen") or {}
+    l5_min, venue_min, h2h_min = pc.get("laatste5", 80), pc.get("reeks", 60), pc.get("h2h", 50)
+    th, ut = home.get("l5") or {}, away.get("l5") or {}
+    tv, uv = (home.get("kaart") or {}).get("venue") or {}, (away.get("kaart") or {}).get("venue") or {}
+    if not th.get("n") or not ut.get("n") or not tv or not uv:
+        return {}
+    hn, an = home.get("naam", "Thuis"), away.get("naam", "Uit")
+    h2h = list(h2h or [])
+
+    def h2h_ok(f, n_txt):
+        """H2H mag niet tegenspreken; als er recente duels zijn, moet minstens h2h_min% het patroon laten zien."""
+        if not h2h:
+            return True, ""
+        k = sum(1 for g in h2h if f(g[0], g[1]))
+        ok = 100 * k / len(h2h) >= h2h_min
+        return ok, f", H2H {k}/{len(h2h)} {n_txt}" if ok else ""
+
+    def n5(pct, team):
+        return round((pct or 0) * (team.get("n") or 5) / 100)
+
+    out = {}
+    regels = [
+        ("btts", "btts", "BTTS", lambda a, b: a > 0 and b > 0),
+        ("over25", "o25", "over 2.5", lambda a, b: a + b > 2),
+    ]
+    for key, f, txt, cond in regels:
+        if all(x.get(f) is not None for x in (th, ut, tv, uv)) and th[f] >= l5_min and ut[f] >= l5_min \
+                and tv[f] >= venue_min and uv[f] >= venue_min:
+            ok, extra = h2h_ok(cond, txt)
+            if ok:
+                out[key] = (f"{txt} in {n5(th[f], th)}/5 ({hn}) en {n5(ut[f], ut)}/5 ({an}) van de laatste 5, "
+                            f"thuis/uit-reeks {tv[f]:.0f}% en {uv[f]:.0f}%{extra}")
+    # teamgoals: team maakt zelf vaak 2+ en de tegenstander krijgt vaak 2+ tegen
+    for key, team, opp, tl5, ol5, tvn, ovn, naam_t, idx in (
+            ("thuis_over15", home, away, th, ut, tv, uv, hn, 0), ("uit_over15", away, home, ut, th, uv, tv, an, 1)):
+        vals = (tl5.get("s15"), ol5.get("c15"), tvn.get("s15"), ovn.get("c15"))
+        if None in vals:
+            continue
+        if tl5["s15"] >= pc.get("teamgoals_laatste5", 60) and ol5["c15"] >= pc.get("teamgoals_laatste5", 60) \
+                and tvn["s15"] >= venue_min and ovn["c15"] >= pc.get("teamgoals_tegen", 50):
+            ok, extra = h2h_ok(lambda a, b, i=idx: (a, b)[i] >= 2, f"met 2+ goals van {naam_t}")
+            if ok:
+                out[key] = (f"{naam_t} scoorde 2+ in {n5(tl5['s15'], tl5)}/5 van de laatste 5, tegenstander kreeg 2+ tegen in "
+                            f"{n5(ol5['c15'], ol5)}/5; thuis/uit-reeks {tvn['s15']:.0f}% / {ovn['c15']:.0f}%{extra}")
+    return out
+
+
 def blend(model_p, implied, weight, stats=None, w_stat=0.0):
     """Mengt model, bookmaker en echte statistiek. weight is een getal of {'uitslag': x, 'goals': y}."""
     stats = stats or {}

@@ -3,7 +3,7 @@
 Een webapp voor je telefoon. Elke ochtend krijg je:
 
 - **Top 10**: de 10 meest waarschijnlijke picks met een odd van 1.50 of hoger
-- **Top 5**: de 5 picks met de meeste value bij een odd van 1.90 of hoger
+- **Top 5**: eerst kanshebbers (de laatste 5, de thuis/uit-reeks en de recente H2H wijzen dezelfde kant op, bijv. BTTS of teamgoals over 1.5; kans 50%+), daarna de picks met de meeste value bij minimaal 55% kans en een odd van 1.70+, aangevuld tot 5 met odd 1.60+ (eventueel met licht negatieve value, label "lage value")
 - **Specials**: tot 5 picks voor teamwinst, winst + BTTS en over 2.5 + BTTS (kans 40%+, odd 1.70+, geen negatieve value)
 - **Combi**: de double en triple van de dag, 2 of 3 wedstrijden gecombineerd met een totaalodd rond 2 (double) en rond 3 (triple). Elk onderdeel heeft minimaal 60% kans, elke wedstrijd komt maar in één combi voor en niet als hij al een losse pick is, en binnen een combi is elke markt waar mogelijk anders
 - **Interessant vandaag**: tot 10 wedstrijden met minimaal 50% kans en odd 1.30+ die net niet aan de strengere eisen voldoen
@@ -86,13 +86,14 @@ Zijn er te weinig picks die aan de eisen voldoen, dan zie je er gewoon minder.
 
 | Instelling | Betekenis |
 |---|---|
-| `lijsten.veilig.min_odd` / `lijsten.value.min_odd` | minimale odd (1.50 / 1.90) |
+| `lijsten.veilig.min_odd` / `lijsten.value.min_odd` | minimale odd (1.50 / 1.60); `lijsten.value.stappen` bepaalt hoe de Top 5 wordt gevuld |
 | `aantal` | aantal picks per lijst |
 | `eisen.min_wedstrijden_per_team` | minimaal aantal gespeelde wedstrijden (10) |
 | `eisen.gewenst_h2h` | aantal recente H2H-duels voor vol gewicht (5) |
 | `eisen.min_h2h` / `eisen.h2h_max_dagen` | minimaal aantal recente H2H-duels (2) en hoe oud een duel mag zijn (365 dagen) |
 | `eisen.min_kans_veilig` / `min_kans_value` | minimale kans per lijst |
 | `model.gewicht_*` | hoe zwaar xG, H2H, vorm (`gewicht_laatste5`), de markt en de statistiek meetellen |
+| `patronen` | drempels voor kanshebbers: % in de laatste 5 (80), thuis/uit-reeks (60), recente H2H (50), teamgoals 2+ in de laatste 5 (60) en tegenstander 2+ tegen (50) |
 | `markten` | welke markten meedoen voor de Top 10/Top 5. Mogelijk: `1`, `X`, `2`, `1X`, `X2`, `over15`, `over25`, `over35`, `under25`, `under35`, `btts`, `btts_nee`, `over25_btts`, `thuis_over15`, `thuis_over25`, `uit_over15`, `uit_over25`, `btts_thuiswin`, `btts_uitwin` |
 
 Pas het bestand aan op GitHub (potloodje) → **Commit**. De volgende run gebruikt de nieuwe instellingen.

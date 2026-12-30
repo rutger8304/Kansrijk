@@ -12,13 +12,19 @@
       "opvullen": true
     },
     "value": {
-      "titel": "Top 5 (odd 1.90+)",
+      "titel": "Top 5 (odd 1.60+)",
       "aantal": 5,
-      "min_odd": 1.9,
+      "min_odd": 1.6,
       "max_odd": null,
       "sorteer_op": "value",
       "min_kans": 0.55,
-      "min_value": 0.0
+      "min_value": 0.0,
+      "stappen": [
+        {"patroon": true, "min_odd": 1.6, "min_kans": 0.5, "min_value": -0.05},
+        {"min_odd": 1.7, "min_value": 0.0},
+        {"min_odd": 1.6, "min_value": 0.0},
+        {"min_odd": 1.6, "min_value": -0.05, "label": "lage value"}
+      ]
     },
     "specials": {
       "titel": "Specials: winst & BTTS",
@@ -70,6 +76,13 @@
     },
     "max_goals": 10,
     "gewicht_statistiek": 0.15
+  },
+  "patronen": {
+    "laatste5": 80,
+    "reeks": 60,
+    "h2h": 50,
+    "teamgoals_laatste5": 60,
+    "teamgoals_tegen": 50
   },
   "markten": [
     "1",

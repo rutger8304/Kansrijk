@@ -270,7 +270,7 @@ def team_profile_from_pool(tid, games, side, table_row, current_sid, names=None)
         "scored": {"overall": o["gs"], vk: v["gs"] if v else None},
         "conceded": {"overall": o["gc"], vk: v["gc"] if v else None},
         "ppg10": o["ppg"], "ppg5": last5["ppg"] if last5 else None,
-        "l5": {k: last5.get(k) for k in ("n", "gs", "gc", "o05", "o15", "o25", "o35", "btts")} if last5 else None,
+        "l5": {k: last5.get(k) for k in ("n", "gs", "gc", "o05", "o15", "o25", "o35", "btts", "s15", "c15", "ppg")} if last5 else None,
         "ht_share": (ht / tot) if tot >= 8 else None,
         "kaart": {
             "positie": table_row.get("pos") if table_row else None,

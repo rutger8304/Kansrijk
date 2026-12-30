@@ -113,6 +113,8 @@
    "value": -0.0311,
    "uitslag": "gewonnen",
    "score": "3-1",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     2.01,
     0.99

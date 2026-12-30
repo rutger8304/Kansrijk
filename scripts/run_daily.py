@@ -121,6 +121,7 @@ def score_match(a, cfg):
     a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
              timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
     h2h_ok = len(a["h2h"]) >= h2h_min(cfg)
+    a["patronen"] = model.patronen(a["home"], a["away"], a["h2h"], cfg)
     picks = []
     for k in cfg["markten"]:
         odd = a["odds"].get(k)
@@ -128,7 +129,7 @@ def score_match(a, cfg):
             picks.append({
                 "markt": k, "markt_naam": naam(k, a), "odd": round(odd, 2),
                 "kans": round(p[k], 4), "kans_model": round(p_model[k], 4),
-                "value": round(p[k] * odd - 1, 4), "h2h_ok": h2h_ok,
+                "value": round(p[k] * odd - 1, 4), "h2h_ok": h2h_ok, "patroon": a["patronen"].get(k),
             })
     a["picks"] = picks
 
@@ -179,15 +180,32 @@ def select(candidates, cfg, locked=None):
             return (score_mix(c), c["kans"])
 
         lijst = [dict(p, gestart=True) for p in locked.get(lnaam, [])][: L["aantal"]]
-        passes = [(base_value, None)] + ([(-0.03, "geen value")] if L.get("opvullen") and base_value > -0.03 else [])
-        for min_value, label in passes:
-            for c in sorted((c for c in candidates if ok(c, min_value)), key=key, reverse=True):
+        if L.get("stappen"):
+            # stappen: eerst kanshebbers (patroon), dan strengere en daarna ruimere eisen om de lijst te vullen
+            passes = []
+            for st in L["stappen"]:
+                def ok_stap(c, st=st):
+                    if st.get("patroon") and not c.get("patroon"):
+                        return False
+                    if c["match_id"] in used or (L.get("alleen_markten") and c["markt"] not in L["alleen_markten"]):
+                        return False
+                    if c["odd"] < st.get("min_odd", L["min_odd"]) or (L.get("max_odd") and c["odd"] > L["max_odd"]):
+                        return False
+                    return c["kans"] >= st.get("min_kans", min_kans) and c["value"] >= st.get("min_value", base_value)
+                passes.append((ok_stap, st.get("label"), bool(st.get("patroon"))))
+        else:
+            passes = [((lambda c, mv=mv: ok(c, mv)), label, False) for mv, label in
+                      [(base_value, None)] + ([(-0.03, "geen value")] if L.get("opvullen") and base_value > -0.03 else [])]
+        for check, label, is_patroon in passes:
+            for c in sorted((c for c in candidates if check(c)), key=key, reverse=True):
                 if len(lijst) >= L["aantal"]:
                     break
                 if c["match_id"] in used:
                     continue
                 c = dict(c)
-                if label and c["value"] < base_value:
+                if is_patroon:
+                    c["label"] = "Kanshebber"
+                elif label:
                     c["label"] = label
                 lijst.append(c)
                 used.add(c["match_id"])
@@ -639,7 +657,7 @@ def main():
             if (p["match_id"], lnaam) in al:
                 continue
             history.append({k: p.get(k) for k in ("match_id", "thuis", "uit", "competitie", "aftrap", "markt",
-                                                  "markt_naam", "odd", "kans", "value")} | {"datum": datum, "lijst": lnaam, "uitslag": None})
+                                                  "markt_naam", "odd", "kans", "value", "patroon", "label")} | {"datum": datum, "lijst": lnaam, "uitslag": None})
     for cnaam, cb in combis.items():
         if (cb["id"], cnaam) in al:
             continue

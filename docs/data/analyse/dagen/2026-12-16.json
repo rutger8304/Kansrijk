@@ -66,6 +66,8 @@
      "value": -0.0316,
      "uitslag": "gewonnen",
      "score": "1-2",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.64,
       1.76
@@ -108,6 +110,8 @@
      "value": -0.0187,
      "uitslag": "gewonnen",
      "score": "0-3",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.32,
       1.67
@@ -150,6 +154,8 @@
      "value": -0.0432,
      "uitslag": "verloren",
      "score": "1-0",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.58,
       1.32
@@ -197,6 +203,8 @@
    "value": -0.0295,
    "uitslag": "verloren",
    "score": "1-0",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.31,
     1.52
@@ -242,6 +250,8 @@
    "value": -0.0342,
    "uitslag": "verloren",
    "score": "4-2",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.6,
     1.25
@@ -310,6 +320,8 @@
    "value": -0.0254,
    "uitslag": "verloren",
    "score": "0-3",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.32,
     1.67
@@ -378,6 +390,8 @@
    "value": -0.0429,
    "uitslag": "verloren",
    "score": "1-0",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.58,
     1.32
@@ -432,6 +446,8 @@
      "value": -0.0316,
      "uitslag": "gewonnen",
      "score": "1-2",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.64,
       1.76
@@ -474,6 +490,8 @@
      "value": -0.0187,
      "uitslag": "gewonnen",
      "score": "0-3",
+     "patroon": null,
+     "label": null,
      "verwacht": [
       1.32,
       1.67
@@ -518,6 +536,8 @@
    "value": -0.0373,
    "uitslag": "gewonnen",
    "score": "1-0",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.3,
     1.62
@@ -560,6 +580,8 @@
    "value": -0.0473,
    "uitslag": "gewonnen",
    "score": "1-2",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.64,
     1.76
@@ -602,6 +624,8 @@
    "value": 0.0179,
    "uitslag": "gewonnen",
    "score": "2-4",
+   "patroon": null,
+   "label": null,
    "verwacht": [
     1.23,
     1.84
