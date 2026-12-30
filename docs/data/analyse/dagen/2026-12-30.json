@@ -1,0 +1,105 @@
+{
+ "datum": "2026-12-30",
+ "samenvatting": {
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.587,
+  "winst": 0.65,
+  "roi": 0.65
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "gemist": [
+  {
+   "wedstrijd": "Point Fortin – Cunupia",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 1.5",
+   "kans": 0.83,
+   "odd": null,
+   "score": "4-5"
+  },
+  {
+   "wedstrijd": "Point Fortin – Cunupia",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Over 2.5",
+   "kans": 0.598,
+   "odd": 1.57,
+   "score": "4-5"
+  },
+  {
+   "wedstrijd": "Point Fortin – Cunupia",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.597,
+   "odd": null,
+   "score": "4-5"
+  },
+  {
+   "wedstrijd": "Point Fortin – Cunupia",
+   "competitie": "Trinidad and Tobago TT Pro League",
+   "markt": "BTTS",
+   "kans": 0.559,
+   "odd": null,
+   "score": "4-5"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "Brisbane Roar",
+   "uit": "Perth Glory FC",
+   "competitie": "Australia A-League",
+   "aftrap": "2026-12-30T09:40:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.65,
+   "kans": 0.5869,
+   "value": -0.0317,
+   "uitslag": "gewonnen",
+   "score": "1-3",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.52,
+    1.25
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Brisbane Roar scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Perth Glory FC scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 1.6 per wedstrijd)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.52 – 1.25",
+    "Brisbane Roar thuis: 1.0 voor / 1.5 tegen, O2.5 60%, BTTS 70%",
+    "Perth Glory FC uit: 0.8 voor / 1.4 tegen, O2.5 50%, BTTS 60%",
+    "Laatste 5: Brisbane Roar 0.8 voor / 0.8 tegen, Perth Glory FC 0.6 voor / 1.0 tegen",
+    "H2H 10: 5W 1G 4V, 3.3 goals p/w, O2.5 80%, BTTS 90% (4 in het afgelopen jaar, laatste 2026-10-23)",
+    "Odd favoriet: 1.85"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}

@@ -1,6 +1,7 @@
 {
- "bijgewerkt": "2026-12-29",
+ "bijgewerkt": "2026-12-30",
  "dagen": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
@@ -17,12 +18,12 @@
   "2026-12-14"
  ],
  "losse_picks": {
-  "n": 112,
-  "goed": 62,
-  "raak": 0.554,
+  "n": 113,
+  "goed": 63,
+  "raak": 0.558,
   "verwacht": 0.641,
-  "winst": -13.7,
-  "roi": -0.122
+  "winst": -13.05,
+  "roi": -0.115
  },
  "combis": {
   "n": 18,
@@ -34,12 +35,12 @@
  },
  "per_lijst": {
   "interessant": {
-   "n": 90,
-   "goed": 53,
-   "raak": 0.589,
-   "verwacht": 0.651,
-   "winst": -8.42,
-   "roi": -0.094
+   "n": 91,
+   "goed": 54,
+   "raak": 0.593,
+   "verwacht": 0.65,
+   "winst": -7.77,
+   "roi": -0.085
   },
   "value": {
    "n": 11,
@@ -84,12 +85,12 @@
    "roi": -0.053
   },
   "Beide teams scoren": {
-   "n": 29,
-   "goed": 13,
-   "raak": 0.448,
+   "n": 30,
+   "goed": 14,
+   "raak": 0.467,
    "verwacht": 0.589,
-   "winst": -5.76,
-   "roi": -0.199
+   "winst": -5.11,
+   "roi": -0.17
   },
   "Dubbele kans X2": {
    "n": 3,
@@ -150,12 +151,12 @@
    "roi": -0.192
   },
   "55-60%": {
-   "n": 27,
-   "goed": 12,
-   "raak": 0.444,
+   "n": 28,
+   "goed": 13,
+   "raak": 0.464,
    "verwacht": 0.577,
-   "winst": -5.22,
-   "roi": -0.193
+   "winst": -4.57,
+   "roi": -0.163
   },
   "<55%": {
    "n": 14,
@@ -223,6 +224,14 @@
    "winst": -0.43,
    "roi": -0.061
   },
+  "Australia A-League": {
+   "n": 6,
+   "goed": 6,
+   "raak": 1.0,
+   "verwacht": 0.598,
+   "winst": 4.26,
+   "roi": 0.71
+  },
   "Italy Serie B": {
    "n": 6,
    "goed": 3,
@@ -230,14 +239,6 @@
    "verwacht": 0.655,
    "winst": -1.36,
    "roi": -0.227
-  },
-  "Australia A-League": {
-   "n": 5,
-   "goed": 5,
-   "raak": 1.0,
-   "verwacht": 0.6,
-   "winst": 3.61,
-   "roi": 0.722
   },
   "England EFL League Two": {
    "n": 5,
@@ -379,7 +380,7 @@
   },
   "vorm_weinig_goals": {
    "fout": 15,
-   "goed": 31
+   "goed": 34
   },
   "verrassing": {
    "fout": 14,
@@ -411,7 +412,7 @@
   },
   "bevestigd": {
    "fout": 0,
-   "goed": 62
+   "goed": 63
   },
   "h2h_tegen": {
    "fout": 0,
@@ -427,15 +428,15 @@
   "roi": null
  },
  "nieuw_model": {
-  "n": 0,
-  "goed": 0,
-  "raak": null,
-  "verwacht": null,
-  "winst": 0,
-  "roi": null
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.587,
+  "winst": 0.65,
+  "roi": 0.65
  },
  "kansenscan": {
-  "wedstrijden": 405,
+  "wedstrijden": 406,
   "rijen": [
    {
     "markt": "Uitploeg over 2.5",
@@ -545,13 +546,13 @@
     "markt": "Dubbele kans 1X",
     "key": "1X",
     "band": "70-80%",
-    "n": 121,
-    "raak": 0.835,
+    "n": 122,
+    "raak": 0.828,
     "verwacht": 0.743,
     "n_odds": 4,
     "roi": -0.342,
     "bookmaker": 0.756,
-    "verschil": 0.092,
+    "verschil": 0.085,
     "kans_signaal": true
    },
    {
@@ -649,13 +650,13 @@
     "markt": "Dubbele kans X2",
     "key": "X2",
     "band": "50-60%",
-    "n": 144,
-    "raak": 0.576,
+    "n": 145,
+    "raak": 0.579,
     "verwacht": 0.553,
     "n_odds": 6,
     "roi": 0.172,
     "bookmaker": 0.539,
-    "verschil": 0.023,
+    "verschil": 0.026,
     "kans_signaal": false
    },
    {
@@ -688,13 +689,13 @@
     "markt": "Gelijkspel",
     "key": "X",
     "band": "<30%",
-    "n": 404,
-    "raak": 0.287,
+    "n": 405,
+    "raak": 0.286,
     "verwacht": 0.242,
-    "n_odds": 401,
-    "roi": 0.063,
+    "n_odds": 402,
+    "roi": 0.061,
     "bookmaker": 0.25,
-    "verschil": 0.045,
+    "verschil": 0.044,
     "kans_signaal": false
    },
    {
@@ -766,7 +767,7 @@
     "markt": "Over 0.5",
     "key": "over05",
     "band": "80%+",
-    "n": 405,
+    "n": 406,
     "raak": 0.943,
     "verwacht": 0.939,
     "n_odds": 280,
@@ -779,26 +780,52 @@
     "markt": "Under 2.5",
     "key": "under25",
     "band": "40-50%",
-    "n": 210,
-    "raak": 0.467,
+    "n": 211,
+    "raak": 0.464,
     "verwacht": 0.447,
-    "n_odds": 210,
-    "roi": -0.032,
+    "n_odds": 211,
+    "roi": -0.037,
     "bookmaker": 0.453,
-    "verschil": 0.02,
+    "verschil": 0.017,
     "kans_signaal": false
    },
    {
     "markt": "Over 1.5",
     "key": "over15",
     "band": "70-80%",
-    "n": 238,
-    "raak": 0.769,
+    "n": 239,
+    "raak": 0.77,
     "verwacht": 0.759,
-    "n_odds": 236,
-    "roi": -0.055,
+    "n_odds": 237,
+    "roi": -0.054,
     "bookmaker": 0.773,
-    "verschil": 0.01,
+    "verschil": 0.011,
+    "kans_signaal": false
+   },
+   {
+    "markt": "Over 3.5",
+    "key": "over35",
+    "band": "<30%",
+    "n": 116,
+    "raak": 0.293,
+    "verwacht": 0.268,
+    "n_odds": 114,
+    "roi": -0.056,
+    "bookmaker": 0.298,
+    "verschil": 0.025,
+    "kans_signaal": false
+   },
+   {
+    "markt": "BTTS",
+    "key": "btts",
+    "band": "50-60%",
+    "n": 246,
+    "raak": 0.573,
+    "verwacht": 0.557,
+    "n_odds": 243,
+    "roi": -0.058,
+    "bookmaker": 0.574,
+    "verschil": 0.016,
     "kans_signaal": false
    },
    {
@@ -812,32 +839,6 @@
     "roi": null,
     "bookmaker": null,
     "verschil": -0.06,
-    "kans_signaal": false
-   },
-   {
-    "markt": "BTTS",
-    "key": "btts",
-    "band": "50-60%",
-    "n": 245,
-    "raak": 0.571,
-    "verwacht": 0.557,
-    "n_odds": 242,
-    "roi": -0.061,
-    "bookmaker": 0.574,
-    "verschil": 0.014,
-    "kans_signaal": false
-   },
-   {
-    "markt": "Over 3.5",
-    "key": "over35",
-    "band": "<30%",
-    "n": 115,
-    "raak": 0.287,
-    "verwacht": 0.268,
-    "n_odds": 113,
-    "roi": -0.073,
-    "bookmaker": 0.298,
-    "verschil": 0.019,
     "kans_signaal": false
    },
    {
@@ -867,19 +868,6 @@
     "kans_signaal": false
    },
    {
-    "markt": "Under 3.5",
-    "key": "under35",
-    "band": "70-80%",
-    "n": 111,
-    "raak": 0.712,
-    "verwacht": 0.729,
-    "n_odds": 109,
-    "roi": -0.08,
-    "bookmaker": 0.729,
-    "verschil": -0.017,
-    "kans_signaal": false
-   },
-   {
     "markt": "BTTS",
     "key": "btts",
     "band": "40-50%",
@@ -906,29 +894,42 @@
     "kans_signaal": false
    },
    {
+    "markt": "Under 3.5",
+    "key": "under35",
+    "band": "70-80%",
+    "n": 112,
+    "raak": 0.705,
+    "verwacht": 0.729,
+    "n_odds": 110,
+    "roi": -0.089,
+    "bookmaker": 0.728,
+    "verschil": -0.024,
+    "kans_signaal": false
+   },
+   {
     "markt": "Under 1.5",
     "key": "under15",
     "band": "<30%",
-    "n": 385,
-    "raak": 0.216,
+    "n": 386,
+    "raak": 0.215,
     "verwacht": 0.213,
-    "n_odds": 378,
-    "roi": -0.091,
+    "n_odds": 379,
+    "roi": -0.094,
     "bookmaker": 0.23,
-    "verschil": 0.003,
+    "verschil": 0.002,
     "kans_signaal": false
    },
    {
     "markt": "Over 2.5",
     "key": "over25",
     "band": "50-60%",
-    "n": 210,
-    "raak": 0.533,
+    "n": 211,
+    "raak": 0.536,
     "verwacht": 0.553,
-    "n_odds": 210,
-    "roi": -0.102,
+    "n_odds": 211,
+    "roi": -0.098,
     "bookmaker": 0.562,
-    "verschil": -0.02,
+    "verschil": -0.017,
     "kans_signaal": false
    },
    {
@@ -961,13 +962,13 @@
     "markt": "BTTS nee",
     "key": "btts_nee",
     "band": "40-50%",
-    "n": 245,
-    "raak": 0.429,
+    "n": 246,
+    "raak": 0.427,
     "verwacht": 0.443,
-    "n_odds": 242,
-    "roi": -0.118,
+    "n_odds": 243,
+    "roi": -0.122,
     "bookmaker": 0.456,
-    "verschil": -0.014,
+    "verschil": -0.016,
     "kans_signaal": false
    },
    {
@@ -1026,13 +1027,13 @@
     "markt": "Thuiswinst",
     "key": "1",
     "band": "40-50%",
-    "n": 146,
-    "raak": 0.425,
-    "verwacht": 0.446,
-    "n_odds": 145,
-    "roi": -0.158,
-    "bookmaker": 0.478,
-    "verschil": -0.021,
+    "n": 147,
+    "raak": 0.422,
+    "verwacht": 0.447,
+    "n_odds": 146,
+    "roi": -0.163,
+    "bookmaker": 0.479,
+    "verschil": -0.025,
     "kans_signaal": false
    },
    {
@@ -1078,13 +1079,13 @@
     "markt": "BTTS + uitwinst",
     "key": "btts_uitwin",
     "band": "<30%",
-    "n": 397,
-    "raak": 0.136,
+    "n": 398,
+    "raak": 0.138,
     "verwacht": 0.179,
     "n_odds": 15,
     "roi": -0.193,
     "bookmaker": 0.204,
-    "verschil": -0.043,
+    "verschil": -0.041,
     "kans_signaal": false
    },
    {
@@ -1104,13 +1105,13 @@
     "markt": "BTTS + thuiswinst",
     "key": "btts_thuiswin",
     "band": "<30%",
-    "n": 389,
-    "raak": 0.183,
+    "n": 390,
+    "raak": 0.182,
     "verwacht": 0.204,
     "n_odds": 16,
     "roi": -0.206,
     "bookmaker": 0.201,
-    "verschil": -0.021,
+    "verschil": -0.022,
     "kans_signaal": false
    },
    {
@@ -1156,13 +1157,13 @@
     "markt": "Uitploeg over 1.5",
     "key": "uit_over15",
     "band": "30-40%",
-    "n": 174,
-    "raak": 0.293,
+    "n": 175,
+    "raak": 0.297,
     "verwacht": 0.356,
     "n_odds": 7,
     "roi": -0.251,
     "bookmaker": 0.358,
-    "verschil": -0.063,
+    "verschil": -0.059,
     "kans_signaal": false
    },
    {
@@ -1195,13 +1196,26 @@
     "markt": "Over 2.5 + BTTS",
     "key": "over25_btts",
     "band": "40-50%",
-    "n": 251,
-    "raak": 0.382,
+    "n": 252,
+    "raak": 0.385,
     "verwacht": 0.455,
     "n_odds": 12,
     "roi": -0.317,
     "bookmaker": 0.467,
-    "verschil": -0.073,
+    "verschil": -0.07,
+    "kans_signaal": false
+   },
+   {
+    "markt": "Uitwinst",
+    "key": "2",
+    "band": "<30%",
+    "n": 154,
+    "raak": 0.149,
+    "verwacht": 0.236,
+    "n_odds": 153,
+    "roi": -0.324,
+    "bookmaker": 0.2,
+    "verschil": -0.087,
     "kans_signaal": false
    },
    {
@@ -1218,29 +1232,16 @@
     "kans_signaal": false
    },
    {
-    "markt": "Uitwinst",
-    "key": "2",
-    "band": "<30%",
-    "n": 153,
-    "raak": 0.144,
-    "verwacht": 0.235,
-    "n_odds": 152,
-    "roi": -0.346,
-    "bookmaker": 0.2,
-    "verschil": -0.091,
-    "kans_signaal": false
-   },
-   {
     "markt": "Uitploeg over 2.5",
     "key": "uit_over25",
     "band": "<30%",
-    "n": 388,
-    "raak": 0.144,
+    "n": 389,
+    "raak": 0.147,
     "verwacht": 0.159,
     "n_odds": 14,
     "roi": -0.349,
     "bookmaker": 0.19,
-    "verschil": -0.015,
+    "verschil": -0.012,
     "kans_signaal": false
    },
    {
@@ -1312,20 +1313,20 @@
     "markt": "Thuisploeg over 1.5",
     "key": "thuis_over15",
     "band": "40-50%",
-    "n": 178,
-    "raak": 0.421,
+    "n": 179,
+    "raak": 0.419,
     "verwacht": 0.451,
     "n_odds": 5,
     "roi": -0.634,
     "bookmaker": 0.5,
-    "verschil": -0.03,
+    "verschil": -0.032,
     "kans_signaal": false
    },
    {
     "markt": "Thuisploeg over 2.5",
     "key": "thuis_over25",
     "band": "<30%",
-    "n": 371,
+    "n": 372,
     "raak": 0.199,
     "verwacht": 0.191,
     "n_odds": 15,
