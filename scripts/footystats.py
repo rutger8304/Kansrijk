@@ -147,7 +147,20 @@ def odds_from_match(m):
     for n in ("05", "15", "25", "35"):
         o[f"over{n}"] = fnum(first(m, f"odds_ft_over{n}"))
         o[f"under{n}"] = fnum(first(m, f"odds_ft_under{n}"))
+    # dubbele kans (FootyStats levert die bij veel wedstrijden mee)
+    o["1X"] = fnum(first(m, "odds_doublechance_1x", "odds_doublechance_1X", "odds_dc_1x"))
+    o["X2"] = fnum(first(m, "odds_doublechance_x2", "odds_doublechance_X2", "odds_dc_x2"))
+    o["12"] = fnum(first(m, "odds_doublechance_12", "odds_dc_12"))
+    # teamgoals, als FootyStats ze meestuurt (team_a = thuisploeg, team_b = uitploeg)
+    for n in ("15", "25"):
+        o[f"thuis_over{n}"] = fnum(first(m, f"odds_team_a_over{n}", f"odds_home_over{n}", f"odds_team_a_goals_over{n}"))
+        o[f"uit_over{n}"] = fnum(first(m, f"odds_team_b_over{n}", f"odds_away_over{n}", f"odds_team_b_goals_over{n}"))
     return {k: v for k, v in o.items() if v and v > 1.0}
+
+
+def odds_velden(m):
+    """Namen van alle odds-velden met een waarde in een FootyStats-wedstrijd (voor de runlog)."""
+    return sorted(k for k, v in (m or {}).items() if str(k).startswith("odds_") and fnum(v) not in (None, 0.0))
 
 
 def team_profile(blocks):

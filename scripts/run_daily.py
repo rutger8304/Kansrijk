@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).parent))
 
 import model  # noqa: E402
-from footystats import FootyStats, first, fnum, h2h_from_match, odds_from_match, team_profile  # noqa: E402
+from footystats import FootyStats, first, fnum, h2h_from_match, odds_from_match, odds_velden, team_profile  # noqa: E402
 from profiles import build_pool, h2h_from_pool, team_profile_from_pool  # noqa: E402
 from settle import settle_history  # noqa: E402
 
@@ -27,6 +27,7 @@ DATA = ROOT / "docs" / "data"
 
 
 LOG = []
+ODDS_VELDEN = {}   # welke odds-velden FootyStats meestuurt, met het aantal wedstrijden (voor de runlog)
 
 
 def log(*a):
@@ -73,6 +74,8 @@ def analyse_match(m, fs, cfg, pool, tables, names, lastx_cache):
         detail = {}
     h2h_alle = h2h_from_match(detail, hid, aid) or h2h_from_pool(pool, hid, aid)
     h2h = recente_h2h(h2h_alle, fnum(first(m, "date_unix")), cfg)
+    for k in set(odds_velden(detail)) | set(odds_velden(m)):
+        ODDS_VELDEN[k] = ODDS_VELDEN.get(k, 0) + 1
     odds = odds_from_match(detail or {}) or {}
     odds.update({k: v for k, v in odds_from_match(m).items() if k not in odds})
 
@@ -669,6 +672,9 @@ def main():
                         "benen": [dict(b, uitslag=None) for b in cb["benen"]]})
     history = history[-3000:]
     hist_path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
+    if ODDS_VELDEN:
+        log("FootyStats odds-velden (aantal wedstrijden):",
+            ", ".join(f"{k} {n}" for k, n in sorted(ODDS_VELDEN.items(), key=lambda kv: -kv[1])))
     log("Klaar:", {k: len(v["picks"]) for k, v in lijsten.items()}, {k: (v["odd"], v["kans"]) for k, v in combis.items()},
         f"{len(wedstrijden)} wedstrijdprofielen")
     # runverslag (zonder API-sleutels) zodat problemen achteraf te zien zijn
