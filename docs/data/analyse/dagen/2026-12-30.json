@@ -1,12 +1,12 @@
 {
  "datum": "2026-12-30",
  "samenvatting": {
-  "n": 1,
-  "goed": 1,
-  "raak": 1.0,
-  "verwacht": 0.587,
-  "winst": 0.65,
-  "roi": 0.65
+  "n": 14,
+  "goed": 6,
+  "raak": 0.429,
+  "verwacht": 0.564,
+  "winst": -3.68,
+  "roi": -0.263
  },
  "combis": {
   "n": 0,
@@ -18,6 +18,30 @@
  },
  "gemist": [
   {
+   "wedstrijd": "Rangers – Dundee",
+   "competitie": "Scotland Premiership",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.927,
+   "odd": 1.02,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Rangers – Dundee",
+   "competitie": "Scotland Premiership",
+   "markt": "Over 1.5",
+   "kans": 0.873,
+   "odd": 1.05,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Dundee United – Celtic",
+   "competitie": "Scotland Premiership",
+   "markt": "Over 1.5",
+   "kans": 0.851,
+   "odd": 1.06,
+   "score": "1-2"
+  },
+  {
    "wedstrijd": "Point Fortin – Cunupia",
    "competitie": "Trinidad and Tobago TT Pro League",
    "markt": "Over 1.5",
@@ -26,31 +50,548 @@
    "score": "4-5"
   },
   {
-   "wedstrijd": "Point Fortin – Cunupia",
-   "competitie": "Trinidad and Tobago TT Pro League",
-   "markt": "Over 2.5",
-   "kans": 0.598,
-   "odd": 1.57,
-   "score": "4-5"
-  },
-  {
-   "wedstrijd": "Point Fortin – Cunupia",
-   "competitie": "Trinidad and Tobago TT Pro League",
+   "wedstrijd": "Dundee United – Celtic",
+   "competitie": "Scotland Premiership",
    "markt": "Dubbele kans X2",
-   "kans": 0.597,
-   "odd": null,
-   "score": "4-5"
+   "kans": 0.83,
+   "odd": 1.11,
+   "score": "1-2"
   },
   {
-   "wedstrijd": "Point Fortin – Cunupia",
-   "competitie": "Trinidad and Tobago TT Pro League",
-   "markt": "BTTS",
-   "kans": 0.559,
-   "odd": null,
-   "score": "4-5"
+   "wedstrijd": "Coventry City – Brentford",
+   "competitie": "England Premier League",
+   "markt": "Over 1.5",
+   "kans": 0.817,
+   "odd": 1.17,
+   "score": "1-3"
+  },
+  {
+   "wedstrijd": "Rangers – Dundee",
+   "competitie": "Scotland Premiership",
+   "markt": "Thuiswinst",
+   "kans": 0.803,
+   "odd": 1.07,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Benfica II – Sporting CP II",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.793,
+   "odd": 1.2,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Coventry City – Brentford",
+   "competitie": "England Premier League",
+   "markt": "Dubbele kans X2",
+   "kans": 0.777,
+   "odd": 1.2,
+   "score": "1-3"
+  },
+  {
+   "wedstrijd": "Lusitania Lourosa – União de Leiria",
+   "competitie": "Portugal LigaPro",
+   "markt": "Over 1.5",
+   "kans": 0.767,
+   "odd": 1.24,
+   "score": "3-3"
   }
  ],
  "picks": [
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "CD Feirense",
+   "uit": "CD Tondela",
+   "competitie": "Portugal LigaPro",
+   "aftrap": "2026-12-30T19:00:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.83,
+   "kans": 0.5341,
+   "value": -0.0226,
+   "uitslag": "verloren",
+   "score": "2-3",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.21,
+    1.31
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (53%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.12,
+     "kans": 0.7897
+    },
+    {
+     "naam": "Over 1.5",
+     "odd": 1.33,
+     "kans": 0.6882
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.91,
+     "kans": 0.4853
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 1.9,
+     "kans": 0.4522
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 2.15,
+     "kans": 0.4275
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.21 – 1.31",
+    "CD Feirense thuis: 0.5 voor / 0.8 tegen, O2.5 30%, BTTS 30%",
+    "CD Tondela uit: 0.9 voor / 1.6 tegen, O2.5 40%, BTTS 50%",
+    "Laatste 5: CD Feirense 1.0 voor / 1.0 tegen, CD Tondela 1.2 voor / 1.6 tegen",
+    "H2H: geen duels in het afgelopen jaar (laatste 2025-04-05)",
+    "Odd favoriet: 1.90"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "value",
+   "thuis": "Crystal Palace",
+   "uit": "AFC Bournemouth",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T20:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.85,
+   "kans": 0.5837,
+   "value": 0.0798,
+   "uitslag": "verloren",
+   "score": "0-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.6,
+    1.62
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "vorm_weinig_goals",
+     "AFC Bournemouth scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.8145
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.29,
+     "kans": 0.709
+    },
+    {
+     "naam": "AFC Bournemouth over 1.5 goals",
+     "odd": null,
+     "kans": 0.4911
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 2.03,
+     "kans": 0.4261
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.6 – 1.62",
+    "Crystal Palace thuis: 1.8 voor / 1.6 tegen, O2.5 70%, BTTS 80%",
+    "AFC Bournemouth uit: 1.8 voor / 1.7 tegen, O2.5 90%, BTTS 80%",
+    "Laatste 5: Crystal Palace 2.0 voor / 1.8 tegen, AFC Bournemouth 0.8 voor / 2.2 tegen",
+    "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-05-03)",
+    "Odd favoriet: 2.03"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "value",
+   "thuis": "Manchester United",
+   "uit": "Sunderland",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T20:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.78,
+   "kans": 0.5618,
+   "value": 0.0001,
+   "uitslag": "verloren",
+   "score": "2-0",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.74,
+    1.39
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.2,
+     "kans": 0.8073
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.16,
+     "kans": 0.8069
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.55,
+     "kans": 0.5678
+    },
+    {
+     "naam": "Manchester United over 1.5 goals",
+     "odd": null,
+     "kans": 0.5174
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.74 – 1.39",
+    "Manchester United thuis: 1.8 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
+    "Sunderland uit: 1.1 voor / 1.7 tegen, O2.5 50%, BTTS 50%",
+    "Laatste 5: Manchester United 1.8 voor / 1.4 tegen, Sunderland 1.4 voor / 1.4 tegen",
+    "H2H 1: 0W 1G 0V, 0.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-05-09)",
+    "Odd favoriet: 1.55"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "veilig",
+   "thuis": "St. Johnstone",
+   "uit": "Hearts",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-30T20:45:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.5,
+   "kans": 0.6627,
+   "value": -0.0059,
+   "uitslag": "verloren",
+   "score": "0-0",
+   "patroon": null,
+   "label": "geen value",
+   "verwacht": [
+    1.54,
+    2.15
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "verrassing",
+     "Uitslag (0 goals) week sterk af van de verwachting (3.7)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.15,
+     "kans": 0.8045
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 2.25,
+     "kans": 0.4304
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 4.2,
+     "kans": 0.2183
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.54 – 2.15",
+    "St. Johnstone thuis: 1.67 voor / 1.89 tegen, O2.5 67%, BTTS 89%",
+    "Hearts uit: 2.2 voor / 1.9 tegen, O2.5 60%, BTTS 50%",
+    "Laatste 5: St. Johnstone 2.6 voor / 3.2 tegen, Hearts 1.6 voor / 0.8 tegen",
+    "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-08-29)",
+    "Odd favoriet: 1.61"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "value",
+   "thuis": "Hibernian",
+   "uit": "St. Mirren",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-30T20:45:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.67,
+   "kans": 0.5815,
+   "value": -0.0289,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.63,
+    1.46
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.17,
+     "kans": 0.7736
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 1.8,
+     "kans": 0.4893
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.63 – 1.46",
+    "Hibernian thuis: 1.1 voor / 2.1 tegen, O2.5 80%, BTTS 80%",
+    "St. Mirren uit: 1.3 voor / 1.8 tegen, O2.5 50%, BTTS 40%",
+    "Laatste 5: Hibernian 1.0 voor / 1.8 tegen, St. Mirren 2.0 voor / 2.2 tegen",
+    "H2H 2: 1W 1G 0V, 2.0 goals p/w, O2.5 0%, BTTS 50% (2 in het afgelopen jaar, laatste 2026-10-28)",
+    "Odd favoriet: 1.80"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "value",
+   "thuis": "Kilmarnock",
+   "uit": "Falkirk",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-30T20:45:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.67,
+   "kans": 0.5804,
+   "value": -0.0307,
+   "uitslag": "verloren",
+   "score": "2-1",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.51,
+    1.59
+   ],
+   "redenen": [
+    [
+     "pech",
+     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.16,
+     "kans": 0.7801
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.33,
+     "kans": 0.6882
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.5,
+     "kans": 0.6229
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.57,
+     "kans": 0.5961
+    },
+    {
+     "naam": "Over 2.5 + BTTS",
+     "odd": null,
+     "kans": 0.5245
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.51 – 1.59",
+    "Kilmarnock thuis: 1.4 voor / 2.6 tegen, O2.5 80%, BTTS 80%",
+    "Falkirk uit: 1.4 voor / 1.2 tegen, O2.5 50%, BTTS 70%",
+    "Laatste 5: Kilmarnock 1.2 voor / 1.6 tegen, Falkirk 0.6 voor / 1.0 tegen",
+    "H2H 2: 0W 0G 2V, 4.5 goals p/w, O2.5 100%, BTTS 50% (2 in het afgelopen jaar, laatste 2026-10-24)",
+    "Odd favoriet: 2.15"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "specials",
+   "thuis": "Aston Villa",
+   "uit": "Liverpool",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T21:15:00+01:00",
+   "markt": "1",
+   "markt_naam": "Thuiswinst",
+   "odd": 2.5,
+   "kans": 0.403,
+   "value": 0.0075,
+   "uitslag": "verloren",
+   "score": "2-5",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.83,
+    1.44
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (40%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "verrassing",
+     "Uitslag (7 goals) week sterk af van de verwachting (3.3)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.08,
+     "kans": 0.8493
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.34,
+     "kans": 0.6744
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.36,
+     "kans": 0.6537
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.53,
+     "kans": 0.6097
+    },
+    {
+     "naam": "Aston Villa over 1.5 goals",
+     "odd": null,
+     "kans": 0.5386
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.83 – 1.44",
+    "Aston Villa thuis: 2.2 voor / 1.0 tegen, O2.5 60%, BTTS 70%",
+    "Liverpool uit: 2.1 voor / 1.3 tegen, O2.5 60%, BTTS 60%",
+    "Laatste 5: Aston Villa 2.8 voor / 0.8 tegen, Liverpool 0.8 voor / 1.4 tegen",
+    "H2H 1: 1W 0G 0V, 6.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-05-15)",
+    "Odd favoriet: 2.50"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "GD Estoril Praia",
+   "uit": "Alverca",
+   "competitie": "Portugal Liga NOS",
+   "aftrap": "2026-12-30T21:15:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.9,
+   "kans": 0.5202,
+   "value": -0.0117,
+   "uitslag": "verloren",
+   "score": "1-1",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.28,
+    1.59
+   ],
+   "redenen": [
+    [
+     "muntworp",
+     "Lage kans (52%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "GD Estoril Praia scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.7547
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.42,
+     "kans": 0.6631
+    },
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.44,
+     "kans": 0.6368
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.65,
+     "kans": 0.5653
+    },
+    {
+     "naam": "Gelijkspel",
+     "odd": 3.4,
+     "kans": 0.2678
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.28 – 1.59",
+    "GD Estoril Praia thuis: 0.7 voor / 1.5 tegen, O2.5 40%, BTTS 50%",
+    "Alverca uit: 1.1 voor / 1.4 tegen, O2.5 50%, BTTS 50%",
+    "Laatste 5: GD Estoril Praia 0.8 voor / 2.2 tegen, Alverca 1.6 voor / 1.4 tegen",
+    "H2H 1: 0W 1G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-05-10)",
+    "Odd favoriet: 2.60"
+   ]
+  },
   {
    "datum": "2026-12-30",
    "lijst": "interessant",
@@ -97,6 +638,226 @@
     "Laatste 5: Brisbane Roar 0.8 voor / 0.8 tegen, Perth Glory FC 0.6 voor / 1.0 tegen",
     "H2H 10: 5W 1G 4V, 3.3 goals p/w, O2.5 80%, BTTS 90% (4 in het afgelopen jaar, laatste 2026-10-23)",
     "Odd favoriet: 1.85"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "Fulham",
+   "uit": "Arsenal",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T20:30:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.95,
+   "kans": 0.5205,
+   "value": 0.0149,
+   "uitslag": "gewonnen",
+   "score": "1-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.28,
+    1.73
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (52%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 40%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Fulham scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ],
+    [
+     "btts_vs_favoriet",
+     "BTTS terwijl één team grote favoriet was (odd 1.46)"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.28 – 1.73",
+    "Fulham thuis: 1.0 voor / 1.7 tegen, O2.5 40%, BTTS 50%",
+    "Arsenal uit: 1.3 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
+    "Laatste 5: Fulham 0.6 voor / 2.4 tegen, Arsenal 2.2 voor / 1.8 tegen",
+    "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-05-02)",
+    "Odd favoriet: 1.46"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "Newcastle United",
+   "uit": "Nottingham Forest",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T20:30:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.8,
+   "kans": 0.5471,
+   "value": -0.0151,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.59,
+    1.22
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (55%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.59 – 1.22",
+    "Newcastle United thuis: 1.4 voor / 1.4 tegen, O2.5 70%, BTTS 70%",
+    "Nottingham Forest uit: 1.1 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
+    "Laatste 5: Newcastle United 2.0 voor / 1.0 tegen, Nottingham Forest 1.0 voor / 1.2 tegen",
+    "H2H 1: 0W 1G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-05-10)",
+    "Odd favoriet: 1.97"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "value",
+   "thuis": "Aberdeen",
+   "uit": "Motherwell",
+   "competitie": "Scotland Premiership",
+   "aftrap": "2026-12-30T20:45:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.64,
+   "kans": 0.5884,
+   "value": -0.0351,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.51,
+    1.46
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.51 – 1.46",
+    "Aberdeen thuis: 0.8 voor / 1.4 tegen, O2.5 50%, BTTS 30%",
+    "Motherwell uit: 1.2 voor / 2.1 tegen, O2.5 60%, BTTS 80%",
+    "Laatste 5: Aberdeen 1.0 voor / 2.2 tegen, Motherwell 0.8 voor / 1.2 tegen",
+    "H2H 3: 2W 0G 1V, 2.67 goals p/w, O2.5 33%, BTTS 0% (3 in het afgelopen jaar, laatste 2026-09-15)",
+    "Odd favoriet: 2.18"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "Carrick Rangers",
+   "uit": "Glentoran",
+   "competitie": "Northern Ireland NIFL Premiership",
+   "aftrap": "2026-12-30T20:45:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.4,
+   "kans": 0.6813,
+   "value": -0.0462,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.01,
+    1.53
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.01 – 1.53",
+    "Carrick Rangers thuis: 1.5 voor / 2.0 tegen, O2.5 70%, BTTS 80%",
+    "Glentoran uit: 1.0 voor / 1.2 tegen, O2.5 40%, BTTS 60%",
+    "Laatste 5: Carrick Rangers 1.4 voor / 2.2 tegen, Glentoran 1.4 voor / 1.0 tegen",
+    "H2H 4: 0W 1G 3V, 2.5 goals p/w, O2.5 25%, BTTS 0% (4 in het afgelopen jaar, laatste 2026-11-07)",
+    "Odd favoriet: 2.22"
+   ]
+  },
+  {
+   "datum": "2026-12-30",
+   "lijst": "interessant",
+   "thuis": "Ipswich Town",
+   "uit": "Chelsea",
+   "competitie": "England Premier League",
+   "aftrap": "2026-12-30T21:15:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.88,
+   "kans": 0.5482,
+   "value": 0.0306,
+   "uitslag": "gewonnen",
+   "score": "0-4",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.21,
+    1.74
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "muntworp",
+     "Lage kans (55%): bijna een muntworp"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Ipswich Town scoorde de laatste 5 wedstrijden maar 0.2 per wedstrijd"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.21 – 1.74",
+    "Ipswich Town thuis: 1.3 voor / 1.4 tegen, O2.5 70%, BTTS 60%",
+    "Chelsea uit: 1.6 voor / 1.8 tegen, O2.5 70%, BTTS 70%",
+    "Laatste 5: Ipswich Town 0.2 voor / 2.2 tegen, Chelsea 2.2 voor / 1.4 tegen",
+    "H2H: geen duels in het afgelopen jaar (laatste 2025-04-13)",
+    "Odd favoriet: 1.68"
    ]
   }
  ],
