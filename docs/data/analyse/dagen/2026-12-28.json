@@ -119,8 +119,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2023-02-12"
     ]
    ],
    "uitgekomen": [
@@ -149,7 +149,8 @@
     "Verwacht 1.19 – 1.72",
     "CS Marítimo thuis: 1.1 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
     "Sporting Braga uit: 0.7 voor / 1.2 tegen, O2.5 40%, BTTS 40%",
-    "H2H 10: 3W 1G 6V, 2.6 goals p/w, O2.5 60%, BTTS 50%",
+    "Laatste 5: CS Marítimo 1.0 voor / 2.0 tegen, Sporting Braga 2.4 voor / 2.0 tegen",
+    "H2H 10: 3W 1G 6V, 2.6 goals p/w, O2.5 60%, BTTS 50% (0 in het afgelopen jaar, laatste 2023-02-12)",
     "Odd favoriet: 1.62"
    ]
   },
@@ -175,6 +176,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-01-10"
     ]
    ],
    "uitgekomen": [],
@@ -182,7 +187,8 @@
     "Verwacht 1.55 – 1.26",
     "Sydney FC thuis: 1.4 voor / 1.1 tegen, O2.5 60%, BTTS 70%",
     "Macarthur uit: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 80%",
-    "H2H 10: 5W 1G 4V, 2.9 goals p/w, O2.5 60%, BTTS 30%",
+    "Laatste 5: Sydney FC 1.8 voor / 0.8 tegen, Macarthur 1.6 voor / 1.2 tegen",
+    "H2H 10: 5W 1G 4V, 2.9 goals p/w, O2.5 60%, BTTS 30% (1 in het afgelopen jaar, laatste 2026-01-10)",
     "Odd favoriet: 1.85"
    ]
   }

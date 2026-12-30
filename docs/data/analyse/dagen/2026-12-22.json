@@ -127,6 +127,14 @@
      "Lage kans (53%): bijna een muntworp"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-02-27"
+    ],
+    [
+     "vorm_weinig_goals",
+     "GD Estoril Praia scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.13)"
     ]
@@ -136,7 +144,8 @@
     "Verwacht 2.01 – 0.99",
     "Sporting CP thuis: 2.2 voor / 1.5 tegen, O2.5 80%, BTTS 80%",
     "GD Estoril Praia uit: 0.7 voor / 2.1 tegen, O2.5 50%, BTTS 60%",
-    "H2H 10: 10W 0G 0V, 2.6 goals p/w, O2.5 50%, BTTS 20%",
+    "Laatste 5: Sporting CP 1.8 voor / 1.2 tegen, GD Estoril Praia 0.8 voor / 2.2 tegen",
+    "H2H 10: 10W 0G 0V, 2.6 goals p/w, O2.5 50%, BTTS 20% (1 in het afgelopen jaar, laatste 2026-02-27)",
     "Odd favoriet: 1.13"
    ]
   }

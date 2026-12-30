@@ -146,8 +146,8 @@
      ],
      "redenen": [
       [
-       "pech",
-       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2024-06-16"
       ]
      ],
      "uitgekomen": [
@@ -166,7 +166,8 @@
       "Verwacht 1.84 – 1.34",
       "Vancouver Whitecaps thuis: 3.0 voor / 1.2 tegen, O2.5 80%, BTTS 60%",
       "New England Revolution uit: 1.6 voor / 1.3 tegen, O2.5 80%, BTTS 60%",
-      "H2H 10: 2W 3G 5V, 3.4 goals p/w, O2.5 70%, BTTS 60%",
+      "Laatste 5: Vancouver Whitecaps 2.2 voor / 0.4 tegen, New England Revolution 1.6 voor / 0.6 tegen",
+      "H2H 10: 2W 3G 5V, 3.4 goals p/w, O2.5 70%, BTTS 60% (0 in het afgelopen jaar, laatste 2024-06-16)",
       "Odd favoriet: 1.50"
      ]
     }
@@ -225,7 +226,8 @@
     "Verwacht 0.91 – 1.86",
     "Mito Hollyhock thuis: 1.0 voor / 1.22 tegen, O2.5 33%, BTTS 44%",
     "Tokyo uit: 2.3 voor / 0.5 tegen, O2.5 60%, BTTS 40%",
-    "H2H 6: 1W 1G 4V, 3.17 goals p/w, O2.5 33%, BTTS 33%",
+    "Laatste 5: Mito Hollyhock 1.2 voor / 0.6 tegen, Tokyo 2.0 voor / 0.8 tegen",
+    "H2H 6: 1W 1G 4V, 3.17 goals p/w, O2.5 33%, BTTS 33% (4 in het afgelopen jaar, laatste 2026-10-25)",
     "Odd favoriet: 1.38"
    ]
   },
@@ -249,8 +251,16 @@
    ],
    "redenen": [
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 7 duels in het afgelopen jaar, laatste duel 2019-12-01"
+    ],
+    [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Vicenza scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [
@@ -269,7 +279,8 @@
     "Verwacht 1.31 – 1.49",
     "Vicenza thuis: 0.8 voor / 1.8 tegen, O2.5 50%, BTTS 60%",
     "Südtirol uit: 1.1 voor / 1.5 tegen, O2.5 40%, BTTS 50%",
-    "H2H 7: 2W 1G 4V, 2.57 goals p/w, O2.5 43%, BTTS 43%",
+    "Laatste 5: Vicenza 0.8 voor / 1.8 tegen, Südtirol 1.0 voor / 1.4 tegen",
+    "H2H 7: 2W 1G 4V, 2.57 goals p/w, O2.5 43%, BTTS 43% (0 in het afgelopen jaar, laatste 2019-12-01)",
     "Odd favoriet: 2.48"
    ]
   },
@@ -328,7 +339,8 @@
     "Verwacht 1.93 – 1.45",
     "Elversberg thuis: 2.9 voor / 1.4 tegen, O2.5 90%, BTTS 70%",
     "Hamburger SV uit: 1.0 voor / 2.3 tegen, O2.5 70%, BTTS 60%",
-    "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50%",
+    "Laatste 5: Elversberg 2.0 voor / 2.2 tegen, Hamburger SV 1.2 voor / 1.8 tegen",
+    "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50% (0 in het afgelopen jaar, laatste 2025-03-28)",
     "Odd favoriet: 1.72"
    ]
   },
@@ -377,7 +389,8 @@
     "Verwacht 1.53 – 1.98",
     "Utrecht thuis: 1.9 voor / 2.3 tegen, O2.5 70%, BTTS 80%",
     "Heerenveen uit: 2.0 voor / 1.5 tegen, O2.5 70%, BTTS 60%",
-    "H2H 10: 6W 3G 1V, 2.9 goals p/w, O2.5 50%, BTTS 70%",
+    "Laatste 5: Utrecht 1.8 voor / 2.6 tegen, Heerenveen 3.0 voor / 1.2 tegen",
+    "H2H 10: 6W 3G 1V, 2.9 goals p/w, O2.5 50%, BTTS 70% (2 in het afgelopen jaar, laatste 2026-05-21)",
     "Odd favoriet: 2.30"
    ]
   },
@@ -423,7 +436,8 @@
       "Verwacht 1.93 – 1.45",
       "Elversberg thuis: 2.9 voor / 1.4 tegen, O2.5 90%, BTTS 70%",
       "Hamburger SV uit: 1.0 voor / 2.3 tegen, O2.5 70%, BTTS 60%",
-      "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50%",
+      "Laatste 5: Elversberg 2.0 voor / 2.2 tegen, Hamburger SV 1.2 voor / 1.8 tegen",
+      "H2H 4: 2W 1G 1V, 2.5 goals p/w, O2.5 50%, BTTS 50% (0 in het afgelopen jaar, laatste 2025-03-28)",
       "Odd favoriet: 1.72"
      ]
     },
@@ -456,7 +470,8 @@
       "Verwacht 1.33 – 1.95",
       "Excelsior thuis: 1.2 voor / 2.3 tegen, O2.5 60%, BTTS 50%",
       "AZ uit: 2.1 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
-      "H2H 10: 2W 2G 6V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Laatste 5: Excelsior 1.2 voor / 2.4 tegen, AZ 1.4 voor / 1.2 tegen",
+      "H2H 10: 2W 2G 6V, 3.6 goals p/w, O2.5 80%, BTTS 80% (2 in het afgelopen jaar, laatste 2026-02-14)",
       "Odd favoriet: 1.80"
      ]
     }
@@ -495,7 +510,8 @@
     "Verwacht 1.38 – 1.57",
     "Wellington Phoenix thuis: 1.5 voor / 1.6 tegen, O2.5 70%, BTTS 60%",
     "Auckland uit: 2.1 voor / 1.5 tegen, O2.5 70%, BTTS 80%",
-    "H2H 7: 0W 1G 6V, 3.43 goals p/w, O2.5 71%, BTTS 57%",
+    "Laatste 5: Wellington Phoenix 2.4 voor / 0.8 tegen, Auckland 1.0 voor / 1.0 tegen",
+    "H2H 7: 0W 1G 6V, 3.43 goals p/w, O2.5 71%, BTTS 57% (2 in het afgelopen jaar, laatste 2026-11-07)",
     "Odd favoriet: 2.05"
    ]
   },
@@ -525,6 +541,10 @@
     [
      "verrassing",
      "Uitslag (6 goals) week sterk af van de verwachting (2.7)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -532,7 +552,8 @@
     "Verwacht 1.53 – 1.2",
     "Kyoto Sanga thuis: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
     "Fagiano Okayama uit: 1.2 voor / 1.3 tegen, O2.5 60%, BTTS 90%",
-    "H2H 10: 5W 2G 3V, 2.7 goals p/w, O2.5 50%, BTTS 40%",
+    "Laatste 5: Kyoto Sanga 1.8 voor / 1.2 tegen, Fagiano Okayama 1.0 voor / 0.4 tegen",
+    "H2H 10: 5W 2G 3V, 2.7 goals p/w, O2.5 50%, BTTS 40% (3 in het afgelopen jaar, laatste 2026-09-19)",
     "Odd favoriet: 2.44"
    ]
   },
@@ -562,6 +583,10 @@
     [
      "tegen_bookmaker",
      "Model (71%) veel positiever dan de bookmaker (63%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Avispa Fukuoka scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -569,7 +594,8 @@
     "Verwacht 1.36 – 1.37",
     "Avispa Fukuoka thuis: 1.2 voor / 1.5 tegen, O2.5 60%, BTTS 70%",
     "Shimizu S-Pulse uit: 0.7 voor / 1.7 tegen, O2.5 40%, BTTS 40%",
-    "H2H 10: 1W 4G 5V, 2.6 goals p/w, O2.5 50%, BTTS 70%",
+    "Laatste 5: Avispa Fukuoka 0.4 voor / 1.6 tegen, Shimizu S-Pulse 1.4 voor / 1.4 tegen",
+    "H2H 10: 1W 4G 5V, 2.6 goals p/w, O2.5 50%, BTTS 70% (3 in het afgelopen jaar, laatste 2026-09-12)",
     "Odd favoriet: 2.65"
    ]
   },
@@ -599,6 +625,14 @@
     [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Tokyo Verdy scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -606,7 +640,8 @@
     "Verwacht 1.68 – 1.15",
     "Kashima Antlers thuis: 1.8 voor / 1.0 tegen, O2.5 40%, BTTS 60%",
     "Tokyo Verdy uit: 0.8 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
-    "H2H 7: 4W 1G 2V, 3.0 goals p/w, O2.5 57%, BTTS 43%",
+    "Laatste 5: Kashima Antlers 1.2 voor / 1.6 tegen, Tokyo Verdy 0.4 voor / 1.2 tegen",
+    "H2H 7: 4W 1G 2V, 3.0 goals p/w, O2.5 57%, BTTS 43% (3 in het afgelopen jaar, laatste 2026-08-29)",
     "Odd favoriet: 1.58"
    ]
   },
@@ -632,6 +667,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Kashiwa Reysol scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 1.8 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -639,7 +682,8 @@
     "Verwacht 1.55 – 1.76",
     "Kawasaki Frontale thuis: 2.0 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
     "Kashiwa Reysol uit: 1.7 voor / 1.1 tegen, O2.5 50%, BTTS 50%",
-    "H2H 10: 3W 2G 5V, 4.8 goals p/w, O2.5 80%, BTTS 90%",
+    "Laatste 5: Kawasaki Frontale 1.4 voor / 0.8 tegen, Kashiwa Reysol 0.8 voor / 0.6 tegen",
+    "H2H 10: 3W 2G 5V, 4.8 goals p/w, O2.5 80%, BTTS 90% (5 in het afgelopen jaar, laatste 2026-11-15)",
     "Odd favoriet: 2.20"
    ]
   },
@@ -673,6 +717,18 @@
     [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 37%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Sepsi scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Csikszereda scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -680,7 +736,8 @@
     "Verwacht 1.49 – 1.3",
     "Sepsi thuis: 0.89 voor / 1.67 tegen, O2.5 44%, BTTS 44%",
     "Csikszereda uit: 0.4 voor / 2.1 tegen, O2.5 30%, BTTS 30%",
-    "H2H 2: 0W 2G 0V, 0.0 goals p/w, O2.5 0%, BTTS 0%",
+    "Laatste 5: Sepsi 0.8 voor / 1.8 tegen, Csikszereda 0.4 voor / 1.4 tegen",
+    "H2H 2: 0W 2G 0V, 0.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-08-15)",
     "Odd favoriet: 1.74"
    ]
   },
@@ -708,8 +765,16 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-08"
+    ],
+    [
      "verrassing",
      "Uitslag (7 goals) week sterk af van de verwachting (3.2)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Karlsruher SC scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -717,7 +782,8 @@
     "Verwacht 1.59 – 1.66",
     "Karlsruher SC thuis: 1.3 voor / 1.5 tegen, O2.5 70%, BTTS 50%",
     "Dynamo Dresden uit: 1.1 voor / 2.3 tegen, O2.5 80%, BTTS 70%",
-    "H2H 10: 2W 5G 3V, 4.1 goals p/w, O2.5 80%, BTTS 70%",
+    "Laatste 5: Karlsruher SC 0.8 voor / 2.4 tegen, Dynamo Dresden 2.0 voor / 0.6 tegen",
+    "H2H 10: 2W 5G 3V, 4.1 goals p/w, O2.5 80%, BTTS 70% (1 in het afgelopen jaar, laatste 2026-03-08)",
     "Odd favoriet: 2.30"
    ]
   },
@@ -754,6 +820,7 @@
     "Verwacht 1.62 – 1.26",
     "Amarante thuis: 1.14 voor / 1.14 tegen, O2.5 43%, BTTS 71%",
     "GD Chaves uit: 1.5 voor / 2.3 tegen, O2.5 70%, BTTS 70%",
+    "Laatste 5: Amarante 1.2 voor / 1.0 tegen, GD Chaves 1.4 voor / 1.8 tegen",
     "Odd favoriet: 2.32"
    ]
   },
@@ -785,6 +852,10 @@
      "Model (58%) veel positiever dan de bookmaker (50%)"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2017-04-08"
+    ],
+    [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.22)"
     ]
@@ -794,7 +865,8 @@
     "Verwacht 1.85 – 1.31",
     "Manchester City thuis: 2.4 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
     "Hull City uit: 1.4 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
-    "H2H 10: 7W 2G 1V, 3.5 goals p/w, O2.5 60%, BTTS 70%",
+    "Laatste 5: Manchester City 1.8 voor / 1.6 tegen, Hull City 2.0 voor / 0.6 tegen",
+    "H2H 10: 7W 2G 1V, 3.5 goals p/w, O2.5 60%, BTTS 70% (0 in het afgelopen jaar, laatste 2017-04-08)",
     "Odd favoriet: 1.22"
    ]
   },
@@ -820,6 +892,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 6 duels in het afgelopen jaar, laatste duel 2026-08-08"
     ]
    ],
    "uitgekomen": [],
@@ -827,7 +903,8 @@
     "Verwacht 1.43 – 1.43",
     "Derby County thuis: 1.0 voor / 1.5 tegen, O2.5 60%, BTTS 40%",
     "Lincoln City uit: 0.9 voor / 1.7 tegen, O2.5 60%, BTTS 40%",
-    "H2H 6: 2W 2G 2V, 2.17 goals p/w, O2.5 33%, BTTS 50%",
+    "Laatste 5: Derby County 1.0 voor / 0.8 tegen, Lincoln City 1.2 voor / 1.8 tegen",
+    "H2H 6: 2W 2G 2V, 2.17 goals p/w, O2.5 33%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-08-08)",
     "Odd favoriet: 2.40"
    ]
   },
@@ -853,6 +930,18 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-01-24"
+    ],
+    [
+     "vorm_weinig_goals",
+     "RCD Espanyol scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.0 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -860,7 +949,8 @@
     "Verwacht 1.38 – 1.33",
     "Valencia CF thuis: 0.8 voor / 1.7 tegen, O2.5 50%, BTTS 50%",
     "RCD Espanyol uit: 1.3 voor / 1.2 tegen, O2.5 60%, BTTS 70%",
-    "H2H 10: 3W 6G 1V, 3.0 goals p/w, O2.5 60%, BTTS 90%",
+    "Laatste 5: Valencia CF 1.4 voor / 1.2 tegen, RCD Espanyol 0.8 voor / 0.6 tegen",
+    "H2H 10: 3W 6G 1V, 3.0 goals p/w, O2.5 60%, BTTS 90% (1 in het afgelopen jaar, laatste 2026-01-24)",
     "Odd favoriet: 2.20"
    ]
   }

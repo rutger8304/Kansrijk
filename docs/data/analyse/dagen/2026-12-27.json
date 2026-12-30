@@ -157,7 +157,8 @@
       "Verwacht 2.01 – 1.32",
       "Hearts thuis: 2.5 voor / 1.4 tegen, O2.5 80%, BTTS 70%",
       "Hibernian uit: 1.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
-      "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80%",
+      "Laatste 5: Hearts 2.4 voor / 0.8 tegen, Hibernian 1.4 voor / 1.8 tegen",
+      "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80% (5 in het afgelopen jaar, laatste 2026-11-01)",
       "Odd favoriet: 1.53"
      ]
     },
@@ -183,6 +184,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Weinig goals in de laatste 5 van beide ploegen (gem. 2.1 per wedstrijd)"
       ]
      ],
      "uitgekomen": [],
@@ -190,7 +195,8 @@
       "Verwacht 1.39 – 1.55",
       "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
       "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
-      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+      "Laatste 5: Melbourne City FC 1.0 voor / 0.8 tegen, Auckland 1.4 voor / 1.0 tegen",
+      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67% (4 in het afgelopen jaar, laatste 2026-10-17)",
       "Odd favoriet: 2.00"
      ]
     }
@@ -236,7 +242,8 @@
     "Verwacht 2.01 – 1.32",
     "Hearts thuis: 2.5 voor / 1.4 tegen, O2.5 80%, BTTS 70%",
     "Hibernian uit: 1.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
-    "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80%",
+    "Laatste 5: Hearts 2.4 voor / 0.8 tegen, Hibernian 1.4 voor / 1.8 tegen",
+    "H2H 10: 4W 2G 4V, 2.7 goals p/w, O2.5 60%, BTTS 80% (5 in het afgelopen jaar, laatste 2026-11-01)",
     "Odd favoriet: 1.53"
    ]
   },
@@ -289,7 +296,8 @@
     "Verwacht 1.79 – 1.29",
     "Catanzaro thuis: 1.6 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
     "Empoli uit: 1.3 voor / 2.2 tegen, O2.5 70%, BTTS 80%",
-    "H2H 3: 1W 0G 2V, 3.67 goals p/w, O2.5 67%, BTTS 67%",
+    "Laatste 5: Catanzaro 1.4 voor / 1.0 tegen, Empoli 1.6 voor / 1.8 tegen",
+    "H2H 3: 1W 0G 2V, 3.67 goals p/w, O2.5 67%, BTTS 67% (1 in het afgelopen jaar, laatste 2026-03-08)",
     "Odd favoriet: 1.83"
    ]
   },
@@ -313,8 +321,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-01-17"
     ]
    ],
    "uitgekomen": [
@@ -333,7 +341,8 @@
     "Verwacht 1.79 – 1.2",
     "Mantova thuis: 1.6 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
     "Calcio Padova uit: 1.2 voor / 1.8 tegen, O2.5 60%, BTTS 70%",
-    "H2H 10: 3W 3G 4V, 3.0 goals p/w, O2.5 50%, BTTS 60%",
+    "Laatste 5: Mantova 2.2 voor / 1.0 tegen, Calcio Padova 1.0 voor / 1.8 tegen",
+    "H2H 10: 3W 3G 4V, 3.0 goals p/w, O2.5 50%, BTTS 60% (1 in het afgelopen jaar, laatste 2026-01-17)",
     "Odd favoriet: 1.51"
    ]
   },
@@ -396,7 +405,8 @@
     "Verwacht 1.56 – 1.25",
     "Santa Clara thuis: 1.6 voor / 1.0 tegen, O2.5 60%, BTTS 60%",
     "Estrela Amadora uit: 1.6 voor / 2.0 tegen, O2.5 70%, BTTS 80%",
-    "H2H 4: 1W 2G 1V, 0.5 goals p/w, O2.5 0%, BTTS 0%",
+    "Laatste 5: Santa Clara 1.2 voor / 1.4 tegen, Estrela Amadora 1.4 voor / 1.6 tegen",
+    "H2H 4: 1W 2G 1V, 0.5 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-02-07)",
     "Odd favoriet: 1.82"
    ]
   },
@@ -420,8 +430,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-17"
     ]
    ],
    "uitgekomen": [
@@ -450,7 +460,8 @@
     "Verwacht 1.73 – 1.55",
     "Manchester United thuis: 2.1 voor / 1.9 tegen, O2.5 70%, BTTS 60%",
     "Nottingham Forest uit: 1.1 voor / 2.1 tegen, O2.5 60%, BTTS 70%",
-    "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50%",
+    "Laatste 5: Manchester United 1.6 voor / 1.8 tegen, Nottingham Forest 1.6 voor / 1.2 tegen",
+    "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-05-17)",
     "Odd favoriet: 2.05"
    ]
   },
@@ -474,8 +485,16 @@
    ],
    "redenen": [
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-18"
+    ],
+    [
      "verrassing",
      "Uitslag (1 goals) week sterk af van de verwachting (3.6)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "La Horquetta Rangers scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
     ]
    ],
    "uitgekomen": [
@@ -494,7 +513,8 @@
     "Verwacht 1.71 – 1.92",
     "Central thuis: 1.6 voor / 2.3 tegen, O2.5 70%, BTTS 100%",
     "La Horquetta Rangers uit: 1.1 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
-    "H2H 10: 2W 2G 6V, 6.4 goals p/w, O2.5 90%, BTTS 80%",
+    "Laatste 5: Central 1.0 voor / 1.8 tegen, La Horquetta Rangers 0.6 voor / 2.4 tegen",
+    "H2H 10: 2W 2G 6V, 6.4 goals p/w, O2.5 90%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-03-18)",
     "Odd favoriet: 1.62"
    ]
   },
@@ -529,6 +549,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-17"
       ]
      ],
      "uitgekomen": [],
@@ -536,7 +560,8 @@
       "Verwacht 1.73 – 1.55",
       "Manchester United thuis: 2.1 voor / 1.9 tegen, O2.5 70%, BTTS 60%",
       "Nottingham Forest uit: 1.1 voor / 2.1 tegen, O2.5 60%, BTTS 70%",
-      "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50%",
+      "Laatste 5: Manchester United 1.6 voor / 1.8 tegen, Nottingham Forest 1.6 voor / 1.2 tegen",
+      "H2H 10: 6W 1G 3V, 3.1 goals p/w, O2.5 60%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-05-17)",
       "Odd favoriet: 2.05"
      ]
     },
@@ -562,6 +587,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Weinig goals in de laatste 5 van beide ploegen (gem. 2.1 per wedstrijd)"
       ]
      ],
      "uitgekomen": [],
@@ -569,7 +598,8 @@
       "Verwacht 1.39 – 1.55",
       "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
       "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
-      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+      "Laatste 5: Melbourne City FC 1.0 voor / 0.8 tegen, Auckland 1.4 voor / 1.0 tegen",
+      "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67% (4 in het afgelopen jaar, laatste 2026-10-17)",
       "Odd favoriet: 2.00"
      ]
     }
@@ -597,6 +627,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.1 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -604,7 +638,8 @@
     "Verwacht 1.39 – 1.55",
     "Melbourne City FC thuis: 1.5 voor / 1.0 tegen, O2.5 70%, BTTS 60%",
     "Auckland uit: 2.3 voor / 1.4 tegen, O2.5 70%, BTTS 80%",
-    "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67%",
+    "Laatste 5: Melbourne City FC 1.0 voor / 0.8 tegen, Auckland 1.4 voor / 1.0 tegen",
+    "H2H 6: 1W 2G 3V, 3.17 goals p/w, O2.5 83%, BTTS 67% (4 in het afgelopen jaar, laatste 2026-10-17)",
     "Odd favoriet: 2.00"
    ]
   },
@@ -634,6 +669,10 @@
     [
      "weinig_h2h",
      "Maar 1 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Vicenza scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -641,7 +680,8 @@
     "Verwacht 1.63 – 1.24",
     "Arezzo thuis: 1.2 voor / 1.5 tegen, O2.5 50%, BTTS 60%",
     "Vicenza uit: 1.5 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
-    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Laatste 5: Arezzo 1.0 voor / 1.0 tegen, Vicenza 0.8 voor / 1.8 tegen",
+    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-05-02)",
     "Odd favoriet: 2.10"
    ]
   },
@@ -669,8 +709,16 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 8 duels in het afgelopen jaar, laatste duel 2026-02-07"
+    ],
+    [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 25%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
     ],
     [
      "sterke_defensie",
@@ -682,7 +730,8 @@
     "Verwacht 1.18 – 1.3",
     "Südtirol thuis: 0.8 voor / 0.5 tegen, O2.5 0%, BTTS 30%",
     "Carrarese uit: 1.0 voor / 1.4 tegen, O2.5 50%, BTTS 40%",
-    "H2H 8: 1W 5G 2V, 2.0 goals p/w, O2.5 25%, BTTS 62%",
+    "Laatste 5: Südtirol 1.0 voor / 0.6 tegen, Carrarese 2.0 voor / 0.8 tegen",
+    "H2H 8: 1W 5G 2V, 2.0 goals p/w, O2.5 25%, BTTS 62% (1 in het afgelopen jaar, laatste 2026-02-07)",
     "Odd favoriet: 2.65"
    ]
   },
@@ -712,6 +761,10 @@
     [
      "weinig_h2h",
      "Maar 0 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Coventry City scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -719,6 +772,7 @@
     "Verwacht 1.51 – 1.72",
     "Coventry City thuis: 2.0 voor / 1.9 tegen, O2.5 70%, BTTS 50%",
     "Chelsea uit: 1.3 voor / 2.0 tegen, O2.5 70%, BTTS 60%",
+    "Laatste 5: Coventry City 0.8 voor / 2.6 tegen, Chelsea 2.0 voor / 1.8 tegen",
     "Odd favoriet: 1.66"
    ]
   },
@@ -755,7 +809,8 @@
     "Verwacht 1.5 – 1.47",
     "Felgueiras 1932 thuis: 1.6 voor / 1.5 tegen, O2.5 60%, BTTS 90%",
     "Associação Académica de Coimbra OAF uit: 2.0 voor / 1.38 tegen, O2.5 62%, BTTS 62%",
-    "H2H 2: 0W 2G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100%",
+    "Laatste 5: Felgueiras 1932 1.6 voor / 1.6 tegen, Associação Académica de Coimbra OAF 1.2 voor / 0.8 tegen",
+    "H2H 2: 0W 2G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100% (0 in het afgelopen jaar, laatste 2024-04-13)",
     "Odd favoriet: 2.13"
    ]
   },
@@ -781,6 +836,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-02-28"
+    ],
+    [
+     "vorm_weinig_goals",
+     "KV Mechelen scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -788,7 +851,8 @@
     "Verwacht 1.56 – 1.63",
     "KV Mechelen thuis: 1.3 voor / 2.6 tegen, O2.5 70%, BTTS 50%",
     "Zulte-Waregem uit: 1.4 voor / 1.7 tegen, O2.5 60%, BTTS 40%",
-    "H2H 10: 5W 3G 2V, 3.3 goals p/w, O2.5 70%, BTTS 80%",
+    "Laatste 5: KV Mechelen 0.6 voor / 3.0 tegen, Zulte-Waregem 2.2 voor / 2.2 tegen",
+    "H2H 10: 5W 3G 2V, 3.3 goals p/w, O2.5 70%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-02-28)",
     "Odd favoriet: 2.19"
    ]
   },
@@ -814,6 +878,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2023-03-19"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Sampdoria scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -821,7 +893,8 @@
     "Verwacht 1.35 – 1.27",
     "Sampdoria thuis: 1.4 voor / 1.2 tegen, O2.5 70%, BTTS 60%",
     "Hellas Verona uit: 1.0 voor / 1.4 tegen, O2.5 40%, BTTS 70%",
-    "H2H 10: 6W 2G 2V, 2.7 goals p/w, O2.5 60%, BTTS 70%",
+    "Laatste 5: Sampdoria 0.8 voor / 1.4 tegen, Hellas Verona 1.4 voor / 1.4 tegen",
+    "H2H 10: 6W 2G 2V, 2.7 goals p/w, O2.5 60%, BTTS 70% (0 in het afgelopen jaar, laatste 2023-03-19)",
     "Odd favoriet: 2.50"
    ]
   },
@@ -849,6 +922,10 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-24"
+    ],
+    [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.40)"
     ]
@@ -858,7 +935,8 @@
     "Verwacht 1.41 – 1.89",
     "Crystal Palace thuis: 1.8 voor / 1.9 tegen, O2.5 80%, BTTS 80%",
     "Arsenal uit: 1.3 voor / 1.0 tegen, O2.5 40%, BTTS 50%",
-    "H2H 10: 0W 2G 8V, 3.4 goals p/w, O2.5 60%, BTTS 60%",
+    "Laatste 5: Crystal Palace 2.0 voor / 2.0 tegen, Arsenal 2.2 voor / 1.8 tegen",
+    "H2H 10: 0W 2G 8V, 3.4 goals p/w, O2.5 60%, BTTS 60% (1 in het afgelopen jaar, laatste 2026-05-24)",
     "Odd favoriet: 1.40"
    ]
   }

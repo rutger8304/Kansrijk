@@ -78,6 +78,10 @@
       [
        "weinig_h2h",
        "Maar 4 onderlinge duels"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Al Fateh scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -85,7 +89,8 @@
       "Verwacht 1.64 – 1.76",
       "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
       "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
-      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+      "Laatste 5: Al Fateh 0.8 voor / 2.0 tegen, Al Kholood 2.2 voor / 2.0 tegen",
+      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75% (2 in het afgelopen jaar, laatste 2026-05-21)",
       "Odd favoriet: 2.38"
      ]
     },
@@ -111,6 +116,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-15"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Atromitos scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -118,7 +131,8 @@
       "Verwacht 1.32 – 1.67",
       "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
       "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
-      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+      "Laatste 5: Atromitos 0.6 voor / 1.8 tegen, AEK Athens 2.2 voor / 1.2 tegen",
+      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40% (1 in het afgelopen jaar, laatste 2026-03-15)",
       "Odd favoriet: 1.40"
      ]
     },
@@ -142,8 +156,8 @@
      ],
      "redenen": [
       [
-       "pech",
-       "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-09"
       ]
      ],
      "uitgekomen": [
@@ -162,7 +176,8 @@
       "Verwacht 1.58 – 1.32",
       "Jagiellonia Białystok thuis: 1.7 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
       "Pogoń Szczecin uit: 1.3 voor / 1.1 tegen, O2.5 50%, BTTS 40%",
-      "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80%",
+      "Laatste 5: Jagiellonia Białystok 1.4 voor / 1.2 tegen, Pogoń Szczecin 1.0 voor / 1.6 tegen",
+      "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-05-09)",
       "Odd favoriet: 2.05"
      ]
     }
@@ -208,7 +223,8 @@
     "Verwacht 1.31 – 1.52",
     "Kashima Antlers thuis: 1.9 voor / 1.1 tegen, O2.5 50%, BTTS 70%",
     "Machida Zelvia uit: 2.1 voor / 0.5 tegen, O2.5 50%, BTTS 40%",
-    "H2H 9: 4W 1G 4V, 2.78 goals p/w, O2.5 56%, BTTS 44%",
+    "Laatste 5: Kashima Antlers 1.0 voor / 2.0 tegen, Machida Zelvia 1.4 voor / 0.6 tegen",
+    "H2H 9: 4W 1G 4V, 2.78 goals p/w, O2.5 56%, BTTS 44% (2 in het afgelopen jaar, laatste 2026-05-03)",
     "Odd favoriet: 2.50"
    ]
   },
@@ -275,7 +291,8 @@
     "Verwacht 1.6 – 1.25",
     "Al Shabab thuis: 2.1 voor / 1.7 tegen, O2.5 70%, BTTS 60%",
     "Neom SC uit: 1.0 voor / 1.1 tegen, O2.5 30%, BTTS 40%",
-    "H2H 2: 1W 0G 1V, 4.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Laatste 5: Al Shabab 2.4 voor / 0.8 tegen, Neom SC 1.0 voor / 1.0 tegen",
+    "H2H 2: 1W 0G 1V, 4.0 goals p/w, O2.5 100%, BTTS 100% (2 in het afgelopen jaar, laatste 2026-05-11)",
     "Odd favoriet: 2.06"
    ]
   },
@@ -298,6 +315,14 @@
     1.67
    ],
    "redenen": [
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-15"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Atromitos scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ],
     [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.40)"
@@ -334,7 +359,8 @@
     "Verwacht 1.32 – 1.67",
     "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
     "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
-    "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+    "Laatste 5: Atromitos 0.6 voor / 1.8 tegen, AEK Athens 2.2 voor / 1.2 tegen",
+    "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40% (1 in het afgelopen jaar, laatste 2026-03-15)",
     "Odd favoriet: 1.40"
    ]
   },
@@ -358,8 +384,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-09"
     ]
    ],
    "uitgekomen": [
@@ -378,7 +404,8 @@
     "Verwacht 1.58 – 1.32",
     "Jagiellonia Białystok thuis: 1.7 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
     "Pogoń Szczecin uit: 1.3 voor / 1.1 tegen, O2.5 50%, BTTS 40%",
-    "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80%",
+    "Laatste 5: Jagiellonia Białystok 1.4 voor / 1.2 tegen, Pogoń Szczecin 1.0 voor / 1.6 tegen",
+    "H2H 10: 3W 3G 4V, 2.8 goals p/w, O2.5 60%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-05-09)",
     "Odd favoriet: 2.05"
    ]
   },
@@ -417,6 +444,10 @@
       [
        "weinig_h2h",
        "Maar 4 onderlinge duels"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Al Fateh scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -424,7 +455,8 @@
       "Verwacht 1.64 – 1.76",
       "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
       "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
-      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+      "Laatste 5: Al Fateh 0.8 voor / 2.0 tegen, Al Kholood 2.2 voor / 2.0 tegen",
+      "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75% (2 in het afgelopen jaar, laatste 2026-05-21)",
       "Odd favoriet: 2.38"
      ]
     },
@@ -450,6 +482,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-15"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Atromitos scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -457,7 +497,8 @@
       "Verwacht 1.32 – 1.67",
       "Atromitos thuis: 1.9 voor / 1.6 tegen, O2.5 90%, BTTS 70%",
       "AEK Athens uit: 0.8 voor / 1.5 tegen, O2.5 30%, BTTS 60%",
-      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40%",
+      "Laatste 5: Atromitos 0.6 voor / 1.8 tegen, AEK Athens 2.2 voor / 1.2 tegen",
+      "H2H 10: 0W 1G 9V, 2.8 goals p/w, O2.5 60%, BTTS 40% (1 in het afgelopen jaar, laatste 2026-03-15)",
       "Odd favoriet: 1.40"
      ]
     }
@@ -489,6 +530,10 @@
     [
      "muntworp",
      "Lage kans (53%): bijna een muntworp"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-10-03"
     ]
    ],
    "uitgekomen": [],
@@ -496,7 +541,8 @@
     "Verwacht 1.3 – 1.62",
     "Gamba Osaka thuis: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
     "Kashiwa Reysol uit: 2.2 voor / 1.0 tegen, O2.5 60%, BTTS 50%",
-    "H2H 10: 4W 3G 3V, 3.0 goals p/w, O2.5 60%, BTTS 50%",
+    "Laatste 5: Gamba Osaka 1.0 voor / 1.0 tegen, Kashiwa Reysol 1.2 voor / 0.6 tegen",
+    "H2H 10: 4W 3G 3V, 3.0 goals p/w, O2.5 60%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-10-03)",
     "Odd favoriet: 1.92"
    ]
   },
@@ -526,6 +572,10 @@
     [
      "weinig_h2h",
      "Maar 4 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Al Fateh scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -533,7 +583,8 @@
     "Verwacht 1.64 – 1.76",
     "Al Fateh thuis: 1.0 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
     "Al Kholood uit: 1.3 voor / 1.9 tegen, O2.5 50%, BTTS 70%",
-    "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75%",
+    "Laatste 5: Al Fateh 0.8 voor / 2.0 tegen, Al Kholood 2.2 voor / 2.0 tegen",
+    "H2H 4: 0W 2G 2V, 3.0 goals p/w, O2.5 50%, BTTS 75% (2 in het afgelopen jaar, laatste 2026-05-21)",
     "Odd favoriet: 2.38"
    ]
   },
@@ -561,6 +612,10 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-02-28"
+    ],
+    [
      "verrassing",
      "Uitslag (6 goals) week sterk af van de verwachting (3.1)"
     ],
@@ -574,7 +629,8 @@
     "Verwacht 1.23 – 1.84",
     "Al Feiha thuis: 2.0 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
     "Al Nassr uit: 2.1 voor / 1.4 tegen, O2.5 70%, BTTS 70%",
-    "H2H 10: 0W 1G 9V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+    "Laatste 5: Al Feiha 2.0 voor / 1.4 tegen, Al Nassr 2.0 voor / 1.4 tegen",
+    "H2H 10: 0W 1G 9V, 3.0 goals p/w, O2.5 70%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-02-28)",
     "Odd favoriet: 1.32"
    ]
   }

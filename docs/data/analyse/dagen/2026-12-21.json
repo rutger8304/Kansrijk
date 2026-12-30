@@ -149,7 +149,8 @@
     "Verwacht 1.7 – 1.56",
     "Chelsea thuis: 2.2 voor / 1.7 tegen, O2.5 80%, BTTS 70%",
     "Aston Villa uit: 1.9 voor / 1.8 tegen, O2.5 70%, BTTS 40%",
-    "H2H 10: 3W 2G 5V, 2.6 goals p/w, O2.5 60%, BTTS 50%",
+    "Laatste 5: Chelsea 2.2 voor / 2.2 tegen, Aston Villa 2.8 voor / 1.4 tegen",
+    "H2H 10: 3W 2G 5V, 2.6 goals p/w, O2.5 60%, BTTS 50% (2 in het afgelopen jaar, laatste 2026-03-04)",
     "Odd favoriet: 2.05"
    ]
   },
@@ -184,6 +185,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Central Coast Mariners scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
       ]
      ],
      "uitgekomen": [],
@@ -191,7 +200,8 @@
       "Verwacht 1.75 – 1.38",
       "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
       "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
-      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+      "Laatste 5: Macarthur 1.2 voor / 0.6 tegen, Central Coast Mariners 0.8 voor / 1.8 tegen",
+      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90% (2 in het afgelopen jaar, laatste 2026-03-04)",
       "Odd favoriet: 1.80"
      ]
     },
@@ -219,6 +229,10 @@
        "Goed voorspeld"
       ],
       [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-04"
+      ],
+      [
        "verrassing",
        "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
       ]
@@ -228,7 +242,8 @@
       "Verwacht 1.27 – 1.78",
       "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
       "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
-      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Laatste 5: Famalicão 1.2 voor / 2.0 tegen, Porto 2.0 voor / 1.0 tegen",
+      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-04-04)",
       "Odd favoriet: 1.37"
      ]
     }
@@ -265,6 +280,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Central Coast Mariners scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
       ]
      ],
      "uitgekomen": [],
@@ -272,7 +295,8 @@
       "Verwacht 1.75 – 1.38",
       "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
       "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
-      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+      "Laatste 5: Macarthur 1.2 voor / 0.6 tegen, Central Coast Mariners 0.8 voor / 1.8 tegen",
+      "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90% (2 in het afgelopen jaar, laatste 2026-03-04)",
       "Odd favoriet: 1.80"
      ]
     },
@@ -300,6 +324,10 @@
        "Goed voorspeld"
       ],
       [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-22"
+      ],
+      [
        "lage_score_context",
        "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
       ]
@@ -309,7 +337,8 @@
       "Verwacht 1.66 – 1.38",
       "Athletic Club Bilbao thuis: 1.3 voor / 0.9 tegen, O2.5 40%, BTTS 50%",
       "Real Betis uit: 2.0 voor / 1.7 tegen, O2.5 50%, BTTS 70%",
-      "H2H 10: 4W 3G 3V, 2.9 goals p/w, O2.5 60%, BTTS 70%",
+      "Laatste 5: Athletic Club Bilbao 2.2 voor / 1.2 tegen, Real Betis 1.8 voor / 1.4 tegen",
+      "H2H 10: 4W 3G 3V, 2.9 goals p/w, O2.5 60%, BTTS 70% (1 in het afgelopen jaar, laatste 2026-03-22)",
       "Odd favoriet: 1.87"
      ]
     },
@@ -337,6 +366,10 @@
        "Goed voorspeld"
       ],
       [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-04"
+      ],
+      [
        "verrassing",
        "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
       ]
@@ -346,7 +379,8 @@
       "Verwacht 1.27 – 1.78",
       "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
       "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
-      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+      "Laatste 5: Famalicão 1.2 voor / 2.0 tegen, Porto 2.0 voor / 1.0 tegen",
+      "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-04-04)",
       "Odd favoriet: 1.37"
      ]
     }
@@ -374,6 +408,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Central Coast Mariners scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.2 per wedstrijd)"
     ]
    ],
    "uitgekomen": [],
@@ -381,7 +423,8 @@
     "Verwacht 1.75 – 1.38",
     "Macarthur thuis: 2.1 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
     "Central Coast Mariners uit: 1.2 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
-    "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90%",
+    "Laatste 5: Macarthur 1.2 voor / 0.6 tegen, Central Coast Mariners 0.8 voor / 1.8 tegen",
+    "H2H 10: 2W 3G 5V, 3.7 goals p/w, O2.5 80%, BTTS 90% (2 in het afgelopen jaar, laatste 2026-03-04)",
     "Odd favoriet: 1.80"
    ]
   },
@@ -413,6 +456,10 @@
      "Lage kans (53%): bijna een muntworp"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-01-17"
+    ],
+    [
      "verrassing",
      "Uitslag (7 goals) week sterk af van de verwachting (3.2)"
     ],
@@ -426,7 +473,8 @@
     "Verwacht 1.07 – 2.13",
     "Rio Ave FC thuis: 1.1 voor / 2.4 tegen, O2.5 70%, BTTS 50%",
     "Benfica uit: 2.6 voor / 1.2 tegen, O2.5 90%, BTTS 50%",
-    "H2H 10: 0W 2G 8V, 3.3 goals p/w, O2.5 50%, BTTS 50%",
+    "Laatste 5: Rio Ave FC 1.0 voor / 1.2 tegen, Benfica 3.4 voor / 1.4 tegen",
+    "H2H 10: 0W 2G 8V, 3.3 goals p/w, O2.5 50%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-01-17)",
     "Odd favoriet: 1.03"
    ]
   },
@@ -458,6 +506,10 @@
      "Model (57%) veel positiever dan de bookmaker (45%)"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-04"
+    ],
+    [
      "verrassing",
      "Uitslag (7 goals) week sterk af van de verwachting (3.0)"
     ],
@@ -471,7 +523,8 @@
     "Verwacht 1.27 – 1.78",
     "Famalicão thuis: 1.2 voor / 1.1 tegen, O2.5 40%, BTTS 60%",
     "Porto uit: 2.1 voor / 0.9 tegen, O2.5 70%, BTTS 60%",
-    "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80%",
+    "Laatste 5: Famalicão 1.2 voor / 2.0 tegen, Porto 2.0 voor / 1.0 tegen",
+    "H2H 10: 0W 3G 7V, 3.6 goals p/w, O2.5 80%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-04-04)",
     "Odd favoriet: 1.37"
    ]
   }

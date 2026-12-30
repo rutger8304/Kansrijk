@@ -373,9 +373,13 @@
    "fout": 19,
    "goed": 13
   },
-  "pech": {
-   "fout": 14,
-   "goed": 0
+  "oude_h2h": {
+   "fout": 18,
+   "goed": 35
+  },
+  "vorm_weinig_goals": {
+   "fout": 15,
+   "goed": 31
   },
   "verrassing": {
    "fout": 14,
@@ -400,6 +404,10 @@
   "btts_vs_favoriet": {
    "fout": 6,
    "goed": 7
+  },
+  "pech": {
+   "fout": 5,
+   "goed": 0
   },
   "bevestigd": {
    "fout": 0,
@@ -1392,6 +1400,18 @@
  },
  "lessen": [
   {
+   "datum": "2026-12-30",
+   "tekst": "Evaluatie na 112 picks: de bookmaker voorspelde beter dan het model, op elke markt. Daarom telt de bookmaker vanaf 30 december zwaarder mee (60% bij goalmarkten, 70% bij 1X2). Teruggerekend waren daarmee 40 picks overgeslagen, waarvan 24 fout. Dit rust op dezelfde wedstrijden waarop de gewichten zijn gekozen."
+  },
+  {
+   "datum": "2026-12-30",
+   "tekst": "Vanaf 30 december tellen de goals in de laatste 5 wedstrijden voor 40% mee, en alleen H2H van het afgelopen jaar. Een terugrekening liet zien dat de laatste 5 helpt. Oude H2H stond niet vaker bij fouten dan bij goede picks."
+  },
+  {
+   "datum": "2026-12-30",
+   "tekst": "Bij 42 van de 50 fouten was er geen betere markt die aan de eisen voldeed; overslaan was de betere keuze. Dubbele kans 1X kwam bij 32 fouten uit, maar heeft bijna nooit odds."
+  },
+  {
    "datum": "2026-12-29",
    "tekst": "Alle zeven fouten op 29 december eindigden met hooguit één doelpunt (vier keer 1-0), net als eerder op 18 en 27 december. Ook de kansenscan ziet under 2.5 en BTTS nee vaker uitkomen dan verwacht. Bij de evaluatie de verwachte goals per wedstrijd naast de werkelijke goals leggen, om te zien of het model het aantal goals systematisch te hoog inschat."
   },
@@ -1538,18 +1558,6 @@
   {
    "datum": "2026-12-16",
    "tekst": "Een triple met drie benen rond 80% heeft samen maar zo'n 50% kans; één fout been zoals bij Jagiellonia – Pogoń is normaal."
-  },
-  {
-   "datum": "2026-12-15",
-   "tekst": "Picks in de Engelse League One en Two gingen op deze dag allemaal goed (4 van 4, waarvan 3 dubbele kans); dat rust nog op heel weinig wedstrijden."
-  },
-  {
-   "datum": "2026-12-15",
-   "tekst": "Chaves – Porto II stond als losse over 2.5-pick én als over 1.5-been in de double, dus één doelpuntarme wedstrijd kostte twee keer. Bij de evaluatie na 100 picks bekijken hoe vaak dezelfde wedstrijd in een losse pick en een combi terugkomt."
-  },
-  {
-   "datum": "2026-12-14",
-   "tekst": "Bij Benfica – Braga (under 3.5, 3-2) wezen de thuiscijfers van Benfica (over 2.5 in 80%) en de onderlinge historie (3,1 goals per duel) op veel goals, terwijl de value maar +1,3% was. Bij de evaluatie na 100 picks bekijken of under-picks overgeslagen moeten worden als thuis- en H2H-cijfers op veel goals wijzen. Rust op één wedstrijd."
   }
  ]
 }

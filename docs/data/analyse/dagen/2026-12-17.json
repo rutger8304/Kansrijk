@@ -121,6 +121,10 @@
     [
      "weinig_h2h",
      "Maar 0 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Paphos scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [
@@ -149,6 +153,7 @@
     "Verwacht 1.58 – 2.16",
     "Paphos thuis: 2.1 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
     "Hearts uit: 2.4 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+    "Laatste 5: Paphos 0.8 voor / 1.8 tegen, Hearts 3.2 voor / 0.4 tegen",
     "Odd favoriet: 2.62"
    ]
   },
@@ -174,6 +179,10 @@
     [
      "weinig_h2h",
      "Maar 0 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Mjällby scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
     ],
     [
      "btts_vs_favoriet",
@@ -211,6 +220,7 @@
     "Verwacht 1.85 – 1.22",
     "Atalanta thuis: 2.2 voor / 1.7 tegen, O2.5 80%, BTTS 70%",
     "Mjällby uit: 0.6 voor / 1.5 tegen, O2.5 40%, BTTS 50%",
+    "Laatste 5: Atalanta 3.2 voor / 1.2 tegen, Mjällby 0.4 voor / 1.0 tegen",
     "Odd favoriet: 1.18"
    ]
   },
@@ -250,6 +260,10 @@
      "Uitslag (6 goals) week sterk af van de verwachting (3.0)"
     ],
     [
+     "vorm_weinig_goals",
+     "Lincoln Red Imps scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
      "sterke_defensie",
      "Monaco kreeg thuis maar 0.8 goals per wedstrijd tegen"
     ]
@@ -285,6 +299,7 @@
     "Verwacht 1.67 – 1.32",
     "Monaco thuis: 1.9 voor / 0.8 tegen, O2.5 50%, BTTS 60%",
     "Lincoln Red Imps uit: 0.9 voor / 2.6 tegen, O2.5 80%, BTTS 60%",
+    "Laatste 5: Monaco 2.4 voor / 2.0 tegen, Lincoln Red Imps 0.8 voor / 2.4 tegen",
     "Odd favoriet: 25.00"
    ]
   },
@@ -316,6 +331,10 @@
      "Uitslag (0 goals) week sterk af van de verwachting (3.1)"
     ],
     [
+     "vorm_weinig_goals",
+     "Hajduk Split scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ],
+    [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.47)"
     ]
@@ -341,6 +360,7 @@
     "Verwacht 1.71 – 1.44",
     "Midtjylland thuis: 2.0 voor / 1.6 tegen, O2.5 70%, BTTS 70%",
     "Hajduk Split uit: 1.5 voor / 1.88 tegen, O2.5 62%, BTTS 62%",
+    "Laatste 5: Midtjylland 2.2 voor / 0.2 tegen, Hajduk Split 0.6 voor / 1.6 tegen",
     "Odd favoriet: 1.47"
    ]
   },
@@ -394,6 +414,7 @@
     "Verwacht 1.61 – 1.61",
     "Lugano thuis: 2.5 voor / 0.9 tegen, O2.5 90%, BTTS 70%",
     "Sint-Truiden uit: 2.1 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+    "Laatste 5: Lugano 1.2 voor / 1.4 tegen, Sint-Truiden 2.2 voor / 1.4 tegen",
     "Odd favoriet: 2.09"
    ]
   },
@@ -425,6 +446,10 @@
      "Maar 0 onderlinge duels"
     ],
     [
+     "vorm_weinig_goals",
+     "Kairat scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
      "btts_vs_favoriet",
      "BTTS terwijl één team grote favoriet was (odd 1.06)"
     ]
@@ -445,6 +470,7 @@
     "Verwacht 1.92 – 1.01",
     "Twente thuis: 1.8 voor / 1.0 tegen, O2.5 60%, BTTS 60%",
     "Kairat uit: 1.0 voor / 1.9 tegen, O2.5 50%, BTTS 60%",
+    "Laatste 5: Twente 1.2 voor / 1.4 tegen, Kairat 0.8 voor / 2.0 tegen",
     "Odd favoriet: 1.06"
    ]
   },
@@ -505,6 +531,7 @@
     "Verwacht 1.34 – 1.47",
     "Inter Club d'Escaldes thuis: 1.29 voor / 0.86 tegen, O2.5 29%, BTTS 57%",
     "AGF uit: 1.3 voor / 1.6 tegen, O2.5 60%, BTTS 60%",
+    "Laatste 5: Inter Club d'Escaldes 1.0 voor / 2.2 tegen, AGF 2.4 voor / 0.8 tegen",
     "Odd favoriet: 1.49"
    ]
   },
@@ -550,6 +577,7 @@
       "Verwacht 2.03 – 1.65",
       "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
       "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+      "Laatste 5: CSKA Sofia 1.2 voor / 1.6 tegen, Thun 1.6 voor / 2.4 tegen",
       "Odd favoriet: 1.67"
      ]
     },
@@ -575,6 +603,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-06"
       ]
      ],
      "uitgekomen": [],
@@ -582,7 +614,8 @@
       "Verwacht 1.53 – 1.62",
       "Crewe Alexandra thuis: 1.6 voor / 1.3 tegen, O2.5 50%, BTTS 80%",
       "Salford City uit: 1.8 voor / 1.7 tegen, O2.5 70%, BTTS 70%",
-      "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+      "Laatste 5: Crewe Alexandra 2.2 voor / 2.4 tegen, Salford City 1.0 voor / 1.2 tegen",
+      "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-04-06)",
       "Odd favoriet: 2.10"
      ]
     }
@@ -623,6 +656,10 @@
       [
        "weinig_h2h",
        "Maar 0 onderlinge duels"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Paphos scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -630,6 +667,7 @@
       "Verwacht 1.58 – 2.16",
       "Paphos thuis: 2.1 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
       "Hearts uit: 2.4 voor / 1.8 tegen, O2.5 70%, BTTS 60%",
+      "Laatste 5: Paphos 0.8 voor / 1.8 tegen, Hearts 3.2 voor / 0.4 tegen",
       "Odd favoriet: 2.62"
      ]
     },
@@ -666,6 +704,7 @@
       "Verwacht 2.03 – 1.65",
       "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
       "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+      "Laatste 5: CSKA Sofia 1.2 voor / 1.6 tegen, Thun 1.6 voor / 2.4 tegen",
       "Odd favoriet: 1.67"
      ]
     },
@@ -697,6 +736,10 @@
        "Maar 0 onderlinge duels"
       ],
       [
+       "vorm_weinig_goals",
+       "København scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+      ],
+      [
        "sterke_defensie",
        "CS U Craiova kreeg thuis maar 0.6 goals per wedstrijd tegen"
       ]
@@ -706,6 +749,7 @@
       "Verwacht 1.66 – 1.05",
       "CS U Craiova thuis: 2.5 voor / 0.6 tegen, O2.5 60%, BTTS 60%",
       "København uit: 1.3 voor / 1.7 tegen, O2.5 60%, BTTS 30%",
+      "Laatste 5: CS U Craiova 2.6 voor / 1.4 tegen, København 0.6 voor / 2.0 tegen",
       "Odd favoriet: 2.30"
      ]
     }
@@ -748,6 +792,7 @@
     "Verwacht 2.03 – 1.65",
     "CSKA Sofia thuis: 1.0 voor / 1.83 tegen, O2.5 67%, BTTS 67%",
     "Thun uit: 1.8 voor / 3.2 tegen, O2.5 90%, BTTS 70%",
+    "Laatste 5: CSKA Sofia 1.2 voor / 1.6 tegen, Thun 1.6 voor / 2.4 tegen",
     "Odd favoriet: 1.67"
    ]
   },
@@ -773,6 +818,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-06"
     ]
    ],
    "uitgekomen": [],
@@ -780,7 +829,8 @@
     "Verwacht 1.53 – 1.62",
     "Crewe Alexandra thuis: 1.6 voor / 1.3 tegen, O2.5 50%, BTTS 80%",
     "Salford City uit: 1.8 voor / 1.7 tegen, O2.5 70%, BTTS 70%",
-    "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+    "Laatste 5: Crewe Alexandra 2.2 voor / 2.4 tegen, Salford City 1.0 voor / 1.2 tegen",
+    "H2H 10: 4W 2G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-04-06)",
     "Odd favoriet: 2.10"
    ]
   },
@@ -816,6 +866,10 @@
      "Maar 0 onderlinge duels"
     ],
     [
+     "vorm_weinig_goals",
+     "København scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ],
+    [
      "sterke_defensie",
      "CS U Craiova kreeg thuis maar 0.6 goals per wedstrijd tegen"
     ]
@@ -825,6 +879,7 @@
     "Verwacht 1.66 – 1.05",
     "CS U Craiova thuis: 2.5 voor / 0.6 tegen, O2.5 60%, BTTS 60%",
     "København uit: 1.3 voor / 1.7 tegen, O2.5 60%, BTTS 30%",
+    "Laatste 5: CS U Craiova 2.6 voor / 1.4 tegen, København 0.6 voor / 2.0 tegen",
     "Odd favoriet: 2.30"
    ]
   },
@@ -858,6 +913,10 @@
     [
      "weinig_h2h",
      "Maar 0 onderlinge duels"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Kauno Žalgiris scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -865,6 +924,7 @@
     "Verwacht 1.19 – 1.65",
     "Kauno Žalgiris thuis: 1.22 voor / 1.0 tegen, O2.5 33%, BTTS 44%",
     "Freiburg uit: 1.7 voor / 1.3 tegen, O2.5 70%, BTTS 60%",
+    "Laatste 5: Kauno Žalgiris 0.8 voor / 2.8 tegen, Freiburg 2.2 voor / 1.2 tegen",
     "Odd favoriet: 1.13"
    ]
   }

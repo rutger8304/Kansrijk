@@ -19,6 +19,8 @@ ARCH = DATA / "archief"
 OUT = DATA / "analyse"
 CFG = json.loads((ROOT / "config.json").read_text())
 TOEGESTAAN = set(CFG["markten"])
+MIN_H2H = CFG["eisen"].get("min_h2h", CFG["eisen"]["gewenst_h2h"])
+H2H_MAX_DAGEN = CFG["eisen"].get("h2h_max_dagen") or 365
 OVERS = {"over05", "over15", "over25", "over35", "over25_btts", "thuis_over15", "thuis_over25", "uit_over15", "uit_over25"}
 
 
@@ -56,6 +58,41 @@ def fav_odd(w):
     return min(o) if o else None
 
 
+def laatste5(card):
+    """Goals voor/tegen in de laatste 5 wedstrijden (uit het archief, of berekend uit de laatste uitslagen)."""
+    if not card:
+        return None
+    if card.get("l5") and card["l5"].get("gs") is not None:
+        return card["l5"]
+    g = ((card.get("l10") or {}).get("laatste") or [])[:5]
+    if len(g) < 5:
+        return None
+    gs = gc = o25 = 0
+    for x in g:
+        try:
+            a, b = map(int, x["score"].split("-"))
+        except (ValueError, KeyError, AttributeError):
+            return None
+        f, t = (a, b) if x.get("thuis") else (b, a)
+        gs, gc, o25 = gs + f, gc + t, o25 + (f + t > 2)
+    return {"n": 5, "gs": gs / 5, "gc": gc / 5, "o25": 20 * o25}
+
+
+def h2h_leeftijd(w):
+    """(aantal duels in het jaar voor de wedstrijd, datum laatste duel) uit de H2H-lijst."""
+    import datetime as dt
+    z = (w or {}).get("h2h") or {}
+    datums = [g["datum"] for g in z.get("wedstrijden") or [] if g.get("datum")]
+    if not datums:
+        return 0, None
+    try:
+        ko = dt.date.fromisoformat((w.get("aftrap") or "")[:10])
+    except ValueError:
+        return len(datums), max(datums)
+    recent = sum(1 for d in datums if (ko - dt.date.fromisoformat(d)).days <= H2H_MAX_DAGEN)
+    return recent, max(datums)
+
+
 # ---------------------------------------------------------------- redenen
 def redenen(x, w, hg, ag):
     """Mogelijke redenen (bij fout) of bevestigingen (bij goed). Geeft [(soort, tekst)]."""
@@ -76,8 +113,16 @@ def redenen(x, w, hg, ag):
         out.append(("muntworp", f"Lage kans ({kans:.0%}): bijna een muntworp"))
     if implied and kans - implied > 0.08:
         out.append(("tegen_bookmaker", f"Model ({kans:.0%}) veel positiever dan de bookmaker ({implied:.0%})"))
-    if z.get("n", 0) < 5:
-        out.append(("weinig_h2h", f"Maar {z.get('n', 0)} onderlinge duels"))
+    recent, laatste_duel = h2h_leeftijd(w)
+    if "n_alle" in z:      # nieuw model: n telt alleen duels van het afgelopen jaar
+        if z.get("n", 0) < MIN_H2H:
+            out.append(("weinig_h2h", f"Maar {z.get('n', 0)} onderlinge duels in het afgelopen jaar"))
+    else:                  # oud model: alle duels telden mee, ook oude
+        if z.get("n", 0) < 5:
+            out.append(("weinig_h2h", f"Maar {z.get('n', 0)} onderlinge duels"))
+        if z.get("n", 0) >= 5 and recent < MIN_H2H:
+            out.append(("oude_h2h", f"H2H telde mee maar was verouderd: {recent} van {z['n']} duels in het afgelopen jaar, "
+                                    f"laatste duel {laatste_duel}"))
     if abs(tot - lam) >= 2.5:
         out.append(("verrassing", f"Uitslag ({tot} goals) week sterk af van de verwachting ({lam:.1f})"))
 
@@ -85,6 +130,14 @@ def redenen(x, w, hg, ag):
         o25 = [v for v in (tv.get("o25"), uv.get("o25")) if v is not None]
         if o25 and sum(o25) / len(o25) < 50:
             out.append(("lage_score_context", f"Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. {sum(o25) / len(o25):.0f}%)"))
+        for team in (T, U):
+            l5 = laatste5(team)
+            if l5 and l5["gs"] <= 0.8:
+                out.append(("vorm_weinig_goals", f"{team['naam']} scoorde de laatste 5 wedstrijden maar {l5['gs']:.1f} per wedstrijd"))
+        l5t, l5u = laatste5(T), laatste5(U)
+        if l5t and l5u and (l5t["gs"] + l5t["gc"] + l5u["gs"] + l5u["gc"]) / 2 < 2.3:
+            out.append(("vorm_weinig_goals", f"Weinig goals in de laatste 5 van beide ploegen "
+                                             f"(gem. {(l5t['gs'] + l5t['gc'] + l5u['gs'] + l5u['gc']) / 2:.1f} per wedstrijd)"))
         for team, opp, side in ((T, U, "uit"), (U, T, "thuis")):
             ov = (opp.get(side) or {})
             if ov.get("gc") is not None and ov["gc"] <= 0.8:
@@ -129,9 +182,18 @@ def signalen(w):
     if tv and uv:
         s.append(f"{T['naam']} thuis: {tv.get('gs')} voor / {tv.get('gc')} tegen, O2.5 {tv.get('o25')}%, BTTS {tv.get('btts')}%")
         s.append(f"{U['naam']} uit: {uv.get('gs')} voor / {uv.get('gc')} tegen, O2.5 {uv.get('o25')}%, BTTS {uv.get('btts')}%")
+    l5t, l5u = laatste5(T), laatste5(U)
+    if l5t and l5u:
+        s.append(f"Laatste 5: {T['naam']} {l5t['gs']:.1f} voor / {l5t['gc']:.1f} tegen, "
+                 f"{U['naam']} {l5u['gs']:.1f} voor / {l5u['gc']:.1f} tegen")
     z = w.get("h2h")
     if z:
-        s.append(f"H2H {z['n']}: {z['w']}W {z['d']}G {z['l']}V, {z['gpm']} goals p/w, O2.5 {z['o25']}%, BTTS {z['btts']}%")
+        recent, laatste_duel = h2h_leeftijd(w)
+        if z.get("n"):
+            s.append(f"H2H {z['n']}: {z['w']}W {z['d']}G {z['l']}V, {z['gpm']} goals p/w, O2.5 {z['o25']}%, BTTS {z['btts']}% "
+                     f"({recent} in het afgelopen jaar, laatste {laatste_duel})")
+        else:
+            s.append(f"H2H: geen duels in het afgelopen jaar (laatste {laatste_duel})")
     f = fav_odd(w)
     if f:
         s.append(f"Odd favoriet: {f:.2f}")

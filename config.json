@@ -49,6 +49,8 @@
   "eisen": {
     "min_wedstrijden_per_team": 10,
     "gewenst_h2h": 5,
+    "min_h2h": 2,
+    "h2h_max_dagen": 365,
     "min_kans_veilig": 0.65,
     "min_kans_value": 0.55,
     "min_value": 0.0,
@@ -58,15 +60,16 @@
     "thuisvoordeel": 0.08,
     "gewicht_xg": 0.5,
     "gewicht_h2h": 0.15,
-    "gewicht_vorm": 0.06,
+    "gewicht_vorm": 0,
+    "gewicht_laatste5": 0.4,
     "blessure_per_speler": 0.025,
     "blessure_max": 0.125,
     "gewicht_markt": {
-      "uitslag": 0.5,
-      "goals": 0.3
+      "uitslag": 0.7,
+      "goals": 0.6
     },
     "max_goals": 10,
-    "gewicht_statistiek": 0.25
+    "gewicht_statistiek": 0.15
   },
   "markten": [
     "1",

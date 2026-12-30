@@ -310,7 +310,7 @@ function pickCard(p, i, key) {
     <div class="proj"><b>${p.verwacht?.[0] ?? "?"}</b> verwachte goals <b>${p.verwacht?.[1] ?? "?"}</b></div>
     <div class="pickrow"><div class="m">${esc(p.markt_naam)}<small>Kans ${pct(p.kans, 1)} · fair ${(1 / p.kans).toFixed(2)} · value <span class="${p.value >= 0 ? "pos" : "neg"}">${sgn(p.value)}</span></small></div><div class="odd">${p.odd.toFixed(2)}</div></div>
     ${[].concat(p.upgrade || []).map(u => `<div class="upg"><span>Hogere odd, lagere kans</span><b>${esc(u.naam)}</b><small>Kans ${pct(u.kans)} · ${u.odd ? `odd ${u.odd.toFixed(2)} · value <span class="${u.value >= 0 ? "pos" : "neg"}">${sgn(u.value)}</span>` : `fair odd ${u.fair.toFixed(2)} (geen odds beschikbaar)`}</small></div>`).join("")}
-    <div>${p.h2h_ok ? `<span class="pill p-grey">H2H ${p.h2h_aantal}</span>` : `<span class="pill p-gold">H2H ${p.h2h_aantal} (&lt;5)</span>`}${
+    <div>${p.h2h_ok ? `<span class="pill p-grey">H2H ${p.h2h_aantal}</span>` : `<span class="pill p-gold">H2H ${p.h2h_aantal} (afgelopen jaar)</span>`}${
       p.blessures ? (n => `<span class="pill ${n ? "p-gold" : "p-grey"}">${n ? n + " afwezig" : "geen blessures"}</span>`)((p.blessures.thuis?.length || 0) + (p.blessures.uit?.length || 0)) : ""}${
       p.label ? `<span class="pill p-gold">${esc(p.label)}</span>` : ""}</div>
     ${p.vorm ? `<div class="meta" style="margin:6px 0 12px;align-items:center"><span>${dots(p.vorm[0], 1)}</span><span>vorm laatste 5</span><span>${dots(p.vorm[1], 1)}</span></div>` : ""}
@@ -482,16 +482,18 @@ function tabH2H(w) {
   if (!z) return `<div class="card"><div class="muted">Geen onderlinge duels bekend.</div></div>`;
   const p = x => Math.round(100 * x / z.n), cnt = v => Math.round(v * z.n / 100);
   const tile = (v, l, sub) => `<div class="tl ${v >= 60 ? "up" : v >= 45 ? "md" : "dn"}"><b>${v}%</b> <span>${l}</span><small>${sub}</small></div>`;
-  return `<div class="card"><h3 class="ct">${z.n} onderlinge wedstrijden</h3>
-    ${z.n < 5 ? `<div class="note">Minder dan 5 duels: H2H telt niet mee in het model.</div>` : ""}
+  const min = z.min ?? 5, alle = z.n_alle ?? z.n;
+  const lijst = `<div class="card"><h3 class="ct">Vorige resultaten</h3>${(z.wedstrijden || []).map(g => `<div class="rr" style="${g.oud ? "opacity:.45" : ""}"><span class="${g.r === "W" && g.thuis === w.thuis.naam || g.r === "V" && g.thuis === w.uit.naam ? "b" : ""}">${esc(g.thuis)}</span><em class="${g.r}">${esc(g.score.replace("-", " - "))}</em><span class="${g.r === "W" && g.uit === w.thuis.naam || g.r === "V" && g.uit === w.uit.naam ? "b" : ""}">${esc(g.uit)}</span><small>${g.datum ? new Date(g.datum + "T12:00:00").toLocaleDateString("nl-NL", {day:"numeric", month:"short", year:"2-digit"}) : ""}</small></div>`).join("")}
+    <div class="muted" style="margin-top:8px">Kleur vanuit ${esc(w.thuis.naam)}: groen = winst, oranje = gelijk, rood = verlies.${alle > z.n ? " Vervaagd = ouder dan een jaar, telt niet mee in het model." : ""}</div></div>`;
+  if (!z.n) return `<div class="card"><h3 class="ct">Geen onderlinge duels in het afgelopen jaar</h3><div class="note">Oudere duels tellen niet mee in het model.</div></div>` + lijst;
+  return `<div class="card"><h3 class="ct">${z.n} onderlinge wedstrijden in het afgelopen jaar</h3>
+    ${z.n < min ? `<div class="note">Minder dan ${min} recente duels: H2H telt niet mee in het model.</div>` : z.n < 5 ? `<div class="note">${z.n} recente duels: H2H telt beperkt mee in het model.</div>` : ""}
     <div class="wdl"><i style="width:${p(z.w)}%;background:var(--win)"></i><i style="width:${p(z.d)}%;background:#e3b04b"></i><i style="width:${p(z.l)}%;background:var(--loss)"></i></div>
     <div class="wl"><span><b>${z.w} winst</b>${esc(w.thuis.naam)} · ${p(z.w)}%</span><span><b>${z.d} gelijk</b>${p(z.d)}%</span><span><b>${z.l} winst</b>${esc(w.uit.naam)} · ${p(z.l)}%</span></div>
     <div class="tls" style="margin-top:14px">${tile(z.o15, "Over 1.5", `${cnt(z.o15)} / ${z.n} wedstrijden`)}${tile(z.o25, "Over 2.5", `${cnt(z.o25)} / ${z.n} wedstrijden`)}
       ${tile(z.o35, "Over 3.5", `${cnt(z.o35)} / ${z.n} wedstrijden`)}${tile(z.btts, "BTTS", `${cnt(z.btts)} / ${z.n} wedstrijden`)}
       ${z.cs_t != null ? tile(p(z.cs_t), "Clean sheets", esc(w.thuis.naam)) + tile(p(z.cs_u), "Clean sheets", esc(w.uit.naam)) : ""}</div>
-    <div class="muted" style="margin-top:8px">Gemiddeld ${fx(z.gpm)} goals per duel.</div></div>
-  <div class="card"><h3 class="ct">Vorige resultaten</h3>${(z.wedstrijden || []).map(g => `<div class="rr"><span class="${g.r === "W" && g.thuis === w.thuis.naam || g.r === "V" && g.thuis === w.uit.naam ? "b" : ""}">${esc(g.thuis)}</span><em class="${g.r}">${esc(g.score.replace("-", " - "))}</em><span class="${g.r === "W" && g.uit === w.thuis.naam || g.r === "V" && g.uit === w.uit.naam ? "b" : ""}">${esc(g.uit)}</span><small>${g.datum ? new Date(g.datum + "T12:00:00").toLocaleDateString("nl-NL", {day:"numeric", month:"short", year:"2-digit"}) : ""}</small></div>`).join("")}
-    <div class="muted" style="margin-top:8px">Kleur vanuit ${esc(w.thuis.naam)}: groen = winst, oranje = gelijk, rood = verlies.</div></div>`;
+    <div class="muted" style="margin-top:8px">Gemiddeld ${fx(z.gpm)} goals per duel.</div></div>` + lijst;
 }
 
 function tabCorners(w) {
@@ -570,7 +572,8 @@ async function loadAnalyse(datum) {
 
 const RNAAM = {weinig_h2h: "Weinig onderlinge duels", verrassing: "Uitslag week sterk af", pech: "Geen waarschuwing (pech)",
   lage_score_context: "Statistiek wees op weinig goals", sterke_defensie: "Sterke defensie tegenstander", btts_vs_favoriet: "BTTS tegen grote favoriet",
-  muntworp: "Kans onder 55%", tegen_bookmaker: "Tegen de bookmaker in", h2h_tegen: "H2H wees de andere kant op"};
+  muntworp: "Kans onder 55%", tegen_bookmaker: "Tegen de bookmaker in", h2h_tegen: "H2H wees de andere kant op",
+  oude_h2h: "H2H was verouderd", vorm_weinig_goals: "Weinig goals in laatste 5"};
 
 function anPick(p) {
   const fout = p.uitslag === "verloren";

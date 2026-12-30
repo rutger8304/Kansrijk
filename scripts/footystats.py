@@ -169,9 +169,13 @@ def team_profile(blocks):
             sc = max(tot - c, 0.0)
         scored[side], conceded[side] = sc, c
 
-    ppg5 = None
+    ppg5, l5 = None, None
     if 5 in blocks:
-        ppg5 = fnum(first(blocks[5].get("stats") or {}, "seasonPPG_overall"))
+        s5 = blocks[5].get("stats") or {}
+        ppg5 = fnum(first(s5, "seasonPPG_overall"))
+        gs5, gc5 = fnum(first(s5, "seasonScoredAVG_overall")), fnum(first(s5, "seasonConcededAVG_overall"))
+        if gs5 is not None and gc5 is not None:
+            l5 = {"n": 5, "gs": gs5, "gc": gc5}
     return {
         "id": lastx.get("id"),
         "naam": first(lastx, "english_name", "name", "full_name", default="?"),
@@ -184,6 +188,7 @@ def team_profile(blocks):
                      for side in ("overall", "home", "away")},
         "ppg10": fnum(first(s, "seasonPPG_overall")),
         "ppg5": ppg5,
+        "l5": l5,
         "btts_pct": fnum(first(s, "seasonBTTSPercentage_overall")),
         "over25_pct": fnum(first(s, "seasonOver25Percentage_overall")),
     }

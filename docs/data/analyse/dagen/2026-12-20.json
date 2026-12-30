@@ -121,6 +121,10 @@
     [
      "tegen_bookmaker",
      "Model (56%) veel positiever dan de bookmaker (47%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Cagliari scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
     ]
    ],
    "uitgekomen": [
@@ -139,7 +143,8 @@
     "Verwacht 1.62 – 1.33",
     "Torino thuis: 1.5 voor / 1.8 tegen, O2.5 80%, BTTS 90%",
     "Cagliari uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
-    "H2H 10: 3W 2G 5V, 2.7 goals p/w, O2.5 60%, BTTS 70%",
+    "Laatste 5: Torino 1.4 voor / 1.8 tegen, Cagliari 0.4 voor / 1.2 tegen",
+    "H2H 10: 3W 2G 5V, 2.7 goals p/w, O2.5 60%, BTTS 70% (2 in het afgelopen jaar, laatste 2026-05-17)",
     "Odd favoriet: 2.02"
    ]
   },
@@ -191,7 +196,8 @@
     "Verwacht 1.45 – 1.32",
     "OFI thuis: 1.4 voor / 0.8 tegen, O2.5 30%, BTTS 30%",
     "Kalamata uit: 1.17 voor / 2.0 tegen, O2.5 50%, BTTS 67%",
-    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100%",
+    "Laatste 5: OFI 1.4 voor / 2.2 tegen, Kalamata 1.6 voor / 1.2 tegen",
+    "H2H 1: 0W 0G 1V, 7.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-10-18)",
     "Odd favoriet: 1.77"
    ]
   },
@@ -240,7 +246,8 @@
     "Verwacht 1.34 – 1.54",
     "Aris thuis: 2.0 voor / 1.1 tegen, O2.5 70%, BTTS 50%",
     "AEK Athens uit: 1.0 voor / 1.4 tegen, O2.5 40%, BTTS 50%",
-    "H2H 10: 0W 4G 6V, 2.6 goals p/w, O2.5 40%, BTTS 40%",
+    "Laatste 5: Aris 1.2 voor / 1.0 tegen, AEK Athens 2.6 voor / 1.2 tegen",
+    "H2H 10: 0W 4G 6V, 2.6 goals p/w, O2.5 40%, BTTS 40% (2 in het afgelopen jaar, laatste 2026-09-05)",
     "Odd favoriet: 1.73"
    ]
   },
@@ -264,8 +271,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-13"
     ]
    ],
    "uitgekomen": [
@@ -284,7 +291,8 @@
     "Verwacht 1.57 – 1.32",
     "Getafe CF thuis: 1.3 voor / 1.7 tegen, O2.5 50%, BTTS 60%",
     "Levante UD uit: 0.8 voor / 1.5 tegen, O2.5 60%, BTTS 60%",
-    "H2H 10: 3W 3G 4V, 2.2 goals p/w, O2.5 50%, BTTS 30%",
+    "Laatste 5: Getafe CF 1.2 voor / 1.4 tegen, Levante UD 1.2 voor / 1.8 tegen",
+    "H2H 10: 3W 3G 4V, 2.2 goals p/w, O2.5 50%, BTTS 30% (1 in het afgelopen jaar, laatste 2026-04-13)",
     "Odd favoriet: 2.30"
    ]
   },
@@ -319,6 +327,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2024-04-20"
       ]
      ],
      "uitgekomen": [],
@@ -326,7 +338,8 @@
       "Verwacht 1.85 – 1.79",
       "Cambuur thuis: 1.9 voor / 2.4 tegen, O2.5 90%, BTTS 70%",
       "Groningen uit: 2.0 voor / 2.1 tegen, O2.5 70%, BTTS 90%",
-      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+      "Laatste 5: Cambuur 1.8 voor / 2.6 tegen, Groningen 2.4 voor / 2.8 tegen",
+      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50% (0 in het afgelopen jaar, laatste 2024-04-20)",
       "Odd favoriet: 2.28"
      ]
     },
@@ -352,6 +365,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 8 duels in het afgelopen jaar, laatste duel 2026-03-21"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Venezia scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -359,7 +380,8 @@
       "Verwacht 1.58 – 1.4",
       "Venezia thuis: 1.1 voor / 1.2 tegen, O2.5 30%, BTTS 30%",
       "Monza uit: 1.4 voor / 2.3 tegen, O2.5 80%, BTTS 80%",
-      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50%",
+      "Laatste 5: Venezia 0.8 voor / 1.2 tegen, Monza 1.4 voor / 1.2 tegen",
+      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-03-21)",
       "Odd favoriet: 2.37"
      ]
     }
@@ -396,6 +418,10 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2024-04-20"
       ]
      ],
      "uitgekomen": [],
@@ -403,7 +429,8 @@
       "Verwacht 1.85 – 1.79",
       "Cambuur thuis: 1.9 voor / 2.4 tegen, O2.5 90%, BTTS 70%",
       "Groningen uit: 2.0 voor / 2.1 tegen, O2.5 70%, BTTS 90%",
-      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50%",
+      "Laatste 5: Cambuur 1.8 voor / 2.6 tegen, Groningen 2.4 voor / 2.8 tegen",
+      "H2H 10: 4W 1G 5V, 3.0 goals p/w, O2.5 70%, BTTS 50% (0 in het afgelopen jaar, laatste 2024-04-20)",
       "Odd favoriet: 2.28"
      ]
     },
@@ -429,6 +456,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2025-12-27"
+      ],
+      [
+       "vorm_weinig_goals",
+       "KVC Westerlo scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -436,7 +471,8 @@
       "Verwacht 1.5 – 1.82",
       "KVC Westerlo thuis: 2.3 voor / 3.0 tegen, O2.5 90%, BTTS 90%",
       "KAA Gent uit: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
-      "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70%",
+      "Laatste 5: KVC Westerlo 0.6 voor / 2.8 tegen, KAA Gent 1.8 voor / 1.6 tegen",
+      "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70% (1 in het afgelopen jaar, laatste 2025-12-27)",
       "Odd favoriet: 2.30"
      ]
     },
@@ -462,6 +498,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 1 van 8 duels in het afgelopen jaar, laatste duel 2026-03-21"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Venezia scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -469,7 +513,8 @@
       "Verwacht 1.58 – 1.4",
       "Venezia thuis: 1.1 voor / 1.2 tegen, O2.5 30%, BTTS 30%",
       "Monza uit: 1.4 voor / 2.3 tegen, O2.5 80%, BTTS 80%",
-      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50%",
+      "Laatste 5: Venezia 0.8 voor / 1.2 tegen, Monza 1.4 voor / 1.2 tegen",
+      "H2H 8: 4W 2G 2V, 2.5 goals p/w, O2.5 38%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-03-21)",
       "Odd favoriet: 2.37"
      ]
     }
@@ -499,6 +544,10 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-21"
+    ],
+    [
      "sterke_defensie",
      "FC Vizela kreeg thuis maar 0.8 goals per wedstrijd tegen"
     ]
@@ -508,7 +557,8 @@
     "Verwacht 1.31 – 1.44",
     "FC Vizela thuis: 0.8 voor / 0.8 tegen, O2.5 20%, BTTS 20%",
     "FC Penafiel uit: 2.2 voor / 1.7 tegen, O2.5 90%, BTTS 90%",
-    "H2H 10: 4W 2G 4V, 2.8 goals p/w, O2.5 60%, BTTS 60%",
+    "Laatste 5: FC Vizela 1.4 voor / 2.0 tegen, FC Penafiel 1.2 voor / 1.2 tegen",
+    "H2H 10: 4W 2G 4V, 2.8 goals p/w, O2.5 60%, BTTS 60% (1 in het afgelopen jaar, laatste 2026-03-21)",
     "Odd favoriet: 2.00"
    ]
   },
@@ -538,6 +588,10 @@
     [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Sunderland scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -545,7 +599,8 @@
     "Verwacht 1.51 – 1.39",
     "Sunderland thuis: 0.6 voor / 1.1 tegen, O2.5 10%, BTTS 20%",
     "Crystal Palace uit: 1.5 voor / 2.4 tegen, O2.5 80%, BTTS 70%",
-    "H2H 10: 4W 3G 3V, 2.7 goals p/w, O2.5 60%, BTTS 50%",
+    "Laatste 5: Sunderland 0.8 voor / 1.8 tegen, Crystal Palace 2.0 voor / 2.2 tegen",
+    "H2H 10: 4W 3G 3V, 2.7 goals p/w, O2.5 60%, BTTS 50% (2 in het afgelopen jaar, laatste 2026-12-16)",
     "Odd favoriet: 2.45"
    ]
   },
@@ -571,6 +626,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-05-09"
     ]
    ],
    "uitgekomen": [],
@@ -578,7 +637,8 @@
     "Verwacht 1.26 – 1.53",
     "Celta de Vigo thuis: 1.2 voor / 1.2 tegen, O2.5 60%, BTTS 60%",
     "Atlético Madrid uit: 1.8 voor / 0.9 tegen, O2.5 60%, BTTS 60%",
-    "H2H 10: 1W 2G 7V, 2.1 goals p/w, O2.5 30%, BTTS 40%",
+    "Laatste 5: Celta de Vigo 1.0 voor / 2.0 tegen, Atlético Madrid 2.4 voor / 2.6 tegen",
+    "H2H 10: 1W 2G 7V, 2.1 goals p/w, O2.5 30%, BTTS 40% (1 in het afgelopen jaar, laatste 2026-05-09)",
     "Odd favoriet: 2.05"
    ]
   },
@@ -604,6 +664,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-07"
+    ],
+    [
+     "vorm_weinig_goals",
+     "CD Nacional scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -611,7 +679,8 @@
     "Verwacht 1.39 – 1.37",
     "CD Nacional thuis: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 30%",
     "Moreirense FC uit: 1.0 voor / 2.0 tegen, O2.5 50%, BTTS 60%",
-    "H2H 10: 2W 3G 5V, 2.7 goals p/w, O2.5 50%, BTTS 70%",
+    "Laatste 5: CD Nacional 0.8 voor / 1.2 tegen, Moreirense FC 1.2 voor / 2.0 tegen",
+    "H2H 10: 2W 3G 5V, 2.7 goals p/w, O2.5 50%, BTTS 70% (1 in het afgelopen jaar, laatste 2026-03-07)",
     "Odd favoriet: 2.45"
    ]
   },
@@ -637,6 +706,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-20"
     ]
    ],
    "uitgekomen": [],
@@ -644,7 +717,8 @@
     "Verwacht 1.45 – 1.3",
     "Genoa thuis: 1.1 voor / 1.6 tegen, O2.5 50%, BTTS 60%",
     "Udinese uit: 1.4 voor / 2.0 tegen, O2.5 60%, BTTS 60%",
-    "H2H 10: 4W 4G 2V, 1.7 goals p/w, O2.5 20%, BTTS 30%",
+    "Laatste 5: Genoa 1.0 voor / 2.2 tegen, Udinese 1.0 voor / 2.0 tegen",
+    "H2H 10: 4W 4G 2V, 1.7 goals p/w, O2.5 20%, BTTS 30% (1 in het afgelopen jaar, laatste 2026-03-20)",
     "Odd favoriet: 2.20"
    ]
   },
@@ -670,6 +744,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 8 duels in het afgelopen jaar, laatste duel 2026-04-28"
     ]
    ],
    "uitgekomen": [],
@@ -677,7 +755,8 @@
     "Verwacht 1.45 – 1.43",
     "Torreense thuis: 1.7 voor / 1.6 tegen, O2.5 80%, BTTS 60%",
     "CD Feirense uit: 0.8 voor / 1.5 tegen, O2.5 50%, BTTS 40%",
-    "H2H 8: 2W 2G 4V, 3.25 goals p/w, O2.5 62%, BTTS 75%",
+    "Laatste 5: Torreense 1.4 voor / 1.6 tegen, CD Feirense 1.0 voor / 0.8 tegen",
+    "H2H 8: 2W 2G 4V, 3.25 goals p/w, O2.5 62%, BTTS 75% (1 in het afgelopen jaar, laatste 2026-04-28)",
     "Odd favoriet: 1.66"
    ]
   },
@@ -714,7 +793,8 @@
     "Verwacht 1.55 – 1.27",
     "Dinamo Bucureşti thuis: 2.5 voor / 0.6 tegen, O2.5 70%, BTTS 40%",
     "Rapid Bucureşti uit: 1.6 voor / 1.2 tegen, O2.5 40%, BTTS 60%",
-    "H2H 10: 2W 3G 5V, 2.1 goals p/w, O2.5 40%, BTTS 50%",
+    "Laatste 5: Dinamo Bucureşti 1.4 voor / 1.2 tegen, Rapid Bucureşti 2.4 voor / 0.8 tegen",
+    "H2H 10: 2W 3G 5V, 2.1 goals p/w, O2.5 40%, BTTS 50% (4 in het afgelopen jaar, laatste 2026-08-15)",
     "Odd favoriet: 1.95"
    ]
   },
@@ -740,6 +820,14 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2025-12-27"
+    ],
+    [
+     "vorm_weinig_goals",
+     "KVC Westerlo scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -747,7 +835,8 @@
     "Verwacht 1.5 – 1.82",
     "KVC Westerlo thuis: 2.3 voor / 3.0 tegen, O2.5 90%, BTTS 90%",
     "KAA Gent uit: 1.3 voor / 1.3 tegen, O2.5 40%, BTTS 40%",
-    "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70%",
+    "Laatste 5: KVC Westerlo 0.6 voor / 2.8 tegen, KAA Gent 1.8 voor / 1.6 tegen",
+    "H2H 10: 0W 3G 7V, 3.5 goals p/w, O2.5 80%, BTTS 70% (1 in het afgelopen jaar, laatste 2025-12-27)",
     "Odd favoriet: 2.30"
    ]
   }

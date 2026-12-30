@@ -119,8 +119,8 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2025-09-21"
     ]
    ],
    "uitgekomen": [
@@ -149,7 +149,8 @@
     "Verwacht 1.53 – 1.44",
     "Al Taawon thuis: 0.5 voor / 1.4 tegen, O2.5 30%, BTTS 40%",
     "Al Faisaly uit: 1.14 voor / 2.14 tegen, O2.5 71%, BTTS 71%",
-    "H2H 10: 4W 4G 2V, 3.3 goals p/w, O2.5 80%, BTTS 80%",
+    "Laatste 5: Al Taawon 1.0 voor / 1.4 tegen, Al Faisaly 1.6 voor / 1.8 tegen",
+    "H2H 10: 4W 4G 2V, 3.3 goals p/w, O2.5 80%, BTTS 80% (0 in het afgelopen jaar, laatste 2025-09-21)",
     "Odd favoriet: 2.20"
    ]
   },
@@ -175,6 +176,14 @@
     [
      "tegen_bookmaker",
      "Model (68%) veel positiever dan de bookmaker (58%)"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2025-06-01"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Willem II scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
     ]
    ],
    "uitgekomen": [
@@ -203,7 +212,8 @@
     "Verwacht 1.99 – 1.58",
     "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
     "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
-    "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+    "Laatste 5: Telstar 1.0 voor / 2.2 tegen, Willem II 0.8 voor / 0.8 tegen",
+    "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70% (0 in het afgelopen jaar, laatste 2025-06-01)",
     "Odd favoriet: 1.65"
    ]
   },
@@ -247,7 +257,8 @@
     "Verwacht 2.15 – 1.89",
     "Helmond Sport thuis: 2.4 voor / 1.6 tegen, O2.5 70%, BTTS 90%",
     "AZ II uit: 2.3 voor / 2.5 tegen, O2.5 90%, BTTS 70%",
-    "H2H 10: 5W 1G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80%",
+    "Laatste 5: Helmond Sport 2.4 voor / 2.8 tegen, AZ II 1.0 voor / 1.8 tegen",
+    "H2H 10: 5W 1G 4V, 3.9 goals p/w, O2.5 70%, BTTS 80% (2 in het afgelopen jaar, laatste 2026-10-23)",
     "Odd favoriet: 2.20"
    ]
   },
@@ -270,6 +281,10 @@
     1.27
    ],
    "redenen": [
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-08-28"
+    ],
     [
      "lage_score_context",
      "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 40%)"
@@ -301,7 +316,8 @@
     "Verwacht 2.05 – 1.27",
     "NAC Breda thuis: 2.3 voor / 1.5 tegen, O2.5 50%, BTTS 60%",
     "Roda JC uit: 0.8 voor / 1.4 tegen, O2.5 30%, BTTS 40%",
-    "H2H 10: 4W 4G 2V, 4.1 goals p/w, O2.5 90%, BTTS 80%",
+    "Laatste 5: NAC Breda 3.2 voor / 1.4 tegen, Roda JC 1.4 voor / 1.0 tegen",
+    "H2H 10: 4W 4G 2V, 4.1 goals p/w, O2.5 90%, BTTS 80% (1 in het afgelopen jaar, laatste 2026-08-28)",
     "Odd favoriet: 1.51"
    ]
   },
@@ -325,8 +341,16 @@
    ],
    "redenen": [
     [
-     "pech",
-     "Geen duidelijke waarschuwing vooraf: binnen de normale spreiding"
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2025-03-04"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Stevenage scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Weinig goals in de laatste 5 van beide ploegen (gem. 2.1 per wedstrijd)"
     ]
    ],
    "uitgekomen": [
@@ -345,7 +369,8 @@
     "Verwacht 1.33 – 1.25",
     "Cambridge United thuis: 1.8 voor / 1.4 tegen, O2.5 80%, BTTS 60%",
     "Stevenage uit: 1.0 voor / 1.1 tegen, O2.5 20%, BTTS 40%",
-    "H2H 10: 2W 1G 7V, 1.8 goals p/w, O2.5 20%, BTTS 20%",
+    "Laatste 5: Cambridge United 1.2 voor / 2.2 tegen, Stevenage 0.4 voor / 0.4 tegen",
+    "H2H 10: 2W 1G 7V, 1.8 goals p/w, O2.5 20%, BTTS 20% (0 in het afgelopen jaar, laatste 2025-03-04)",
     "Odd favoriet: 2.18"
    ]
   },
@@ -435,6 +460,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2025-06-01"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Willem II scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -442,7 +475,8 @@
       "Verwacht 1.99 – 1.58",
       "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
       "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
-      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+      "Laatste 5: Telstar 1.0 voor / 2.2 tegen, Willem II 0.8 voor / 0.8 tegen",
+      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70% (0 in het afgelopen jaar, laatste 2025-06-01)",
       "Odd favoriet: 1.65"
      ]
     },
@@ -476,6 +510,10 @@
       [
        "verrassing",
        "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Phoenix scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -483,7 +521,8 @@
       "Verwacht 1.19 – 1.97",
       "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
       "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
-      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+      "Laatste 5: Phoenix 0.6 voor / 3.6 tegen, San Juan Jabloteh 2.6 voor / 1.6 tegen",
+      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-03-06)",
       "Odd favoriet: 1.80"
      ]
     }
@@ -520,6 +559,14 @@
       [
        "bevestigd",
        "Goed voorspeld"
+      ],
+      [
+       "oude_h2h",
+       "H2H telde mee maar was verouderd: 0 van 10 duels in het afgelopen jaar, laatste duel 2025-06-01"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Willem II scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -527,7 +574,8 @@
       "Verwacht 1.99 – 1.58",
       "Telstar thuis: 2.1 voor / 2.2 tegen, O2.5 90%, BTTS 80%",
       "Willem II uit: 1.1 voor / 2.7 tegen, O2.5 70%, BTTS 80%",
-      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70%",
+      "Laatste 5: Telstar 1.0 voor / 2.2 tegen, Willem II 0.8 voor / 0.8 tegen",
+      "H2H 10: 3W 2G 5V, 3.6 goals p/w, O2.5 80%, BTTS 70% (0 in het afgelopen jaar, laatste 2025-06-01)",
       "Odd favoriet: 1.65"
      ]
     },
@@ -561,6 +609,10 @@
       [
        "verrassing",
        "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Phoenix scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
       ]
      ],
      "uitgekomen": [],
@@ -568,7 +620,8 @@
       "Verwacht 1.19 – 1.97",
       "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
       "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
-      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+      "Laatste 5: Phoenix 0.6 voor / 3.6 tegen, San Juan Jabloteh 2.6 voor / 1.6 tegen",
+      "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-03-06)",
       "Odd favoriet: 1.80"
      ]
     },
@@ -605,7 +658,8 @@
       "Verwacht 1.59 – 1.39",
       "Amed thuis: 2.5 voor / 0.88 tegen, O2.5 62%, BTTS 50%",
       "Göztepe uit: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
-      "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0%",
+      "Laatste 5: Amed 2.0 voor / 1.6 tegen, Göztepe 1.2 voor / 1.0 tegen",
+      "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0% (0 in het afgelopen jaar, laatste 2015-03-13)",
       "Odd favoriet: 2.20"
      ]
     }
@@ -644,7 +698,8 @@
     "Verwacht 1.59 – 1.39",
     "Amed thuis: 2.5 voor / 0.88 tegen, O2.5 62%, BTTS 50%",
     "Göztepe uit: 1.8 voor / 1.5 tegen, O2.5 70%, BTTS 70%",
-    "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0%",
+    "Laatste 5: Amed 2.0 voor / 1.6 tegen, Göztepe 1.2 voor / 1.0 tegen",
+    "H2H 2: 1W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0% (0 in het afgelopen jaar, laatste 2015-03-13)",
     "Odd favoriet: 2.20"
    ]
   },
@@ -670,6 +725,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-09-04"
     ]
    ],
    "uitgekomen": [],
@@ -677,7 +736,8 @@
     "Verwacht 1.51 – 2.14",
     "De Graafschap thuis: 1.7 voor / 1.6 tegen, O2.5 70%, BTTS 70%",
     "Heracles uit: 2.7 voor / 1.8 tegen, O2.5 80%, BTTS 80%",
-    "H2H 10: 1W 0G 9V, 4.0 goals p/w, O2.5 80%, BTTS 50%",
+    "Laatste 5: De Graafschap 1.8 voor / 0.8 tegen, Heracles 3.8 voor / 1.2 tegen",
+    "H2H 10: 1W 0G 9V, 4.0 goals p/w, O2.5 80%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-09-04)",
     "Odd favoriet: 1.67"
    ]
   },
@@ -714,7 +774,8 @@
     "Verwacht 2.1 – 1.54",
     "RKC Waalwijk thuis: 2.9 voor / 1.2 tegen, O2.5 80%, BTTS 80%",
     "Ajax II uit: 1.7 voor / 1.8 tegen, O2.5 70%, BTTS 70%",
-    "H2H 10: 5W 2G 3V, 3.3 goals p/w, O2.5 60%, BTTS 70%",
+    "Laatste 5: RKC Waalwijk 3.0 voor / 0.8 tegen, Ajax II 3.0 voor / 1.6 tegen",
+    "H2H 10: 5W 2G 3V, 3.3 goals p/w, O2.5 60%, BTTS 70% (2 in het afgelopen jaar, laatste 2026-09-11)",
     "Odd favoriet: 1.53"
    ]
   },
@@ -747,7 +808,8 @@
     "Verwacht 1.9 – 1.53",
     "Dordrecht thuis: 1.4 voor / 2.2 tegen, O2.5 80%, BTTS 70%",
     "Den Bosch uit: 1.3 voor / 2.6 tegen, O2.5 70%, BTTS 40%",
-    "H2H 10: 7W 2G 1V, 4.0 goals p/w, O2.5 80%, BTTS 70%",
+    "Laatste 5: Dordrecht 1.2 voor / 2.0 tegen, Den Bosch 1.0 voor / 3.0 tegen",
+    "H2H 10: 7W 2G 1V, 4.0 goals p/w, O2.5 80%, BTTS 70% (2 in het afgelopen jaar, laatste 2026-10-03)",
     "Odd favoriet: 2.32"
    ]
   },
@@ -775,6 +837,10 @@
      "Goed voorspeld"
     ],
     [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-03-07"
+    ],
+    [
      "sterke_defensie",
      "West Bromwich Albion kreeg thuis maar 0.8 goals per wedstrijd tegen"
     ]
@@ -784,7 +850,8 @@
     "Verwacht 1.43 – 1.26",
     "West Bromwich Albion thuis: 1.5 voor / 0.8 tegen, O2.5 30%, BTTS 60%",
     "Sheffield United uit: 1.5 voor / 1.5 tegen, O2.5 70%, BTTS 80%",
-    "H2H 10: 3W 3G 4V, 2.4 goals p/w, O2.5 30%, BTTS 40%",
+    "Laatste 5: West Bromwich Albion 1.4 voor / 0.6 tegen, Sheffield United 1.6 voor / 1.0 tegen",
+    "H2H 10: 3W 3G 4V, 2.4 goals p/w, O2.5 30%, BTTS 40% (1 in het afgelopen jaar, laatste 2026-03-07)",
     "Odd favoriet: 2.15"
    ]
   },
@@ -818,6 +885,10 @@
     [
      "verrassing",
      "Uitslag (8 goals) week sterk af van de verwachting (3.2)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Phoenix scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
     ]
    ],
    "uitgekomen": [],
@@ -825,7 +896,8 @@
     "Verwacht 1.19 – 1.97",
     "Phoenix thuis: 1.44 voor / 3.11 tegen, O2.5 67%, BTTS 56%",
     "San Juan Jabloteh uit: 2.5 voor / 1.6 tegen, O2.5 90%, BTTS 90%",
-    "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50%",
+    "Laatste 5: Phoenix 0.6 voor / 3.6 tegen, San Juan Jabloteh 2.6 voor / 1.6 tegen",
+    "H2H 4: 2W 0G 2V, 3.75 goals p/w, O2.5 75%, BTTS 50% (1 in het afgelopen jaar, laatste 2026-03-06)",
     "Odd favoriet: 1.80"
    ]
   }

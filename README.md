@@ -68,11 +68,11 @@ Dit gebeurt per wedstrijd:
 2. **Verwachte doelpunten:** de aanval van de thuisploeg wordt afgezet tegen de verdediging van de uitploeg, en andersom. Dat gebeurt over de laatste 10 wedstrijden, met aparte thuis- en uitcijfers.
 3. **xG** van de laatste 10 telt voor 50% mee. Dat is betrouwbaarder dan alleen echte goals.
 4. **Thuisvoordeel.**
-5. **Vorm:** de punten per wedstrijd van de laatste 5 worden vergeleken met die van de laatste 10. Een stijgende of dalende lijn verschuift de verwachting met maximaal 7%.
-6. **H2H:** bij **5 of meer onderlinge duels** telt het onderlinge doelpuntenpatroon mee (15%). Bij minder dan 5 krijgt de pick een label "H2H (<5)" en zakt hij iets in de ranglijst.
+5. **Vorm:** de goals voor en tegen in de **laatste 5 wedstrijden** tellen voor 40% mee naast de laatste 10. Dat geldt ook voor de over/BTTS-percentages.
+6. **H2H:** alleen **onderlinge duels uit het afgelopen jaar** tellen mee. Vanaf 2 recente duels telt het onderlinge doelpuntenpatroon mee, bij 5 of meer voor de volle 15%. Bij minder dan 2 krijgt de pick een label en zakt hij iets in de ranglijst. Oudere duels zie je nog wel (vervaagd) op het H2H-tabblad.
 7. **Blessures/schorsingen** (via API-Football): per speler die zeker mist, daalt de verwachting van dat team met 2,5% (maximaal 12,5%).
 8. **Poisson-verdeling** van alle mogelijke uitslagen. Daaruit volgt de kans per markt.
-9. **Mengen met de markt en de statistiek:** bij 1X2 en dubbele kans telt de bookmaker (zonder marge) voor 50% mee. Bij goalmarkten telt de bookmaker 30% en de echte frequentie 25%: hoe vaak de thuisploeg thuis en de uitploeg uit over X goals, BTTS of 2+ eigen goals had, en hoe vaak de tegenstander 2+ goals weggaf. Zo kan een underdog die vaak scoort tegen een lekke defensie toch hoog uitkomen bij teamgoals.
+9. **Mengen met de markt en de statistiek:** bij 1X2 en dubbele kans telt de bookmaker (zonder marge) voor 70% mee. Bij goalmarkten telt de bookmaker 60% en de echte frequentie 15%: hoe vaak de thuisploeg thuis en de uitploeg uit over X goals, BTTS of 2+ eigen goals had, en hoe vaak de tegenstander 2+ goals weggaf. Zo kan een underdog die vaak scoort tegen een lekke defensie toch hoog uitkomen bij teamgoals.
 10. **Value** = kans × odd − 1. Positief betekent dat de odd hoger is dan het model eerlijk vindt.
 
 **Selectie:** per wedstrijd komt er maximaal 1 pick in de lijsten.
@@ -89,9 +89,10 @@ Zijn er te weinig picks die aan de eisen voldoen, dan zie je er gewoon minder.
 | `lijsten.veilig.min_odd` / `lijsten.value.min_odd` | minimale odd (1.50 / 1.90) |
 | `aantal` | aantal picks per lijst |
 | `eisen.min_wedstrijden_per_team` | minimaal aantal gespeelde wedstrijden (10) |
-| `eisen.gewenst_h2h` | gewenst aantal H2H-duels (5) |
+| `eisen.gewenst_h2h` | aantal recente H2H-duels voor vol gewicht (5) |
+| `eisen.min_h2h` / `eisen.h2h_max_dagen` | minimaal aantal recente H2H-duels (2) en hoe oud een duel mag zijn (365 dagen) |
 | `eisen.min_kans_veilig` / `min_kans_value` | minimale kans per lijst |
-| `model.gewicht_*` | hoe zwaar xG, H2H, vorm en de markt meetellen |
+| `model.gewicht_*` | hoe zwaar xG, H2H, vorm (`gewicht_laatste5`), de markt en de statistiek meetellen |
 | `markten` | welke markten meedoen voor de Top 10/Top 5. Mogelijk: `1`, `X`, `2`, `1X`, `X2`, `over15`, `over25`, `over35`, `under25`, `under35`, `btts`, `btts_nee`, `over25_btts`, `thuis_over15`, `thuis_over25`, `uit_over15`, `uit_over25`, `btts_thuiswin`, `btts_uitwin` |
 
 Pas het bestand aan op GitHub (potloodje) → **Commit**. De volgende run gebruikt de nieuwe instellingen.

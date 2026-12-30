@@ -71,7 +71,8 @@ def analyse_match(m, fs, cfg, pool, tables, names, lastx_cache):
             detail = detail[0] if detail else {}
     except RuntimeError:
         detail = {}
-    h2h = h2h_from_match(detail, hid, aid) or h2h_from_pool(pool, hid, aid)
+    h2h_alle = h2h_from_match(detail, hid, aid) or h2h_from_pool(pool, hid, aid)
+    h2h = recente_h2h(h2h_alle, fnum(first(m, "date_unix")), cfg)
     odds = odds_from_match(detail or {}) or {}
     odds.update({k: v for k, v in odds_from_match(m).items() if k not in odds})
 
@@ -81,7 +82,21 @@ def analyse_match(m, fs, cfg, pool, tables, names, lastx_cache):
         k = t.get("kaart")
         if k and k.get("trends"):
             k["trends"] = [(toon, txt.replace("Dit team", t["naam"])) for toon, txt in k["trends"]]
-    return {"m": m, "sid": sid, "home": home, "away": away, "h2h": h2h, "odds": odds, "injuries": None}, None
+    return {"m": m, "sid": sid, "home": home, "away": away, "h2h": h2h, "h2h_alle": h2h_alle, "h2h_min": h2h_min(cfg),
+            "odds": odds, "injuries": None}, None
+
+
+def recente_h2h(h2h, ko, cfg):
+    """Alleen onderlinge duels van de laatste h2h_max_dagen dagen tellen mee voor het model."""
+    max_d = cfg["eisen"].get("h2h_max_dagen")
+    if not max_d:
+        return list(h2h or [])
+    grens = (ko or dt.datetime.now().timestamp()) - max_d * 86400
+    return [g for g in (h2h or []) if len(g) > 2 and g[2] and g[2] >= grens]
+
+
+def h2h_min(cfg):
+    return cfg["eisen"].get("min_h2h", cfg["eisen"]["gewenst_h2h"])
 
 
 def score_match(a, cfg):
@@ -100,11 +115,12 @@ def score_match(a, cfg):
         v = fnum(first(m, f"{pk}_potential"))
         if v is not None and 0 < v <= 100:
             potentials[pk] = v / 100
-    stats = model.stat_probs(hv, av, a["h2h"], cfg["eisen"]["gewenst_h2h"], potentials)
+    stats = model.stat_probs(hv, av, a["h2h"], h2h_min(cfg), potentials, cfg["eisen"]["gewenst_h2h"],
+                             (a["home"].get("l5"), a["away"].get("l5")), cfg["model"].get("gewicht_laatste5", 0))
     p = model.blend(p_model, implied, cfg["model"]["gewicht_markt"], stats, cfg["model"].get("gewicht_statistiek", 0))
     a.update(lam=(round(lam_h, 2), round(lam_a, 2)), redenen=redenen, p=p,
              timing=model.goal_timing(lam_h, lam_a, a["home"].get("ht_share"), a["away"].get("ht_share")))
-    h2h_ok = len(a["h2h"]) >= cfg["eisen"]["gewenst_h2h"]
+    h2h_ok = len(a["h2h"]) >= h2h_min(cfg)
     picks = []
     for k in cfg["markten"]:
         odd = a["odds"].get(k)
@@ -301,7 +317,7 @@ def team_card(t):
     return {"naam": t["naam"], "positie": k.get("positie"), "van": k.get("van"), "punten": k.get("punten"), "doelsaldo": k.get("doelsaldo"),
             "vorm": k.get("vorm") or [], "l10": k.get("l10"), "venue": k.get("venue"), "thuis": k.get("thuis"), "uit": k.get("uit"),
             "seizoen": k.get("seizoen"), "trends": k.get("trends") or [],
-            "ppg10": t.get("ppg10"), "xg": [t.get("xg_for"), t.get("xg_against")], "xg_split": t.get("xg_split")}
+            "ppg10": t.get("ppg10"), "xg": [t.get("xg_for"), t.get("xg_against")], "xg_split": t.get("xg_split"), "l5": t.get("l5")}
 
 
 def match_card(a, tz, leagues, picks_by_match, league_avg, toegestaan=()):
@@ -317,25 +333,32 @@ def match_card(a, tz, leagues, picks_by_match, league_avg, toegestaan=()):
                         "fair": round(1 / kans, 2) if kans > 0.005 else None,
                         "odd": round(odd, 2) if odd else None,
                         "value": round(kans * odd - 1, 4) if odd else None})
-    h2h = a["h2h"]
+    h2h = a["h2h"]                      # alleen recente duels: die telt het model mee
+    alle = a.get("h2h_alle") or h2h      # alles, voor de lijst met vorige resultaten
     h2h_info = None
-    if h2h:
+    if alle:
         n = len(h2h)
         hn, an = a["home"]["naam"], a["away"]["naam"]
+        recent = {id(g) for g in h2h}
+
+        def pc(f):
+            return round(100 * sum(f(g) for g in h2h) / n) if n else None
         h2h_info = {
-            "n": n, "w": sum(g[0] > g[1] for g in h2h), "d": sum(g[0] == g[1] for g in h2h), "l": sum(g[0] < g[1] for g in h2h),
-            "gpm": round(sum(g[0] + g[1] for g in h2h) / n, 2),
-            "btts": round(100 * sum(g[0] > 0 and g[1] > 0 for g in h2h) / n),
-            "o15": round(100 * sum(g[0] + g[1] > 1 for g in h2h) / n),
-            "o25": round(100 * sum(g[0] + g[1] > 2 for g in h2h) / n),
-            "o35": round(100 * sum(g[0] + g[1] > 3 for g in h2h) / n),
+            "n": n, "n_alle": len(alle), "min": a.get("h2h_min", 5),
+            "w": sum(g[0] > g[1] for g in h2h), "d": sum(g[0] == g[1] for g in h2h), "l": sum(g[0] < g[1] for g in h2h),
+            "gpm": round(sum(g[0] + g[1] for g in h2h) / n, 2) if n else None,
+            "btts": pc(lambda g: g[0] > 0 and g[1] > 0),
+            "o15": pc(lambda g: g[0] + g[1] > 1),
+            "o25": pc(lambda g: g[0] + g[1] > 2),
+            "o35": pc(lambda g: g[0] + g[1] > 3),
             "cs_t": sum(g[1] == 0 for g in h2h), "cs_u": sum(g[0] == 0 for g in h2h),
             "wedstrijden": [{
                 "datum": dt.datetime.fromtimestamp(g[2], tz).date().isoformat() if len(g) > 2 and g[2] else None,
                 "thuis": hn if (len(g) < 4 or g[3]) else an, "uit": an if (len(g) < 4 or g[3]) else hn,
                 "score": f"{int(g[0])}-{int(g[1])}" if (len(g) < 4 or g[3]) else f"{int(g[1])}-{int(g[0])}",
                 "r": "W" if g[0] > g[1] else "G" if g[0] == g[1] else "V",
-            } for g in h2h],
+                "oud": id(g) not in recent,
+            } for g in alle],
         }
 
     # beste optie: vooral kans, value telt beperkt mee; niet tegen de bookmaker in gokken
@@ -349,8 +372,8 @@ def match_card(a, tz, leagues, picks_by_match, league_avg, toegestaan=()):
     badges.append("Beide teams 1.00+ PPG" if ph >= 1 and pa >= 1 else "Minstens één team onder 1.00 PPG")
     if tm["shg"] - tm["fhg"] > 0.12:
         badges.append("Voorkeur 2e helft")
-    if not h2h or len(h2h) < 5:
-        badges.append("H2H < 5")
+    if len(h2h) < a.get("h2h_min", 5):
+        badges.append("Weinig recente H2H")
 
     overs = [x for x in markten if x["key"].startswith("over") and x["key"] != "over05"]
     sterk = max(overs, key=lambda x: x["kans"]) if overs else None

@@ -4,8 +4,10 @@ Stappen per wedstrijd
 1. Basis: aanval thuisploeg x verdediging uitploeg (laatste 10 wedstrijden), en andersom.
 2. xG uit de laatste 10 wordt erdoorheen gemengd (minder ruis dan echte goals).
 3. Thuisvoordeel.
-4. Vorm: punten per wedstrijd laatste 5 vs laatste 10 (stijgende of dalende lijn).
-5. H2H: bij minimaal 5 onderlinge duels telt het onderlinge doelpuntengemiddelde mee.
+4. Vorm: de goals voor/tegen in de laatste 5 wedstrijden tellen extra mee naast de laatste 10
+   (en optioneel punten per wedstrijd laatste 5 vs laatste 10).
+5. H2H: alleen onderlinge duels van het afgelopen jaar (filter in run_daily); vanaf min_h2h duels telt het
+   onderlinge doelpuntengemiddelde mee, zwaarder naarmate er meer recente duels zijn (vol gewicht bij gewenst_h2h).
 6. Blessures/schorsingen verlagen de verwachte doelpunten van het betreffende team.
 7. Poisson-verdeling van uitslagen -> kans per markt.
 8. Kans wordt deels gemengd met de marktkans (zonder bookmakermarge) voor betere kalibratie.
@@ -51,6 +53,22 @@ def expected_goals(home, away, h2h, injuries, cfg):
     def_h = _avg(home["conceded"].get("home"), home["conceded"].get("overall"), home["conceded"].get("overall"))
     if None in (att_h, def_a, att_a, def_h):
         return None
+
+    # 1b. vorm in goals: de laatste 5 wedstrijden tellen extra mee
+    w5 = m.get("gewicht_laatste5", 0)
+    if w5:
+        l5h, l5a = home.get("l5") or {}, away.get("l5") or {}
+        if l5h.get("gs") is not None and l5h.get("gc") is not None:
+            att_h = (1 - w5) * att_h + w5 * l5h["gs"]
+            def_h = (1 - w5) * def_h + w5 * l5h["gc"]
+        if l5a.get("gs") is not None and l5a.get("gc") is not None:
+            att_a = (1 - w5) * att_a + w5 * l5a["gs"]
+            def_a = (1 - w5) * def_a + w5 * l5a["gc"]
+        for team, l5 in ((home, l5h), (away, l5a)):
+            l10 = team["scored"].get("overall")
+            if l5.get("gs") is not None and l10 is not None and abs(l5["gs"] - l10) >= 0.5:
+                redenen.append(f"{team['naam']} scoorde de laatste 5 wedstrijden {l5['gs']:.1f} per wedstrijd "
+                               f"(laatste 10: {l10:.1f})")
     lam_h = (att_h + def_a) / 2
     lam_a = (att_a + def_h) / 2
 
@@ -80,17 +98,18 @@ def expected_goals(home, away, h2h, injuries, cfg):
                                f"({team['ppg5']:.1f} ptn/wedstrijd laatste 5 vs {team['ppg10']:.1f} laatste 10)")
 
     # 5. H2H
-    if h2h and len(h2h) >= cfg["eisen"]["gewenst_h2h"]:
+    gewenst = cfg["eisen"]["gewenst_h2h"]
+    if h2h and len(h2h) >= cfg["eisen"].get("min_h2h", gewenst):
         hh = sum(g[0] for g in h2h) / len(h2h)
         ha = sum(g[1] for g in h2h) / len(h2h)
-        wh = m["gewicht_h2h"]
+        wh = m["gewicht_h2h"] * min(len(h2h), gewenst) / gewenst
         lam_h = (1 - wh) * lam_h + wh * hh
         lam_a = (1 - wh) * lam_a + wh * ha
         wins = sum(1 for g in h2h if g[0] > g[1])
         losses = sum(1 for g in h2h if g[0] < g[1])
         btts = sum(1 for g in h2h if g[0] > 0 and g[1] > 0)
         o25 = sum(1 for g in h2h if g[0] + g[1] > 2)
-        redenen.append(f"H2H laatste {len(h2h)}: {wins}W {len(h2h) - wins - losses}G {losses}V voor {home['naam']}, "
+        redenen.append(f"H2H afgelopen jaar, {len(h2h)} duels: {wins}W {len(h2h) - wins - losses}G {losses}V voor {home['naam']}, "
                        f"BTTS {btts}x, over 2.5 {o25}x")
 
     # 6. blessures
@@ -175,25 +194,33 @@ def market_implied(odds):
 UITSLAG = {"1", "X", "2", "1X", "X2", "12"}
 
 
-def stat_probs(hv, av, h2h=None, min_h2h=5, potentials=None):
+def stat_probs(hv, av, h2h=None, min_h2h=5, potentials=None, gewenst_h2h=5, l5=None, w5=0.0):
     """Kansen uit de echte frequenties: thuisploeg in thuiswedstrijden, uitploeg in uitwedstrijden (laatste 10),
-    aangevuld met de onderlinge duels als dat er minstens min_h2h zijn (telt dan voor een derde mee)."""
+    aangevuld met de laatste 5 wedstrijden van beide ploegen (gewicht w5) en met de onderlinge duels als dat er
+    minstens min_h2h zijn (bij gewenst_h2h duels of meer voor een derde, bij minder naar verhouding minder)."""
     if not hv or not av:
         return {}
 
     def avg(a, b):
         return None if a is None or b is None else (a + b) / 200
 
-    hh = None
+    hh, wh = None, 0.0
     if h2h and len(h2h) >= min_h2h:
+        wh = min(len(h2h), gewenst_h2h) / gewenst_h2h / 3
         n = len(h2h)
         hh = {"o" + k: sum(g[0] + g[1] > lim for g in h2h) / n for k, lim in (("05", 0), ("15", 1), ("25", 2), ("35", 3))}
         hh["btts"] = sum(g[0] > 0 and g[1] > 0 for g in h2h) / n
 
+    h5, a5 = l5 or (None, None)
+
     def mix(v, key):
-        if v is None or hh is None:
+        if v is None:
             return v
-        return (2 * v + hh[key]) / 3
+        if w5 and h5 and a5 and h5.get(key) is not None and a5.get(key) is not None:
+            v = (1 - w5) * v + w5 * (h5[key] + a5[key]) / 200
+        if hh is None:
+            return v
+        return (1 - wh) * v + wh * hh[key]
 
     out = {}
     for n in ("05", "15", "25", "35"):

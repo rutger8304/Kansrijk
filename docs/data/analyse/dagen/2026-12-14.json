@@ -73,7 +73,8 @@
     "Verwacht 1.8 – 1.28",
     "Benfica thuis: 3.0 voor / 0.8 tegen, O2.5 80%, BTTS 70%",
     "Sporting Braga uit: 0.5 voor / 0.9 tegen, O2.5 30%, BTTS 30%",
-    "H2H 10: 5W 3G 2V, 3.1 goals p/w, O2.5 70%, BTTS 70%",
+    "Laatste 5: Benfica 3.4 voor / 1.4 tegen, Sporting Braga 1.8 voor / 0.8 tegen",
+    "H2H 10: 5W 3G 2V, 3.1 goals p/w, O2.5 70%, BTTS 70% (3 in het afgelopen jaar, laatste 2026-05-11)",
     "Odd favoriet: 1.37"
    ]
   },
@@ -99,6 +100,10 @@
     [
      "bevestigd",
      "Goed voorspeld"
+    ],
+    [
+     "oude_h2h",
+     "H2H telde mee maar was verouderd: 1 van 10 duels in het afgelopen jaar, laatste duel 2026-04-06"
     ]
    ],
    "uitgekomen": [],
@@ -106,7 +111,8 @@
     "Verwacht 1.57 – 1.27",
     "GD Chaves thuis: 1.4 voor / 1.6 tegen, O2.5 60%, BTTS 70%",
     "Porto II uit: 1.0 voor / 1.7 tegen, O2.5 60%, BTTS 50%",
-    "H2H 10: 4W 4G 2V, 2.3 goals p/w, O2.5 50%, BTTS 60%",
+    "Laatste 5: GD Chaves 1.6 voor / 2.2 tegen, Porto II 1.4 voor / 2.0 tegen",
+    "H2H 10: 4W 4G 2V, 2.3 goals p/w, O2.5 50%, BTTS 60% (1 in het afgelopen jaar, laatste 2026-04-06)",
     "Odd favoriet: 1.76"
    ]
   }
