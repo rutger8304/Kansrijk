@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-31T12:47+01:00",
+ "tijd": "2026-12-31T17:55+01:00",
  "datum": "2026-12-31",
  "log": [
   "Competities in je pakket: 48 (740 seizoenen)",
@@ -8,9 +8,9 @@
   "4 wedstrijden op 2026-12-31",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 3 vandaag",
-  "FootyStats odds-velden (aantal wedstrijden): odds_ft_under25 3, odds_doublechance_1x 3, odds_2nd_half_over15 3, odds_corners_2 3, odds_1st_half_result_x 3, odds_2nd_half_over35 3, odds_ft_over15 3, odds_2nd_half_result_2 3, odds_win_to_nil_1 3, odds_2nd_half_under15 3, odds_corners_over_75 3, odds_ft_over45 3, odds_ft_under45 3, odds_1st_half_under15 3, odds_btts_no 3, odds_2nd_half_over05 3, odds_corners_under_115 3, odds_corners_over_105 3, odds_corners_under_105 3, odds_ft_2 3, odds_ft_under05 3, odds_2nd_half_over25 3, odds_team_to_score_first_2 3, odds_corners_over_115 3, odds_2nd_half_under25 3, odds_ft_x 3, odds_corners_under_85 3, odds_ft_over25 3, odds_corners_under_95 3, odds_1st_half_under25 3, odds_1st_half_result_1 3, odds_2nd_half_under05 3, odds_2nd_half_under35 3, odds_ft_under15 3, odds_ft_over05 3, odds_corners_1 3, odds_corners_over_95 3, odds_doublechance_12 3, odds_1st_half_over15 3, odds_1st_half_over25 3, odds_2nd_half_result_1 3, odds_btts_yes 3, odds_corners_under_75 3, odds_doublechance_x2 3, odds_1st_half_under35 3, odds_ft_under35 3, odds_2nd_half_result_x 3, odds_corners_x 3, odds_win_to_nil_2 3, odds_1st_half_under05 3, odds_corners_over_85 3, odds_1st_half_over05 3, odds_1st_half_over35 3, odds_team_to_score_first_1 3, odds_team_to_score_first_x 3, odds_1st_half_result_2 3, odds_ft_1 3, odds_ft_over35 3",
-  "Klaar: {'veilig': 0, 'value': 1, 'specials': 0, 'interessant': 0} {} 3 wedstrijdprofielen"
+  "API-Football: 1 verzoeken deze run, 4 vandaag",
+  "FootyStats odds-velden (aantal wedstrijden): odds_ft_x 2, odds_2nd_half_result_2 2, odds_team_to_score_first_2 2, odds_ft_over05 2, odds_2nd_half_under35 2, odds_1st_half_result_2 2, odds_corners_under_95 2, odds_btts_yes 2, odds_ft_2 2, odds_1st_half_over15 2, odds_ft_under05 2, odds_2nd_half_over15 2, odds_1st_half_result_1 2, odds_2nd_half_over35 2, odds_ft_1 2, odds_2nd_half_under05 2, odds_1st_half_under25 2, odds_1st_half_over05 2, odds_corners_under_85 2, odds_ft_over45 2, odds_corners_x 2, odds_btts_no 2, odds_doublechance_1x 2, odds_ft_under15 2, odds_corners_1 2, odds_1st_half_under35 2, odds_corners_over_115 2, odds_corners_over_75 2, odds_doublechance_x2 2, odds_team_to_score_first_x 2, odds_ft_over25 2, odds_ft_under25 2, odds_2nd_half_result_1 2, odds_doublechance_12 2, odds_corners_2 2, odds_2nd_half_under15 2, odds_2nd_half_result_x 2, odds_corners_under_105 2, odds_corners_over_95 2, odds_corners_over_105 2, odds_ft_under45 2, odds_1st_half_result_x 2, odds_2nd_half_under25 2, odds_corners_over_85 2, odds_win_to_nil_2 2, odds_1st_half_over35 2, odds_1st_half_under15 2, odds_1st_half_under05 2, odds_2nd_half_over25 2, odds_corners_under_115 2, odds_1st_half_over25 2, odds_ft_over15 2, odds_2nd_half_over05 2, odds_corners_under_75 2, odds_ft_under35 2, odds_ft_over35 2, odds_win_to_nil_1 2, odds_team_to_score_first_1 2",
+  "Klaar: {'veilig': 0, 'value': 1, 'specials': 0, 'interessant': 0} {} 2 wedstrijdprofielen"
  ],
  "footystats": [
   {
@@ -8182,7 +8182,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5065
+    "team_id": 5125
    },
    "velden": [
     "data",
@@ -8223,7 +8223,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5071
+    "team_id": 5089
    },
    "velden": [
     "data",
@@ -8264,7 +8264,7 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620744
+    "match_id": 8620571
    },
    "velden": [
     "data",
@@ -8282,7 +8282,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5125
+    "team_id": 5070
    },
    "velden": [
     "data",
@@ -8323,7 +8323,7 @@
   {
    "pad": "lastx",
    "params": {
-    "team_id": 5089
+    "team_id": 5074
    },
    "velden": [
     "data",
@@ -8364,106 +8364,6 @@
   {
    "pad": "match",
    "params": {
-    "match_id": 8620571
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1695', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
-   "aantal": 230
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 5070
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1694', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "lastx",
-   "params": {
-    "team_id": 5074
-   },
-   "velden": [
-    "data",
-    "message",
-    "metadata",
-    "pager",
-    "success"
-   ],
-   "success": "True",
-   "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1693', 'request_reset_message': 'Request limit is refreshed every hour.'}",
-   "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 50, 'total_results': 3}",
-   "aantal": 3,
-   "voorbeeld_velden": [
-    "alt_names",
-    "competition_id",
-    "continent",
-    "country",
-    "english_name",
-    "founded",
-    "full_name",
-    "id",
-    "image",
-    "last_updated_match_timestamp",
-    "last_x_home_away_or_overall",
-    "last_x_match_num",
-    "name",
-    "official_sites",
-    "performance_rank",
-    "risk",
-    "season",
-    "season_format",
-    "stats",
-    "table_position",
-    "url"
-   ]
-  },
-  {
-   "pad": "match",
-   "params": {
     "match_id": 8620659
    },
    "velden": [
@@ -8475,7 +8375,7 @@
    ],
    "success": "True",
    "message": "Usage of the API is bound to our Terms of Use : https://footystats.org/api/documentations/terms-of-use-and-legal",
-   "metadata": "{'request_limit': '1800', 'request_remaining': '1692', 'request_reset_message': 'Request limit is refreshed every hour.'}",
+   "metadata": "{'request_limit': '1800', 'request_remaining': '1695', 'request_reset_message': 'Request limit is refreshed every hour.'}",
    "pager": "{'current_page': 1, 'max_page': 1, 'results_per_page': 1, 'total_results': 1}",
    "aantal": 230
   }
