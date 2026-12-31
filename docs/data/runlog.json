@@ -1,16 +1,16 @@
 {
- "tijd": "2026-12-31T00:16+01:00",
+ "tijd": "2026-12-31T05:35+01:00",
  "datum": "2026-12-31",
  "log": [
   "Competities in je pakket: 48 (740 seizoenen)",
   "Competitiedata: 1027 teams",
-  "Afgerekend: 13 picks",
+  "Afgerekend: 0 picks",
   "4 wedstrijden op 2026-12-31",
   "  API-Football: API-Football: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "  -> API-Football-abonnement/limiet dekt dit niet; verder zonder blessuredata.",
-  "API-Football: 1 verzoeken deze run, 1 vandaag",
-  "FootyStats odds-velden (aantal wedstrijden): odds_ft_x 4, odds_win_to_nil_1 4, odds_btts_yes 4, odds_1st_half_under35 4, odds_ft_under25 4, odds_ft_under35 4, odds_corners_over_115 4, odds_corners_over_85 4, odds_corners_under_75 4, odds_ft_over05 4, odds_team_to_score_first_1 4, odds_ft_under05 4, odds_1st_half_under25 4, odds_win_to_nil_2 4, odds_ft_under15 4, odds_corners_x 4, odds_1st_half_under15 4, odds_2nd_half_over05 4, odds_corners_under_105 4, odds_2nd_half_over25 4, odds_doublechance_1x 4, odds_corners_1 4, odds_team_to_score_first_x 4, odds_btts_no 4, odds_2nd_half_over15 4, odds_2nd_half_result_2 4, odds_ft_under45 4, odds_doublechance_x2 4, odds_corners_2 4, odds_2nd_half_under15 4, odds_2nd_half_result_1 4, odds_ft_over15 4, odds_ft_over25 4, odds_2nd_half_under35 4, odds_doublechance_12 4, odds_1st_half_over05 4, odds_1st_half_result_x 4, odds_1st_half_over35 4, odds_2nd_half_under25 4, odds_team_to_score_first_2 4, odds_corners_over_105 4, odds_1st_half_over25 4, odds_1st_half_over15 4, odds_1st_half_under05 4, odds_corners_over_95 4, odds_ft_2 4, odds_ft_over45 4, odds_corners_under_95 4, odds_2nd_half_over35 4, odds_corners_under_115 4, odds_ft_over35 4, odds_1st_half_result_2 4, odds_2nd_half_result_x 4, odds_ft_1 4, odds_corners_under_85 4, odds_2nd_half_under05 4, odds_corners_over_75 4, odds_1st_half_result_1 4",
-  "Klaar: {'veilig': 0, 'value': 1, 'specials': 0, 'interessant': 1} {} 4 wedstrijdprofielen"
+  "API-Football: 1 verzoeken deze run, 2 vandaag",
+  "FootyStats odds-velden (aantal wedstrijden): odds_corners_1 4, odds_doublechance_1x 4, odds_corners_over_95 4, odds_1st_half_over25 4, odds_team_to_score_first_2 4, odds_ft_under15 4, odds_ft_under35 4, odds_2nd_half_under05 4, odds_corners_under_115 4, odds_btts_no 4, odds_1st_half_under05 4, odds_corners_under_85 4, odds_ft_x 4, odds_1st_half_over15 4, odds_corners_over_85 4, odds_2nd_half_result_2 4, odds_1st_half_result_1 4, odds_2nd_half_under15 4, odds_doublechance_12 4, odds_corners_under_105 4, odds_2nd_half_over35 4, odds_doublechance_x2 4, odds_ft_over05 4, odds_win_to_nil_2 4, odds_corners_over_105 4, odds_ft_under45 4, odds_corners_over_75 4, odds_ft_over15 4, odds_ft_1 4, odds_btts_yes 4, odds_2nd_half_result_x 4, odds_1st_half_under15 4, odds_team_to_score_first_1 4, odds_corners_under_75 4, odds_2nd_half_under25 4, odds_1st_half_result_x 4, odds_1st_half_over35 4, odds_1st_half_under25 4, odds_ft_over25 4, odds_1st_half_under35 4, odds_ft_over45 4, odds_ft_under25 4, odds_2nd_half_over05 4, odds_1st_half_over05 4, odds_corners_2 4, odds_2nd_half_over15 4, odds_team_to_score_first_x 4, odds_corners_x 4, odds_win_to_nil_1 4, odds_1st_half_result_2 4, odds_corners_over_115 4, odds_2nd_half_under35 4, odds_corners_under_95 4, odds_2nd_half_result_1 4, odds_ft_2 4, odds_ft_under05 4, odds_2nd_half_over25 4, odds_ft_over35 4",
+  "Klaar: {'veilig': 0, 'value': 2, 'specials': 0, 'interessant': 0} {} 4 wedstrijdprofielen"
  ],
  "footystats": [
   {
