@@ -1,28 +1,84 @@
 {
  "datum": "2027-01-01",
  "samenvatting": {
+  "n": 15,
+  "goed": 8,
+  "raak": 0.533,
+  "verwacht": 0.656,
+  "winst": -3.46,
+  "roi": -0.231
+ },
+ "combis": {
   "n": 1,
   "goed": 1,
   "raak": 1.0,
-  "verwacht": 0.581,
-  "winst": 0.69,
-  "roi": 0.69
- },
- "combis": {
-  "n": 0,
-  "goed": 0,
-  "raak": null,
-  "verwacht": null,
-  "winst": 0,
-  "roi": null
+  "verwacht": 0.474,
+  "winst": 0.91,
+  "roi": 0.91
  },
  "gemist": [
+  {
+   "wedstrijd": "Southampton – Cardiff City",
+   "competitie": "England Championship",
+   "markt": "Over 1.5",
+   "kans": 0.884,
+   "odd": 1.06,
+   "score": "2-1"
+  },
+  {
+   "wedstrijd": "Middlesbrough – Preston North End",
+   "competitie": "England Championship",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.864,
+   "odd": 1.08,
+   "score": "7-1"
+  },
+  {
+   "wedstrijd": "Middlesbrough – Preston North End",
+   "competitie": "England Championship",
+   "markt": "Over 1.5",
+   "kans": 0.832,
+   "odd": 1.16,
+   "score": "7-1"
+  },
+  {
+   "wedstrijd": "Norwich City – Lincoln City",
+   "competitie": "England Championship",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.826,
+   "odd": 1.1,
+   "score": "3-0"
+  },
+  {
+   "wedstrijd": "Walsall – Cheltenham Town",
+   "competitie": "England EFL League Two",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.825,
+   "odd": 1.12,
+   "score": "3-2"
+  },
   {
    "wedstrijd": "Western Sydney Wanderers – Macarthur",
    "competitie": "Australia A-League",
    "markt": "Over 1.5",
    "kans": 0.817,
    "odd": 1.11,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "York City – Salford City",
+   "competitie": "England EFL League Two",
+   "markt": "Over 1.5",
+   "kans": 0.817,
+   "odd": 1.17,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Swansea City – Charlton Athletic",
+   "competitie": "England Championship",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.814,
+   "odd": 1.14,
    "score": "3-1"
   },
   {
@@ -34,71 +90,466 @@
    "score": "1-2"
   },
   {
-   "wedstrijd": "Rochdale – Chesterfield",
-   "competitie": "England EFL League Two",
-   "markt": "Dubbele kans X2",
-   "kans": 0.789,
-   "odd": 1.18,
-   "score": "0-2"
-  },
-  {
-   "wedstrijd": "Western Sydney Wanderers – Macarthur",
-   "competitie": "Australia A-League",
-   "markt": "Dubbele kans 1X",
-   "kans": 0.788,
-   "odd": 1.18,
-   "score": "3-1"
-  },
-  {
-   "wedstrijd": "Rochdale – Chesterfield",
-   "competitie": "England EFL League Two",
-   "markt": "Over 1.5",
-   "kans": 0.785,
-   "odd": 1.17,
-   "score": "0-2"
-  },
-  {
-   "wedstrijd": "Millwall – Wolverhampton Wanderers",
+   "wedstrijd": "Swansea City – Charlton Athletic",
    "competitie": "England Championship",
    "markt": "Over 1.5",
-   "kans": 0.743,
-   "odd": 1.24,
-   "score": "2-0"
-  },
-  {
-   "wedstrijd": "Abha – Al Fateh",
-   "competitie": "Saudi Arabia Professional League",
-   "markt": "Over 1.5",
-   "kans": 0.717,
-   "odd": 1.22,
-   "score": "2-0"
-  },
-  {
-   "wedstrijd": "Abha – Al Fateh",
-   "competitie": "Saudi Arabia Professional League",
-   "markt": "Dubbele kans 1X",
-   "kans": 0.704,
-   "odd": 1.31,
-   "score": "2-0"
-  },
-  {
-   "wedstrijd": "Auckland – Adelaide United",
-   "competitie": "Australia A-League",
-   "markt": "BTTS",
-   "kans": 0.63,
-   "odd": 1.44,
-   "score": "1-2"
-  },
-  {
-   "wedstrijd": "Western Sydney Wanderers – Macarthur",
-   "competitie": "Australia A-League",
-   "markt": "BTTS",
-   "kans": 0.629,
-   "odd": 1.45,
+   "kans": 0.805,
+   "odd": 1.18,
    "score": "3-1"
   }
  ],
  "picks": [
+  {
+   "datum": "2027-01-01",
+   "lijst": "value",
+   "thuis": "Reading",
+   "uit": "Milton Keynes Dons",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.6,
+   "kans": 0.6095,
+   "value": -0.0248,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "patroon": "BTTS in 4/5 (Reading) en 4/5 (Milton Keynes Dons) van de laatste 5, thuis/uit-reeks 60% en 60%, H2H 1/1 BTTS",
+   "label": "Kanshebber",
+   "verwacht": [
+    1.7,
+    1.44
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.9,
+     "kans": 0.5134
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 3.59,
+     "kans": 0.2768
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.7 – 1.44",
+    "Reading thuis: 1.8 voor / 0.9 tegen, O2.5 60%, BTTS 60%",
+    "Milton Keynes Dons uit: 1.0 voor / 1.4 tegen, O2.5 30%, BTTS 60%",
+    "Laatste 5: Reading 2.4 voor / 1.4 tegen, Milton Keynes Dons 2.0 voor / 1.2 tegen",
+    "H2H 1: 1W 0G 0V, 6.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-10-10)",
+    "Odd favoriet: 1.87"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "value",
+   "thuis": "Accrington Stanley",
+   "uit": "Shrewsbury Town",
+   "competitie": "England EFL League Two",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "btts",
+   "markt_naam": "Beide teams scoren",
+   "odd": 1.78,
+   "kans": 0.5725,
+   "value": 0.0191,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.66,
+    1.37
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.29,
+     "kans": 0.7297
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.0,
+     "kans": 0.4547
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.66 – 1.37",
+    "Accrington Stanley thuis: 1.8 voor / 1.3 tegen, O2.5 50%, BTTS 70%",
+    "Shrewsbury Town uit: 1.3 voor / 2.1 tegen, O2.5 70%, BTTS 70%",
+    "Laatste 5: Accrington Stanley 1.6 voor / 1.8 tegen, Shrewsbury Town 1.0 voor / 1.8 tegen",
+    "H2H 1: 0W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-02-21)",
+    "Odd favoriet: 2.00"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "value",
+   "thuis": "Watford",
+   "uit": "Queens Park Rangers",
+   "competitie": "England Championship",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.79,
+   "kans": 0.5563,
+   "value": -0.0042,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.53,
+    1.58
+   ],
+   "redenen": [
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.36,
+     "kans": 0.6768
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 2.34,
+     "kans": 0.394
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.53 – 1.58",
+    "Watford thuis: 1.0 voor / 1.2 tegen, O2.5 50%, BTTS 40%",
+    "Queens Park Rangers uit: 0.8 voor / 1.5 tegen, O2.5 40%, BTTS 60%",
+    "Laatste 5: Watford 2.4 voor / 2.4 tegen, Queens Park Rangers 1.4 voor / 1.6 tegen",
+    "H2H 2: 0W 0G 2V, 4.0 goals p/w, O2.5 100%, BTTS 100% (2 in het afgelopen jaar, laatste 2026-12-12)",
+    "Odd favoriet: 2.34"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "West Bromwich Albion",
+   "uit": "Stoke City",
+   "competitie": "England Championship",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.39,
+   "kans": 0.6879,
+   "value": -0.0438,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.34,
+    1.25
+   ],
+   "redenen": [
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 45%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "West Bromwich Albion scoorde de laatste 5 wedstrijden maar 0.6 per wedstrijd"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.3,
+     "kans": 0.7146
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.25,
+     "kans": 0.4128
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.34 – 1.25",
+    "West Bromwich Albion thuis: 1.3 voor / 1.2 tegen, O2.5 30%, BTTS 40%",
+    "Stoke City uit: 1.6 voor / 1.1 tegen, O2.5 60%, BTTS 60%",
+    "Laatste 5: West Bromwich Albion 0.6 voor / 1.6 tegen, Stoke City 1.6 voor / 1.4 tegen",
+    "H2H 2: 0W 1G 1V, 0.5 goals p/w, O2.5 0%, BTTS 0% (2 in het afgelopen jaar, laatste 2026-12-12)",
+    "Odd favoriet: 2.25"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Port Vale",
+   "uit": "Fleetwood Town",
+   "competitie": "England EFL League Two",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.35,
+   "kans": 0.7056,
+   "value": -0.0474,
+   "uitslag": "verloren",
+   "score": "0-1",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.47,
+    1.23
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "sterke_defensie",
+     "Port Vale kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.73,
+     "kans": 0.5573
+    },
+    {
+     "naam": "Uitwinst",
+     "odd": 3.46,
+     "kans": 0.2821
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.47 – 1.23",
+    "Port Vale thuis: 1.9 voor / 0.8 tegen, O2.5 40%, BTTS 50%",
+    "Fleetwood Town uit: 1.2 voor / 1.7 tegen, O2.5 60%, BTTS 70%",
+    "Laatste 5: Port Vale 1.8 voor / 1.2 tegen, Fleetwood Town 1.4 voor / 0.6 tegen",
+    "H2H 1: 1W 0G 0V, 1.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-01-09)",
+    "Odd favoriet: 2.10"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Leyton Orient",
+   "uit": "Oxford United",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.47,
+   "kans": 0.6555,
+   "value": -0.0365,
+   "uitslag": "verloren",
+   "score": "1-0",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.42,
+    1.51
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Dubbele kans 1X",
+     "odd": 1.5,
+     "kans": 0.6185
+    },
+    {
+     "naam": "Thuiswinst",
+     "odd": 2.79,
+     "kans": 0.337
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.42 – 1.51",
+    "Leyton Orient thuis: 1.6 voor / 1.2 tegen, O2.5 50%, BTTS 50%",
+    "Oxford United uit: 1.4 voor / 1.2 tegen, O2.5 50%, BTTS 70%",
+    "Laatste 5: Leyton Orient 0.6 voor / 1.4 tegen, Oxford United 1.0 voor / 1.2 tegen",
+    "H2H 1: 1W 0G 0V, 2.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-08-08)",
+    "Odd favoriet: 2.30"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Barnsley",
+   "uit": "Notts County",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.5,
+   "kans": 0.6439,
+   "value": -0.0341,
+   "uitslag": "verloren",
+   "score": "1-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.38,
+    1.44
+   ],
+   "redenen": [
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [
+    {
+     "naam": "Over 1.5",
+     "odd": 1.22,
+     "kans": 0.7883
+    },
+    {
+     "naam": "Dubbele kans X2",
+     "odd": 1.44,
+     "kans": 0.6352
+    },
+    {
+     "naam": "Beide teams scoren",
+     "odd": 1.52,
+     "kans": 0.6126
+    },
+    {
+     "naam": "Over 2.5 goals",
+     "odd": 1.64,
+     "kans": 0.54
+    },
+    {
+     "naam": "Over 2.5 + BTTS",
+     "odd": null,
+     "kans": 0.4514
+    }
+   ],
+   "signalen": [
+    "Verwacht 1.38 – 1.44",
+    "Barnsley thuis: 1.7 voor / 2.0 tegen, O2.5 70%, BTTS 100%",
+    "Notts County uit: 1.2 voor / 1.0 tegen, O2.5 20%, BTTS 50%",
+    "Laatste 5: Barnsley 2.2 voor / 1.4 tegen, Notts County 1.8 voor / 0.4 tegen",
+    "H2H: geen duels in het afgelopen jaar (laatste 2025-09-30)",
+    "Odd favoriet: 2.27"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "double",
+   "odd": 1.91,
+   "kans": 0.4741,
+   "uitslag": "gewonnen",
+   "score": "1-2 · 2-0",
+   "combi": true,
+   "benen": [
+    {
+     "datum": "2027-01-01",
+     "lijst": "double",
+     "thuis": "Bristol City",
+     "uit": "West Ham United",
+     "competitie": "England Championship",
+     "aftrap": "2027-01-01T16:00:00+01:00",
+     "markt": "over15",
+     "markt_naam": "Over 1.5",
+     "odd": 1.25,
+     "kans": 0.7687,
+     "value": -0.0391,
+     "uitslag": "gewonnen",
+     "score": "1-2",
+     "patroon": null,
+     "label": null,
+     "verwacht": [
+      0.93,
+      1.86
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 1 onderlinge duels in het afgelopen jaar"
+      ],
+      [
+       "vorm_weinig_goals",
+       "Bristol City scoorde de laatste 5 wedstrijden maar 0.4 per wedstrijd"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 0.93 – 1.86",
+      "Bristol City thuis: 0.6 voor / 2.2 tegen, O2.5 50%, BTTS 40%",
+      "West Ham United uit: 2.2 voor / 1.1 tegen, O2.5 60%, BTTS 50%",
+      "Laatste 5: Bristol City 0.4 voor / 2.6 tegen, West Ham United 1.6 voor / 0.6 tegen",
+      "H2H 1: 0W 0G 1V, 2.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-12-12)",
+      "Odd favoriet: 1.64"
+     ]
+    },
+    {
+     "datum": "2027-01-01",
+     "lijst": "double",
+     "thuis": "Newport County",
+     "uit": "Barnet",
+     "competitie": "England EFL League Two",
+     "aftrap": "2027-01-01T16:00:00+01:00",
+     "markt": "1X",
+     "markt_naam": "Dubbele kans 1X",
+     "odd": 1.53,
+     "kans": 0.6167,
+     "value": -0.0564,
+     "uitslag": "gewonnen",
+     "score": "2-0",
+     "patroon": null,
+     "label": null,
+     "verwacht": [
+      1.34,
+      1.34
+     ],
+     "redenen": [
+      [
+       "bevestigd",
+       "Goed voorspeld"
+      ],
+      [
+       "weinig_h2h",
+       "Maar 1 onderlinge duels in het afgelopen jaar"
+      ]
+     ],
+     "uitgekomen": [],
+     "signalen": [
+      "Verwacht 1.34 – 1.34",
+      "Newport County thuis: 1.5 voor / 0.8 tegen, O2.5 40%, BTTS 60%",
+      "Barnet uit: 1.6 voor / 1.4 tegen, O2.5 60%, BTTS 90%",
+      "Laatste 5: Newport County 1.2 voor / 0.8 tegen, Barnet 1.6 voor / 0.8 tegen",
+      "H2H 1: 1W 0G 0V, 3.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-03-14)",
+      "Odd favoriet: 2.30"
+     ]
+    }
+   ]
+  },
   {
    "datum": "2027-01-01",
    "lijst": "value",
@@ -137,6 +588,310 @@
     "Laatste 5: Neom SC 1.0 voor / 1.8 tegen, Al Ahli 2.4 voor / 1.0 tegen",
     "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-01-24)",
     "Odd favoriet: 2.20"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "value",
+   "thuis": "Blackpool",
+   "uit": "Doncaster Rovers",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "1X",
+   "markt_naam": "Dubbele kans 1X",
+   "odd": 1.62,
+   "kans": 0.6011,
+   "value": -0.0263,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.17,
+    1.53
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.17 – 1.53",
+    "Blackpool thuis: 1.3 voor / 1.9 tegen, O2.5 60%, BTTS 50%",
+    "Doncaster Rovers uit: 1.2 voor / 1.8 tegen, O2.5 60%, BTTS 60%",
+    "Laatste 5: Blackpool 0.4 voor / 2.0 tegen, Doncaster Rovers 1.0 voor / 0.4 tegen",
+    "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-03-14)",
+    "Odd favoriet: 2.39"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Birmingham City",
+   "uit": "Portsmouth",
+   "competitie": "England Championship",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.3,
+   "kans": 0.7345,
+   "value": -0.0451,
+   "uitslag": "gewonnen",
+   "score": "2-1",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.62,
+    1.29
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.62 – 1.29",
+    "Birmingham City thuis: 2.4 voor / 1.8 tegen, O2.5 90%, BTTS 60%",
+    "Portsmouth uit: 0.6 voor / 0.9 tegen, O2.5 10%, BTTS 30%",
+    "Laatste 5: Birmingham City 1.8 voor / 1.8 tegen, Portsmouth 1.4 voor / 2.0 tegen",
+    "H2H 2: 1W 1G 0V, 1.5 goals p/w, O2.5 0%, BTTS 50% (2 in het afgelopen jaar, laatste 2026-12-12)",
+    "Odd favoriet: 1.75"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Wrexham",
+   "uit": "Bolton Wanderers",
+   "competitie": "England Championship",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.34,
+   "kans": 0.7207,
+   "value": -0.0342,
+   "uitslag": "gewonnen",
+   "score": "1-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.4,
+    1.36
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "sterke_defensie",
+     "Wrexham kreeg thuis maar 0.8 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.4 – 1.36",
+    "Wrexham thuis: 1.6 voor / 0.8 tegen, O2.5 40%, BTTS 60%",
+    "Bolton Wanderers uit: 1.9 voor / 2.0 tegen, O2.5 80%, BTTS 70%",
+    "Laatste 5: Wrexham 1.2 voor / 0.8 tegen, Bolton Wanderers 1.8 voor / 1.6 tegen",
+    "H2H 1: 0W 0G 1V, 1.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-12-11)",
+    "Odd favoriet: 1.91"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Bromley",
+   "uit": "Stevenage",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.42,
+   "kans": 0.6918,
+   "value": -0.0177,
+   "uitslag": "gewonnen",
+   "score": "1-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.41,
+    1.29
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 40%)"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Stevenage scoorde de laatste 5 wedstrijden maar 0.2 per wedstrijd"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.41 – 1.29",
+    "Bromley thuis: 0.7 voor / 2.0 tegen, O2.5 50%, BTTS 50%",
+    "Stevenage uit: 0.9 voor / 1.3 tegen, O2.5 30%, BTTS 30%",
+    "Laatste 5: Bromley 1.0 voor / 2.0 tegen, Stevenage 0.2 voor / 2.0 tegen",
+    "H2H: geen duels in het afgelopen jaar (laatste 2025-10-07)",
+    "Odd favoriet: 2.19"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Wigan Athletic",
+   "uit": "Bradford City",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.4,
+   "kans": 0.687,
+   "value": -0.0382,
+   "uitslag": "gewonnen",
+   "score": "1-1",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.24,
+    1.3
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "lage_score_context",
+     "Thuis/uit-statistiek wees op weinig goals (over 2.5 gem. 30%)"
+    ],
+    [
+     "sterke_defensie",
+     "Bradford City kreeg uit maar 0.5 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.24 – 1.3",
+    "Wigan Athletic thuis: 1.2 voor / 1.2 tegen, O2.5 40%, BTTS 60%",
+    "Bradford City uit: 1.0 voor / 0.5 tegen, O2.5 20%, BTTS 20%",
+    "Laatste 5: Wigan Athletic 1.2 voor / 1.2 tegen, Bradford City 1.4 voor / 0.8 tegen",
+    "H2H 1: 1W 0G 0V, 2.0 goals p/w, O2.5 0%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-03-14)",
+    "Odd favoriet: 2.24"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Wycombe Wanderers",
+   "uit": "Leicester City",
+   "competitie": "England EFL League One",
+   "aftrap": "2027-01-01T16:00:00+01:00",
+   "markt": "X2",
+   "markt_naam": "Dubbele kans X2",
+   "odd": 1.44,
+   "kans": 0.6677,
+   "value": -0.0386,
+   "uitslag": "gewonnen",
+   "score": "0-2",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.49,
+    1.47
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 0 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.49 – 1.47",
+    "Wycombe Wanderers thuis: 1.8 voor / 1.5 tegen, O2.5 60%, BTTS 60%",
+    "Leicester City uit: 1.4 voor / 1.3 tegen, O2.5 50%, BTTS 60%",
+    "Laatste 5: Wycombe Wanderers 1.6 voor / 1.0 tegen, Leicester City 1.6 voor / 1.4 tegen",
+    "H2H: geen duels in het afgelopen jaar (laatste 2013-08-06)",
+    "Odd favoriet: 2.14"
+   ]
+  },
+  {
+   "datum": "2027-01-01",
+   "lijst": "interessant",
+   "thuis": "Leeds United",
+   "uit": "Everton",
+   "competitie": "England Premier League",
+   "aftrap": "2027-01-01T21:00:00+01:00",
+   "markt": "over15",
+   "markt_naam": "Over 1.5",
+   "odd": 1.33,
+   "kans": 0.7253,
+   "value": -0.0354,
+   "uitslag": "gewonnen",
+   "score": "3-1",
+   "patroon": null,
+   "label": null,
+   "verwacht": [
+    1.72,
+    1.0
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ],
+    [
+     "vorm_weinig_goals",
+     "Everton scoorde de laatste 5 wedstrijden maar 0.8 per wedstrijd"
+    ],
+    [
+     "sterke_defensie",
+     "Leeds United kreeg thuis maar 0.5 goals per wedstrijd tegen"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.72 – 1.0",
+    "Leeds United thuis: 1.9 voor / 0.5 tegen, O2.5 50%, BTTS 50%",
+    "Everton uit: 0.7 voor / 1.6 tegen, O2.5 50%, BTTS 50%",
+    "Laatste 5: Leeds United 2.0 voor / 0.6 tegen, Everton 0.8 voor / 1.6 tegen",
+    "H2H 1: 0W 1G 0V, 2.0 goals p/w, O2.5 0%, BTTS 100% (1 in het afgelopen jaar, laatste 2026-01-26)",
+    "Odd favoriet: 1.85"
    ]
   }
  ],
