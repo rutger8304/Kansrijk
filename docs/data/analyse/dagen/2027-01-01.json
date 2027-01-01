@@ -1,0 +1,145 @@
+{
+ "datum": "2027-01-01",
+ "samenvatting": {
+  "n": 1,
+  "goed": 1,
+  "raak": 1.0,
+  "verwacht": 0.581,
+  "winst": 0.69,
+  "roi": 0.69
+ },
+ "combis": {
+  "n": 0,
+  "goed": 0,
+  "raak": null,
+  "verwacht": null,
+  "winst": 0,
+  "roi": null
+ },
+ "gemist": [
+  {
+   "wedstrijd": "Western Sydney Wanderers – Macarthur",
+   "competitie": "Australia A-League",
+   "markt": "Over 1.5",
+   "kans": 0.817,
+   "odd": 1.11,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Auckland – Adelaide United",
+   "competitie": "Australia A-League",
+   "markt": "Over 1.5",
+   "kans": 0.805,
+   "odd": 1.14,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Rochdale – Chesterfield",
+   "competitie": "England EFL League Two",
+   "markt": "Dubbele kans X2",
+   "kans": 0.789,
+   "odd": 1.18,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Western Sydney Wanderers – Macarthur",
+   "competitie": "Australia A-League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.788,
+   "odd": 1.18,
+   "score": "3-1"
+  },
+  {
+   "wedstrijd": "Rochdale – Chesterfield",
+   "competitie": "England EFL League Two",
+   "markt": "Over 1.5",
+   "kans": 0.785,
+   "odd": 1.17,
+   "score": "0-2"
+  },
+  {
+   "wedstrijd": "Millwall – Wolverhampton Wanderers",
+   "competitie": "England Championship",
+   "markt": "Over 1.5",
+   "kans": 0.743,
+   "odd": 1.24,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "Abha – Al Fateh",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Over 1.5",
+   "kans": 0.717,
+   "odd": 1.22,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "Abha – Al Fateh",
+   "competitie": "Saudi Arabia Professional League",
+   "markt": "Dubbele kans 1X",
+   "kans": 0.704,
+   "odd": 1.31,
+   "score": "2-0"
+  },
+  {
+   "wedstrijd": "Auckland – Adelaide United",
+   "competitie": "Australia A-League",
+   "markt": "BTTS",
+   "kans": 0.63,
+   "odd": 1.44,
+   "score": "1-2"
+  },
+  {
+   "wedstrijd": "Western Sydney Wanderers – Macarthur",
+   "competitie": "Australia A-League",
+   "markt": "BTTS",
+   "kans": 0.629,
+   "odd": 1.45,
+   "score": "3-1"
+  }
+ ],
+ "picks": [
+  {
+   "datum": "2027-01-01",
+   "lijst": "value",
+   "thuis": "Neom SC",
+   "uit": "Al Ahli",
+   "competitie": "Saudi Arabia Professional League",
+   "aftrap": "2027-01-01T15:00:00+01:00",
+   "markt": "over25",
+   "markt_naam": "Over 2.5 goals",
+   "odd": 1.69,
+   "kans": 0.5809,
+   "value": -0.0182,
+   "uitslag": "gewonnen",
+   "score": "2-2",
+   "patroon": null,
+   "label": "lage value",
+   "verwacht": [
+    1.39,
+    1.68
+   ],
+   "redenen": [
+    [
+     "bevestigd",
+     "Goed voorspeld"
+    ],
+    [
+     "weinig_h2h",
+     "Maar 1 onderlinge duels in het afgelopen jaar"
+    ]
+   ],
+   "uitgekomen": [],
+   "signalen": [
+    "Verwacht 1.39 – 1.68",
+    "Neom SC thuis: 1.5 voor / 1.1 tegen, O2.5 50%, BTTS 50%",
+    "Al Ahli uit: 1.9 voor / 2.0 tegen, O2.5 80%, BTTS 70%",
+    "Laatste 5: Neom SC 1.0 voor / 1.8 tegen, Al Ahli 2.4 voor / 1.0 tegen",
+    "H2H 1: 0W 0G 1V, 3.0 goals p/w, O2.5 100%, BTTS 0% (1 in het afgelopen jaar, laatste 2026-01-24)",
+    "Odd favoriet: 2.20"
+   ]
+  }
+ ],
+ "verhaal": null,
+ "lessen": []
+}
