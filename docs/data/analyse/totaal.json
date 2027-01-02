@@ -1419,6 +1419,18 @@
  },
  "lessen": [
   {
+   "datum": "2027-01-01",
+   "tekst": "Zes van de zeven fouten op 1 januari eindigden 1-0 of 0-1. In de wedstrijden met een pick verwachtte het model gemiddeld 3,0 goals (oud) en 2,9 (nieuw), terwijl er 2,7 vielen: ook het nieuwe model schat het aantal goals nog wat te hoog in. Bij de evaluatie bekijken of de verwachte goals omlaag moeten; het nieuwe model rust nu op 32 wedstrijden."
+  },
+  {
+   "datum": "2027-01-01",
+   "tekst": "Bij West Bromwich – Stoke (over 1.5, 1-0) wezen drie dingen tegelijk op weinig goals: de vorm van WBA (0,6 goals voor in de laatste 5), de thuis/uit-cijfers en twee recente onderlinge duels die 0-0 en 1-0 eindigden. Los staat 'weinig goals in de laatste 5' vaker bij goede picks (38) dan bij fouten (18); bij de evaluatie bekijken of de combinatie met doelpuntarme recente H2H wel een reden is om over 1.5 over te slaan. Rust op één wedstrijd."
+  },
+  {
+   "datum": "2027-01-01",
+   "tekst": "'Weinig H2H' staat met de nieuwe regel (alleen het afgelopen jaar, vanaf 2 duels) bij 22 van de 30 picks van het nieuwe model, bij 11 goede en 11 foute. Als waarschuwing zegt het zo niets meer; bij de evaluatie bekijken of de grens van 2 recente duels zinvol is."
+  },
+  {
    "datum": "2026-12-31",
    "tekst": "Op 31 december kwam de enige pick (over 2.5 bij Al Kholood – Al Hazm, 63%) uit; beide ploegen hadden in de laatste 5 gemiddeld 3 tot 5 goals per wedstrijd. Eén pick op een rustige dag zegt niets over het model."
   },
@@ -1565,18 +1577,6 @@
   {
    "datum": "2026-12-19",
    "tekst": "Een dag met 11 van 15 goed bij 70% verwacht is gewoon in lijn met het model; het verandert niets aan de achterstand op het totaal (59% raak tegen 65% verwacht)."
-  },
-  {
-   "datum": "2026-12-19",
-   "tekst": "Japanse J1-picks staan op 5 van 7 goed (71% bij 70% verwacht): die competitie gedraagt zich zoals het model verwacht, maar op weinig wedstrijden."
-  },
-  {
-   "datum": "2026-12-18",
-   "tekst": "De lijst 'veilig' staat op 3 van 7 (43% raak tegen 69% verwacht); beide fouten op 18 december waren over 2.5-picks waarbij het model veel positiever was dan de bookmaker. Bij de evaluatie na 100 picks bekijken of 'veilig' picks met zo'n groot verschil met de bookmaker moet bevatten. Rust nog op 7 picks."
-  },
-  {
-   "datum": "2026-12-18",
-   "tekst": "Bij NAC – Roda wees de onderlinge historie (4,1 goals) op veel goals, maar de uitcijfers van Roda niet; bij de evaluatie bekijken hoe zwaar H2H weegt tegenover thuis/uit-vorm."
   }
  ]
 }
